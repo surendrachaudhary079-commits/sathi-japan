@@ -39,7 +39,7 @@
     }
   };
 
-  var LOGO = '<svg class="sx-logo" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#E2F3EC"/><path d="M24 40V24" stroke="#0F6B57" stroke-width="3" stroke-linecap="round"/><path d="M24 26C24 15 16 10 8 11c0 9 6 15 16 15z" fill="#1E9E6E"/><path d="M24 24c0-10 8-15 16-14 0 9-6 14-16 14z" fill="#0E8C96"/><circle cx="35" cy="13" r="3.2" fill="#F2B531"/><path d="M14 40h20" stroke="#0F6B57" stroke-width="3" stroke-linecap="round"/></svg>';
+  var LOGO = '<svg class="sx-logo" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="12" fill="#0F6B57"/><path d="M17 14 V29 a4.8 4.8 0 0 1 -9.6 0" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35 V14 L31 24.5 L38 14 V35" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.8" cy="13" r="3.2" fill="#FF6B6B"/></svg>';
 
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function here(href) {
