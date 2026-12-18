@@ -37,6 +37,7 @@ Server code is small Vercel functions in `api/`.
 | `api/remind.js` | The hourly job: sends garbage, deadline and rate reminders |
 | `api/deadlines.js`, `api/fx.js`, `api/explain.js` | My deadlines, rate watch, letter explainer |
 | `supabase-*.sql` | Database setup (run once in Supabase → SQL Editor) |
+| `build/prerender.mjs`, `package.json` | Build step Vercel runs at each deploy: puts each page's text into its HTML and makes the Nepali pages and sitemap (see section 5) |
 | `data-src/` | Sources and scripts that build `areas.js` and `garbage.html` (do not upload) |
 | `.env.example` | List of the secret settings (example values only) |
 
@@ -123,7 +124,9 @@ If notifications are blocked, the page shows how to allow them. "Add to calendar
 2. GitHub repo → **Add file → Upload files** → drop the changed root files → **Commit changes**.
 3. Files in `api/`: open the file → pencil (Edit) → paste the new content → Commit.
    New api file: **Add file → Create new file**, name it `api/name.js`.
-4. Vercel deploys by itself in about 1 minute.
+4. Vercel deploys by itself in about 1–2 minutes.
+
+**What Vercel does at each deploy (automatic):** it runs `build/prerender.mjs`, which opens every page once in a simulated browser and saves the finished text into the HTML, in English and in Nepali (`ne.html`, `ne-garbage.html`, …). Search engines and AI tools can then read the pages without running JavaScript. You keep editing the normal files exactly as before; never upload `dist/` or `node_modules/`. If a deploy ever fails at the build step, the live site stays on the last good version – open the deploy log in Vercel to see why.
 
 ## 6. Run on your computer / rebuild data
 

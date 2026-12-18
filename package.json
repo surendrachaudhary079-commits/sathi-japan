@@ -1,0 +1,6 @@
+{
+  "name": "japanmates",
+  "private": true,
+  "scripts": { "build": "node build/prerender.mjs" },
+  "devDependencies": { "jsdom": "24.1.3" }
+}
