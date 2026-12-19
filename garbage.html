@@ -191,6 +191,35 @@ details.help li{margin:0 0 6px}
 .notes{margin-top:12px;font-size:15px;background:var(--sky);border-radius:14px;padding:12px 14px}
 .notes p{margin:0 0 6px}.notes p:last-child{margin:0}
 
+/* Item search ("Which bag?") – sort-search.js */
+.srt-form{display:flex;gap:8px;align-items:center}
+.srt-form .search{flex:1}
+.srt-x{border:0;background:var(--mint);color:var(--green-d);font-weight:700;border-radius:999px;padding:8px 14px;cursor:pointer}
+.srt-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0 0}
+.srt-row button{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:5px 11px;font-size:14.5px;cursor:pointer}
+.srt-row button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+@media (prefers-color-scheme:dark){.srt-row button[aria-pressed=true]{color:#0C1714}}
+.srt-lbl{font-size:14px;color:var(--muted)}
+small.srt-lbl{flex-basis:100%;font-size:13px}
+.srt-msg,.srt-count{margin:14px 0 0;color:var(--muted);font-size:15px}
+.srt-list{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:10px}
+@media (min-width:700px){.srt-list{grid-template-columns:1fr 1fr}}
+.srt-r{border:1px solid var(--line);border-radius:16px;padding:12px 14px;background:var(--surface)}
+.srt-name b{display:block;font-size:17px;line-height:1.25}
+.srt-name small{display:block;font-size:13.5px;color:var(--muted);line-height:1.35}
+.srt-cats{display:grid;gap:6px;margin-top:10px}
+.srt-cat{display:flex;gap:10px;align-items:center}
+.srt-cat b{display:block;font-size:15.5px;line-height:1.25}
+.srt-cat small{display:block;font-size:12.5px;color:var(--muted);line-height:1.3}
+.srt-or{font-size:13px;color:var(--muted);padding-left:44px}
+.srt-tip,.srt-day,.srt-note,.srt-act{margin:8px 0 0;font-size:15px}
+.srt-day{color:var(--green-d)}
+.srt-note{background:var(--sky);border-radius:10px;padding:8px 10px}
+.srt-note small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.srt-more{margin-top:10px;width:100%}
+.srt-fine{margin:12px 0 0;font-size:13.5px;color:var(--muted)}
+.srt-link{border:0;background:none;color:var(--green-d);font-weight:700;text-decoration:underline;cursor:pointer;padding:0;font:inherit}
+
 /* Features */
 .feats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 0}
 @media (min-width:860px){.feats{grid-template-columns:repeat(4,1fr)}}
@@ -379,6 +408,16 @@ ol.steps li{margin:0 0 10px}
     <div class="notes" id="notes"></div>
   </section>
 
+  <section class="card" style="margin-top:16px" aria-labelledby="srtH" id="sortCard">
+    <div class="hd"><svg class="ic" aria-hidden="true"><use href="#i-sprout"/></svg><h2 id="srtH"><span id="srtHt"></span><span class="ja" lang="ja">ごみ分別検索（品目から探す）</span></h2></div>
+    <p style="margin:-4px 0 12px;color:var(--muted);font-size:15.5px" id="srtP"></p>
+    <form class="srt-form" id="srtForm" role="search"><input class="search" id="srtQ" type="search" autocomplete="off" enterkeyhint="search"><button type="button" class="srt-x" id="srtClear" hidden></button></form>
+    <div class="srt-row" id="srtCities"></div>
+    <div class="srt-row" id="srtChips"></div>
+    <div id="srtRes" aria-live="polite"></div>
+    <p class="srt-fine" id="srtSrc"></p>
+  </section>
+
   <section class="feats" aria-label="JapanMates">
     <div class="feat"><svg aria-hidden="true"><use href="#i-phone"/></svg><div><b data-t="f1"></b><small data-t="f1s"></small></div></div>
     <div class="feat"><svg aria-hidden="true"><use href="#i-pin"/></svg><div><b data-t="f2"></b><small data-t="f2s"></small></div></div>
@@ -423,6 +462,7 @@ ol.steps li{margin:0 0 10px}
 <script src="areas.js"></script>
 <script src="share.js"></script>
 <script src="move.js"></script>
+<script src="sort-search.js"></script>
 <script>
 "use strict";
 // =====================================================================
@@ -965,6 +1005,18 @@ function boot(){
   setInterval(()=>{const k=iso(0)+jpNow().getUTCHours();if(k!==tick&&$("sheet").hidden){tick=k;render()}},60e3);
 }
 function closeNav(){$("nav").hidden=true;$("menuBtn").setAttribute("aria-expanded","false")}
+
+// ---------- Item search (sort-search.js) ----------
+// Gives the search the saved area's collection rule and next date for a category, and redraws it with the page.
+function sortDay(cid,id){
+  const c=city(),tw=town();if(!c||c.id!==cid||!tw||tw.special)return null;
+  const cg=catOf(c,id);if(!cg||(c.type==="cal"&&!c.calendars[tw.cal].r[id]))return null;
+  const pt=putTime(),now=jpNow(),mins=now.getUTCHours()*60+now.getUTCMinutes(),cut=/^\d\d:\d\d$/.test(pt)?+pt.slice(0,2)*60+ +pt.slice(3):24*60;
+  let next="";
+  for(let k=mins<cut?0:1;k<=62;k++){const x=idsFor(iso(k));if(x===null)break;if(x.includes(id)){next=k===0?T[lang].today:k===1?T[lang].tomorrow:ymdFmt(iso(k));break}}
+  return {rule:ruleText(c,tw,cg),next};
+}
+if(window.JMSort){JMSort.init({lang:()=>lang,city:()=>sel&&sel.c,day:sortDay});const pageRender=render;render=function(){pageRender();JMSort.render()}}
 boot();
 </script>
 </body>

@@ -26,6 +26,7 @@ Server code is small Vercel functions in `api/`.
 | `robots.txt`, `sitemap.xml` | Help Google find the pages |
 | `garbage.html` | **Garbage calendar** – area, next collection, reminder, 2–6 week schedule, sorting guide, calendar file |
 | `areas.js` | **All garbage data** (Niigata City: 91 official calendars, 1,272 towns; all of Shinjuku). Built from `data-src/` |
+| `sort-search.js` + `sorting-data.js` | **"Which bag?" item search** on the garbage page (Niigata City 972 items, Shinjuku 458). `sorting-data.js` is built by `build/sorting.mjs` – see section 2 |
 | `deadlines.html`, `visa.html`, `spouse.html`, `checklists.html` (+ `checklists-data.js`), `letter.html`, `rate.html` | Other tools |
 | `share.js` | Share button (Viber, WhatsApp, Facebook, LINE, copy link) |
 | `sw.js` | Service worker – shows push notifications. Does not cache anything |
@@ -69,6 +70,19 @@ had a different one. The address bar always shows the current area, so it can be
 run the build (section 6), upload `areas.js`.
 
 ---
+
+**Item search ("Which bag?").** Type an item in English, Nepali or Japanese and see which bag it goes in, for
+Niigata City or Shinjuku (each city's own rules). The item names, categories and notes are copied word for word from:
+- Niigata City 分別早見表（50音順）: https://www.city.niigata.lg.jp/kurashi/gomi/gomishigen/gomidasi/niigata/chart/index.html (most pages updated 1 Nov 2024)
+- Shinjuku 資源・ごみ分別辞典: https://www.city.shinjuku.lg.jp/seikatsu/seiso01_001025.html (updated 3 Dec 2026)
+
+Both were copied on 19 Dec 2026. The English item names, the English/Nepali notes and the Nepali names of ~110 common
+items are our translation (files in `build/sorting/`) and should be checked by a Nepali speaker. The page always
+shows the Japanese original next to them. If the saved area is in the same city, each result also shows that
+area's day and next date. `sorting-data.js` loads only when someone uses the search.
+To update: replace `build/sorting/niigata.tsv` or `shinjuku.tsv`, add any new notes to `notes-tr.json` and new
+items to `niigata-en.json` / `shinjuku-en.json` (the script stops and names anything missing), then run
+`node build/sorting.mjs` and upload `sorting-data.js`. Check both lists every April.
 
 ## 3. Phone reminders – how they work
 

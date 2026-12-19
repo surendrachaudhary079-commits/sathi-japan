@@ -1,0 +1,950 @@
+{
+ "100％プラスチック素材のものは「資源プラスチック」、そのほかは「燃やすごみ」です。": {
+  "en": "Items made 100% of plastic go to \"Resource plastic\"; everything else is \"Burnable garbage\".",
+  "ne": "पूरै (100%) प्लास्टिकले बनेको सामान \"पुन: प्रयोग हुने प्लास्टिक\", अरू सबै \"जल्ने फोहोर\" हो।"
+ },
+ "100％プラスチック素材のものは「資源プラスチック」、そのほかは「燃やすごみ」です。なお、一辺の長さが30cmを超える場合は、粗大ごみです。": {
+  "en": "Items made 100% of plastic go to \"Resource plastic\"; everything else is \"Burnable garbage\". Also, if any side is longer than 30cm, it is Bulky garbage.",
+  "ne": "पूरै (100%) प्लास्टिकले बनेको सामान \"पुन: प्रयोग हुने प्लास्टिक\", अरू सबै \"जल्ने फोहोर\" हो। साथै, कुनै एक छेउ 30cm भन्दा लामो भए ठूलो फोहोर हो।"
+ },
+ "100％プラスチック素材のものは「資源プラスチック」、そのほかは「燃やすごみ」です。長いものは50cm程度に切ってください。": {
+  "en": "Items made 100% of plastic go to \"Resource plastic\"; everything else is \"Burnable garbage\". Cut long items to about 50cm.",
+  "ne": "पूरै (100%) प्लास्टिकले बनेको सामान \"पुन: प्रयोग हुने प्लास्टिक\", अरू सबै \"जल्ने फोहोर\" हो। लामो सामान करिब 50cm मा काट्नुहोस्।"
+ },
+ "100％プラスチック素材のものは「資源プラスチック」、そのほかは「燃やすごみ」です。長いものは50cm角程度に切ってください。": {
+  "en": "Items made 100% of plastic go to \"Resource plastic\"; everything else is \"Burnable garbage\". Cut long items into pieces about 50cm square.",
+  "ne": "पूरै (100%) प्लास्टिकले बनेको सामान \"पुन: प्रयोग हुने प्लास्टिक\", अरू सबै \"जल्ने फोहोर\" हो। लामो सामान करिब 50cm × 50cm का टुक्रामा काट्नुहोस्।"
+ },
+ "100％プラスチック素材のものは「資源プラスチック」、金属・陶器・ガラス等でできているものは「金属・陶器・ガラスごみ」、そのほかは「燃やすごみ」です。": {
+  "en": "Items made 100% of plastic go to \"Resource plastic\", items made of metal, ceramics, glass, etc. go to \"Metal, ceramics & glass garbage\", and everything else is \"Burnable garbage\".",
+  "ne": "पूरै (100%) प्लास्टिकले बनेको सामान \"पुन: प्रयोग हुने प्लास्टिक\", धातु, माटोका भाँडा, सिसा आदिले बनेको सामान \"धातु, माटोका भाँडा र सिसाको फोहोर\", अरू सबै \"जल्ने फोहोर\" हो।"
+ },
+ "100％プラスチック素材のものは「資源プラスチック」、金属・陶器・ガラス等でできているものは「金属・陶器・ガラスごみ」、そのほかは「燃やすごみ」です。なお、一辺の長さが30cmを超えるものは粗大ゴミです。": {
+  "en": "Items made 100% of plastic go to \"Resource plastic\", items made of metal, ceramics, glass, etc. go to \"Metal, ceramics & glass garbage\", and everything else is \"Burnable garbage\". Also, items with any side longer than 30cm are Bulky garbage.",
+  "ne": "पूरै (100%) प्लास्टिकले बनेको सामान \"पुन: प्रयोग हुने प्लास्टिक\", धातु, माटोका भाँडा, सिसा आदिले बनेको सामान \"धातु, माटोका भाँडा र सिसाको फोहोर\", अरू सबै \"जल्ने फोहोर\" हो। साथै, कुनै एक छेउ 30cm भन्दा लामो सामान ठूलो फोहोर हो।"
+ },
+ "100％プラスチック素材のものは「資源プラスチック」、金属・陶器・ガラス等でできているものは「金属・陶器・ガラスごみ」、そのほかは「燃やすごみ」です。なお、一辺の長さが30cmを超える場合は、粗大ごみです。": {
+  "en": "Items made 100% of plastic go to \"Resource plastic\", items made of metal, ceramics, glass, etc. go to \"Metal, ceramics & glass garbage\", and everything else is \"Burnable garbage\". Also, if any side is longer than 30cm, it is Bulky garbage.",
+  "ne": "पूरै (100%) प्लास्टिकले बनेको सामान \"पुन: प्रयोग हुने प्लास्टिक\", धातु, माटोका भाँडा, सिसा आदिले बनेको सामान \"धातु, माटोका भाँडा र सिसाको फोहोर\", अरू सबै \"जल्ने फोहोर\" हो। साथै, कुनै एक छेउ 30cm भन्दा लामो भए ठूलो फोहोर हो।"
+ },
+ "100％プラスチック素材のものは「資源プラスチック」、金属・陶器・ガラス等でできているものは「金属・陶器・ガラスごみ」、そのほかは「燃やすごみ」です。プラスチック素材でも汚れがとれないものは「燃やすごみ」でお出しください。": {
+  "en": "Items made 100% of plastic go to \"Resource plastic\", items made of metal, ceramics, glass, etc. go to \"Metal, ceramics & glass garbage\", and everything else is \"Burnable garbage\". Even plastic items should go out as \"Burnable garbage\" if the dirt does not come off.",
+  "ne": "पूरै (100%) प्लास्टिकले बनेको सामान \"पुन: प्रयोग हुने प्लास्टिक\", धातु, माटोका भाँडा, सिसा आदिले बनेको सामान \"धातु, माटोका भाँडा र सिसाको फोहोर\", अरू सबै \"जल्ने फोहोर\" हो। प्लास्टिकको भए पनि फोहोर नहट्ने सामान \"जल्ने फोहोर\" मा फाल्नुहोस्।"
+ },
+ "100％プラスチック素材のものは「資源プラスチック」、金属・陶器・ガラス等でできているものは「金属・陶器・ガラスごみ」です。": {
+  "en": "Items made 100% of plastic go to \"Resource plastic\", and items made of metal, ceramics, glass, etc. go to \"Metal, ceramics & glass garbage\".",
+  "ne": "पूरै (100%) प्लास्टिकले बनेको सामान \"पुन: प्रयोग हुने प्लास्टिक\", धातु, माटोका भाँडा, सिसा आदिले बनेको सामान \"धातु, माटोका भाँडा र सिसाको फोहोर\"।"
+ },
+ "100％プラスチック素材のものは「資源プラスチック」、金属・陶器・ガラス等でできているものは「金属・陶器・ガラスごみ」です。なお、一辺の長さが30cmを超える場合は、粗大ごみです。": {
+  "en": "Items made 100% of plastic go to \"Resource plastic\", and items made of metal, ceramics, glass, etc. go to \"Metal, ceramics & glass garbage\". Also, if any side is longer than 30cm, it is Bulky garbage.",
+  "ne": "पूरै (100%) प्लास्टिकले बनेको सामान \"पुन: प्रयोग हुने प्लास्टिक\", धातु, माटोका भाँडा, सिसा आदिले बनेको सामान \"धातु, माटोका भाँडा र सिसाको फोहोर\"। साथै, कुनै एक छेउ 30cm भन्दा लामो भए ठूलो फोहोर हो।"
+ },
+ "180cmを超えるものは、管轄の清掃事務所・清掃センターに相談してください。": {
+  "en": "Items longer than 180cm: please consult the sanitation office (清掃事務所) or cleaning center (清掃センター) in charge of your area.",
+  "ne": "180cm भन्दा लामो सामानका लागि आफ्नो क्षेत्रको सफाइ कार्यालय (清掃事務所) वा सफाइ केन्द्र (清掃センター) मा सोध्नुहोस्।"
+ },
+ "180cmを超える場合は、管轄の清掃事務所・清掃センターに相談してください。": {
+  "en": "If it is longer than 180cm, please consult the sanitation office (清掃事務所) or cleaning center (清掃センター) in charge of your area.",
+  "ne": "180cm भन्दा लामो भए आफ्नो क्षेत्रको सफाइ कार्यालय (清掃事務所) वा सफाइ केन्द्र (清掃センター) मा सोध्नुहोस्।"
+ },
+ "180cm以下に切断してください。": {
+  "en": "Cut to 180cm or less.",
+  "ne": "180cm वा सोभन्दा छोटो हुने गरी काट्नुहोस्।"
+ },
+ "1辺50cm以内に切断してください": {
+  "en": "Cut so that each side is within 50cm.",
+  "ne": "हरेक छेउ 50cm भित्र हुने गरी काट्नुहोस्।"
+ },
+ "1辺50cm以内に切断すれば「燃やすごみ」": {
+  "en": "If cut so that each side is within 50cm: \"Burnable garbage\".",
+  "ne": "हरेक छेउ 50cm भित्र हुने गरी काटे \"जल्ने फोहोर\"।"
+ },
+ "1辺50cm以内の場合は「燃やすごみ」": {
+  "en": "If each side is within 50cm: \"Burnable garbage\".",
+  "ne": "हरेक छेउ 50cm भित्र भए \"जल्ने फोहोर\"।"
+ },
+ "4つ折りにし、チラシは新聞に挟んでください。": {
+  "en": "Fold in four, and put flyers inside the newspaper.",
+  "ne": "चार पट्ट पारेर पट्याउनुहोस्, विज्ञापन पर्चा अखबारभित्र राख्नुहोस्।"
+ },
+ "50cm以下にしてください。多量の場合は有料です。": {
+  "en": "Make it 50cm or less. Large amounts cost a fee.",
+  "ne": "50cm वा सोभन्दा सानो बनाउनुहोस्। धेरै मात्रामा भए शुल्क लाग्छ।"
+ },
+ "50cm以内に切断してください。それ以上の大きさの場合は「粗大ごみ」": {
+  "en": "Cut to within 50cm. If bigger than that: \"Bulky garbage (booking needed)\".",
+  "ne": "50cm भित्र काट्नुहोस्। त्योभन्दा ठूलो भए \"ठूलो फोहोर (बुकिङ चाहिन्छ)\"।"
+ },
+ "DVDなどの複合機器も含む": {
+  "en": "Includes combined devices such as DVD combos.",
+  "ne": "DVD जस्ता जोडिएका (combo) उपकरण पनि पर्छन्।"
+ },
+ "※ホチキス以外の金具は取り外し、材質に応じて「燃やすごみ」または「燃やさないごみ」で処分してください。": {
+  "en": "※ Remove metal parts other than staples, and throw them away as \"Burnable garbage\" or \"Non-burnable garbage\" depending on the material.",
+  "ne": "※ स्टेपलर पिनबाहेकका धातुका भाग निकाल्नुहोस्, र सामग्री अनुसार \"जल्ने फोहोर\" वा \"नजल्ने फोहोर\" मा फाल्नुहोस्।"
+ },
+ "※農家が使用していたものは排出禁止物": {
+  "en": "※ Items used by farmers are prohibited items (cannot be put out).",
+  "ne": "※ किसानले प्रयोग गरेको सामान फाल्न नमिल्ने सामान (排出禁止物) हो।"
+ },
+ "「PCリサイクル対象品」市で収集処理しないごみのページ参照": {
+  "en": "\"PC recycling item\" (PCリサイクル対象品). See the page \"Garbage the city does not collect\" (市で収集処理しないごみ).",
+  "ne": "\"PC पुनर्चक्रणमा पर्ने सामान\" (PCリサイクル対象品)। \"सहरले नउठाउने फोहोर\" (市で収集処理しないごみ) पेज हेर्नुहोस्।"
+ },
+ "「PCリサイクル対象製品」市で収集処理しないごみのページ参照 対象外は「特定5品目」": {
+  "en": "\"PC recycling product\" (PCリサイクル対象製品). See the page \"Garbage the city does not collect\" (市で収集処理しないごみ). Items not covered go to \"Special 5 items\".",
+  "ne": "\"PC पुनर्चक्रणमा पर्ने सामान\" (PCリサイクル対象製品)। \"सहरले नउठाउने फोहोर\" (市で収集処理しないごみ) पेज हेर्नुहोस्। नपर्ने सामान \"विशेष ५ वस्तु\" मा।"
+ },
+ "「PCリサイクル法対象品」市で収集処理しないごみのページ参照": {
+  "en": "\"Item covered by the PC Recycling Law\" (PCリサイクル法対象品). See the page \"Garbage the city does not collect\" (市で収集処理しないごみ).",
+  "ne": "\"PC पुनर्चक्रण कानुनमा पर्ने सामान\" (PCリサイクル法対象品)। \"सहरले नउठाउने फोहोर\" (市で収集処理しないごみ) पेज हेर्नुहोस्।"
+ },
+ "「プラマーク」がついていて、感染のおそれがないものに限る 感染のおそれがあるものは、かかりつけの医療機関へ": {
+  "en": "Only items with the \"プラ mark\" and no risk of infection. Items that may be infectious: take them to your regular clinic or hospital.",
+  "ne": "\"プラ चिन्ह\" भएको र सङ्क्रमणको डर नभएको सामान मात्र। सङ्क्रमणको डर भएको सामान आफू जाने गरेको अस्पताल/क्लिनिकमा लैजानुहोस्।"
+ },
+ "「プラマーク」がついているもの": {
+  "en": "Items with the \"プラ mark\".",
+  "ne": "\"プラ चिन्ह\" भएको सामान।"
+ },
+ "「二輪車コールセンター」にご相談してください 市で収集処理しないごみのページ参照": {
+  "en": "Please consult the \"Motorcycle Call Center\" (二輪車コールセンター). See the page \"Garbage the city does not collect\" (市で収集処理しないごみ).",
+  "ne": "\"मोटरसाइकल कल सेन्टर\" (二輪車コールセンター) मा सोध्नुहोस्। \"सहरले नउठाउने फोहोर\" (市で収集処理しないごみ) पेज हेर्नुहोस्।"
+ },
+ "「家電リサイクル法対象品」市で収集処理しないごみのページ参照": {
+  "en": "Item covered by the Home Appliance Recycling Law (家電リサイクル法). See the page \"Garbage the city does not collect\" (市で収集処理しないごみ).",
+  "ne": "घरेलु उपकरण पुनर्चक्रण कानुन (家電リサイクル法) मा पर्ने सामान। \"सहरले नउठाउने फोहोर\" (市で収集処理しないごみ) पेज हेर्नुहोस्।"
+ },
+ "「家電リサイクル法対象製品」市で収集処理しないごみのページ参照": {
+  "en": "Item covered by the Home Appliance Recycling Law (家電リサイクル法). See the page \"Garbage the city does not collect\" (市で収集処理しないごみ).",
+  "ne": "घरेलु उपकरण पुनर्चक्रण कानुन (家電リサイクル法) मा पर्ने सामान। \"सहरले नउठाउने फोहोर\" (市で収集処理しないごみ) पेज हेर्नुहोस्।"
+ },
+ "「枝葉・草」の出し方を参照": {
+  "en": "See how to put out \"Branches, leaves & grass\" (枝葉・草).",
+  "ne": "\"हाँगा, पात र घाँस\" (枝葉・草) फाल्ने तरिका हेर्नुहोस्।"
+ },
+ "お酒のパック（アルミコーティング）・紙コップ（防水加工）・汚れがとれない紙等は、燃やすごみにお出しください。": {
+  "en": "Sake cartons (aluminium-coated), paper cups (waterproofed), paper whose dirt does not come off, etc. go out as Burnable garbage.",
+  "ne": "रक्सी (साके) को कार्टुन (भित्र एल्मुनियम), कागजको कप (पानी नछिर्ने), फोहोर नहट्ने कागज आदि जल्ने फोहोरमा फाल्नुहोस्।"
+ },
+ "つぶして出してください": {
+  "en": "Crush it flat before putting it out.",
+  "ne": "थिचेर चेप्टो पारेर फाल्नुहोस्।"
+ },
+ "なるべく中身を使い切ってお出しください。 （使い切っていなくても回収します。）": {
+  "en": "Please use up the contents as much as possible before putting it out. (We collect it even if it is not used up.)",
+  "ne": "सकेसम्म भित्रको सामान सकाएर फाल्नुहोस्। (नसकिएको भए पनि उठाइन्छ।)"
+ },
+ "なるべく中身を使い切ってお出しください。（使い切っていなくても回収します。）": {
+  "en": "Please use up the contents as much as possible before putting it out. (We collect it even if it is not used up.)",
+  "ne": "सकेसम्म भित्रको सामान सकाएर फाल्नुहोस्। (नसकिएको भए पनि उठाइन्छ।)"
+ },
+ "なるべく販売店にお返しください": {
+  "en": "Please return it to the store if possible.",
+  "ne": "सकेसम्म पसलमै फिर्ता गर्नुहोस्।"
+ },
+ "なるべく販売店に返却してください": {
+  "en": "Please return it to the store if possible.",
+  "ne": "सकेसम्म पसलमै फिर्ता गर्नुहोस्।"
+ },
+ "なるべく販売店へ返却してください": {
+  "en": "Please return it to the store if possible.",
+  "ne": "सकेसम्म पसलमै फिर्ता गर्नुहोस्।"
+ },
+ "ふたは「燃やさないごみ」": {
+  "en": "Lids: \"Non-burnable garbage\".",
+  "ne": "बिर्को \"नजल्ने फोहोर\"।"
+ },
+ "ふた（銀紙）は「燃やすごみ」": {
+  "en": "Lids (foil): \"Burnable garbage\".",
+  "ne": "बिर्को (चाँदी रङको पन्नी) \"जल्ने फोहोर\"।"
+ },
+ "エアバッグなし、または動作後に限る エアバッグ未作動のものは ごみ処理施設にご連絡ください": {
+  "en": "Only if there is no airbag, or the airbag has already gone off. If the airbag has not gone off, contact the garbage treatment facility.",
+  "ne": "एयरब्याग नभएको वा एयरब्याग खुलिसकेको भए मात्र। एयरब्याग नखुलेको भए फोहोर प्रशोधन केन्द्रमा सम्पर्क गर्नुहोस्।"
+ },
+ "カセット・カートリッジ式に限るCD・DVD・BDのディスクは「燃やすごみ」": {
+  "en": "Only cassette/cartridge types. CD, DVD and BD discs: \"Burnable garbage\".",
+  "ne": "क्यासेट/कार्ट्रिज प्रकारको मात्र। CD, DVD र BD डिस्क \"जल्ने फोहोर\"।"
+ },
+ "カーショップ・ガソリンスタンドなどの販売店にご相談ください": {
+  "en": "Please consult the seller, such as a car shop or gas station.",
+  "ne": "कार पसल, पेट्रोल पम्प जस्ता बेच्ने ठाउँमा सोध्नुहोस्।"
+ },
+ "ガラス製は「燃やさないごみ」": {
+  "en": "Glass ones: \"Non-burnable garbage\".",
+  "ne": "सिसाको सामान \"नजल्ने फोहोर\"।"
+ },
+ "ガラス製は「燃やさないごみ」指定袋に入らない場合は「粗大ごみ」": {
+  "en": "Glass ones: \"Non-burnable garbage\". If it does not fit in the designated bag: \"Bulky garbage (booking needed)\".",
+  "ne": "सिसाको सामान \"नजल्ने फोहोर\"। तोकिएको झोलामा नअटाए \"ठूलो फोहोर (बुकिङ चाहिन्छ)\"।"
+ },
+ "ガラス製・金属製は「燃やさないごみ」": {
+  "en": "Glass or metal ones: \"Non-burnable garbage\".",
+  "ne": "सिसा वा धातुको सामान \"नजल्ने फोहोर\"।"
+ },
+ "キヤノン、セイコーエプソン、デル、日本HP、ブラザー工業の純正カートリッジが対象です。専用回収BOXに入れてください。": {
+  "en": "Covers genuine cartridges from Canon, Seiko Epson, Dell, HP Japan (日本HP) and Brother Industries. Put them in the special collection box.",
+  "ne": "Canon, Seiko Epson, Dell, HP Japan (日本HP) र Brother Industries का आफ्नै (असली) कार्ट्रिज मात्र। विशेष सङ्कलन बाकसमा हाल्नुहोस्।"
+ },
+ "クッション・ソファー等の中身": {
+  "en": "The stuffing of cushions, sofas, etc.",
+  "ne": "कुसन, सोफा आदिको भित्रको भराइ।"
+ },
+ "コードは1m以内に切断してください": {
+  "en": "Cut cords to within 1m.",
+  "ne": "तार (कर्ड) 1m भित्र काट्नुहोस्।"
+ },
+ "スノーボード用靴（ソフト）は「燃やすごみ」": {
+  "en": "Snowboard boots (soft): \"Burnable garbage\".",
+  "ne": "स्नोबोर्डको जुत्ता (नरम) \"जल्ने फोहोर\"।"
+ },
+ "セロファン、緩衝材等、紙以外の素材を外した封筒は、古紙（資源）として回収しています。": {
+  "en": "Envelopes with non-paper materials (cellophane, padding, etc.) removed are collected as old paper (resource).",
+  "ne": "सेलोफेन, कुसन (緩衝材) जस्ता कागज नभएका भाग निकालेको खाम पुरानो कागज (पुन: प्रयोग) को रूपमा उठाइन्छ।"
+ },
+ "データは消去してから出してください": {
+  "en": "Erase the data before putting it out.",
+  "ne": "डाटा मेटाएपछि मात्र फाल्नुहोस्।"
+ },
+ "データを消去してから出してください": {
+  "en": "Erase the data before putting it out.",
+  "ne": "डाटा मेटाएपछि मात्र फाल्नुहोस्।"
+ },
+ "データを消去してから出してください 電池類は外して、電池類は「特定5品目」外せない場合は本体ごと「特定５品目」": {
+  "en": "Erase the data before putting it out. Remove the batteries; batteries go to \"Special 5 items\". If the batteries cannot be removed, put out the whole item as \"Special 5 items\".",
+  "ne": "डाटा मेटाएपछि मात्र फाल्नुहोस्। ब्याट्री निकाल्नुहोस्, ब्याट्री \"विशेष ५ वस्तु\" मा। ब्याट्री निकाल्न नसके पूरै सामान \"विशेष ५ वस्तु\" मा।"
+ },
+ "ノズル・詰替え用容器も含む": {
+  "en": "Includes nozzles and refill containers.",
+  "ne": "नोजल र रिफिलको भाँडा पनि पर्छन्।"
+ },
+ "ノートなどの雑紙は、雑誌の間に挟んでください。": {
+  "en": "Put mixed paper such as notebooks inside the magazines.",
+  "ne": "कापी जस्ता अन्य कागज पत्रिकाभित्र राख्नुहोस्।"
+ },
+ "ハンドバッグ・リュックサックなど": {
+  "en": "Handbags, backpacks, etc.",
+  "ne": "ह्यान्डब्याग, पिठ्युँमा बोक्ने झोला आदि।"
+ },
+ "プラスチック製などは「燃やすごみ」": {
+  "en": "Plastic ones, etc.: \"Burnable garbage\".",
+  "ne": "प्लास्टिक आदिको सामान \"जल्ने फोहोर\"।"
+ },
+ "プラスチック製の使い捨ての容器は「プラマーク容器包装」": {
+  "en": "Disposable plastic containers: \"Plastic packaging (プラ mark)\".",
+  "ne": "एकपटक प्रयोग गरेर फाल्ने प्लास्टिकको भाँडा \"प्लास्टिक प्याकेजिङ (プラ चिन्ह)\"।"
+ },
+ "プラスチック製は「プラマーク容器包装」": {
+  "en": "Plastic ones: \"Plastic packaging (プラ mark)\".",
+  "ne": "प्लास्टिकको सामान \"प्लास्टिक प्याकेजिङ (プラ चिन्ह)\"।"
+ },
+ "プラスチック製は「燃やすごみ」": {
+  "en": "Plastic ones: \"Burnable garbage\".",
+  "ne": "प्लास्टिकको सामान \"जल्ने फोहोर\"।"
+ },
+ "プラスチック製は「燃やすごみ」指定袋に入らない場合は「粗大ごみ」": {
+  "en": "Plastic ones: \"Burnable garbage\". If it does not fit in the designated bag: \"Bulky garbage (booking needed)\".",
+  "ne": "प्लास्टिकको सामान \"जल्ने फोहोर\"। तोकिएको झोलामा नअटाए \"ठूलो फोहोर (बुकिङ चाहिन्छ)\"।"
+ },
+ "プラスチック製は「燃やすごみ」電池類は外して、電池類は「特定5品目」": {
+  "en": "Plastic ones: \"Burnable garbage\". Remove the batteries; batteries go to \"Special 5 items\".",
+  "ne": "प्लास्टिकको सामान \"जल्ने फोहोर\"। ब्याट्री निकाल्नुहोस्, ब्याट्री \"विशेष ५ वस्तु\" मा।"
+ },
+ "プラスチック製は「資源プラスチック」、紙製や汚れの取れないものは「燃やすごみ」です。": {
+  "en": "Plastic ones: \"Resource plastic\"; paper ones or ones whose dirt does not come off: \"Burnable garbage\".",
+  "ne": "प्लास्टिकको सामान \"पुन: प्रयोग हुने प्लास्टिक\", कागजको वा फोहोर नहट्ने सामान \"जल्ने फोहोर\"।"
+ },
+ "プラスチック製・木製は「燃やすごみ」": {
+  "en": "Plastic or wooden ones: \"Burnable garbage\".",
+  "ne": "प्लास्टिक वा काठको सामान \"जल्ने फोहोर\"।"
+ },
+ "プラスチック製（手動）は「燃やすごみ」電池類が外せない場合は本体ごと「特定5品目」": {
+  "en": "Plastic (manual) ones: \"Burnable garbage\". If the batteries cannot be removed, put out the whole item as \"Special 5 items\".",
+  "ne": "प्लास्टिकको (हातले चलाउने) सामान \"जल्ने फोहोर\"। ब्याट्री निकाल्न नसके पूरै सामान \"विशेष ५ वस्तु\" मा।"
+ },
+ "プラマークがあるものは「プラマーク容器包装」金属製は「燃やさないごみ」": {
+  "en": "Items with the プラ mark: \"Plastic packaging (プラ mark)\". Metal ones: \"Non-burnable garbage\".",
+  "ne": "プラ चिन्ह भएको सामान \"प्लास्टिक प्याकेजिङ (プラ चिन्ह)\"। धातुको सामान \"नजल्ने फोहोर\"।"
+ },
+ "プラマークがついているもの プラマークがない場合は「燃やすごみ」": {
+  "en": "Items with the プラ mark. If there is no プラ mark: \"Burnable garbage\".",
+  "ne": "プラ चिन्ह भएको सामान। プラ चिन्ह नभए \"जल्ने फोहोर\"।"
+ },
+ "プラマークがついているものは「プラマーク容器包装」": {
+  "en": "Items with the プラ mark: \"Plastic packaging (プラ mark)\".",
+  "ne": "プラ चिन्ह भएको सामान \"प्लास्टिक प्याकेजिङ (プラ चिन्ह)\"।"
+ },
+ "プラマークがついてないものは「燃やすごみ」": {
+  "en": "Items without the プラ mark: \"Burnable garbage\".",
+  "ne": "プラ चिन्ह नभएको सामान \"जल्ने फोहोर\"।"
+ },
+ "プラマークが付いている場合は「プラマーク容器包装」": {
+  "en": "If it has the プラ mark: \"Plastic packaging (プラ mark)\".",
+  "ne": "プラ चिन्ह भए \"प्लास्टिक प्याकेजिङ (プラ चिन्ह)\"।"
+ },
+ "ポリ袋は「燃やすごみ」": {
+  "en": "Plastic bags: \"Burnable garbage\".",
+  "ne": "प्लास्टिकको झोला (ポリ袋) \"जल्ने फोहोर\"।"
+ },
+ "ポータブルMDプレイヤーは、使用済み小型電子機器等として区施設の窓口または特別出張所に設置した専用回収ボックスで回収しています。": {
+  "en": "Portable MD players are collected as used small electronic devices in special collection boxes at ward facility counters or branch offices (特別出張所).",
+  "ne": "पोर्टेबल MD प्लेयर पुरानो सानो इलेक्ट्रोनिक उपकरणको रूपमा वडाका कार्यालयका काउन्टर वा शाखा कार्यालय (特別出張所) मा राखिएको विशेष सङ्कलन बाकसमा उठाइन्छ।"
+ },
+ "ポータブルビデオカメラは使用済小型電子機器等として区施設の窓口または特別出張所に設置した専用回収ボックスで回収しています。": {
+  "en": "Portable video cameras are collected as used small electronic devices in special collection boxes at ward facility counters or branch offices (特別出張所).",
+  "ne": "पोर्टेबल भिडियो क्यामेरा पुरानो सानो इलेक्ट्रोनिक उपकरणको रूपमा वडाका कार्यालयका काउन्टर वा शाखा कार्यालय (特別出張所) मा राखिएको विशेष सङ्कलन बाकसमा उठाइन्छ।"
+ },
+ "リサイクルが義務付けられています。": {
+  "en": "Recycling is required by law.",
+  "ne": "पुनर्चक्रण (रिसाइकल) गर्नैपर्छ।"
+ },
+ "リサイクルが義務付けられます。": {
+  "en": "Recycling is required.",
+  "ne": "पुनर्चक्रण (रिसाइकल) गर्नैपर्छ।"
+ },
+ "一日中十分水に浸し、収集員に手渡しでお出しください。": {
+  "en": "Soak it fully in water for a whole day, and hand it directly to the collection staff.",
+  "ne": "पूरा एक दिन राम्ररी पानीमा भिजाउनुहोस्, र फोहोर उठाउने कर्मचारीको हातमै दिनुहोस्।"
+ },
+ "一辺の長さが30cmを超える場合は、粗大ごみです。": {
+  "en": "If any side is longer than 30cm, it is Bulky garbage.",
+  "ne": "कुनै एक छेउ 30cm भन्दा लामो भए ठूलो फोहोर हो।"
+ },
+ "一辺の長さが30cmを超える場合は、粗大ごみです。 割れたものは新聞紙等に包んで「危険」と表示してください。": {
+  "en": "If any side is longer than 30cm, it is Bulky garbage. Wrap broken ones in newspaper, etc. and mark them 「危険」 (danger).",
+  "ne": "कुनै एक छेउ 30cm भन्दा लामो भए ठूलो फोहोर हो। फुटेको सामान अखबार आदिमा बेरेर 「危険」 (खतरा) लेख्नुहोस्।"
+ },
+ "一辺の長さが30cmを超える場合は、粗大ごみです。集団回収で「古布」としても回収しています。": {
+  "en": "If any side is longer than 30cm, it is Bulky garbage. It is also collected as \"old cloth\" (古布) in community group collection (集団回収).",
+  "ne": "कुनै एक छेउ 30cm भन्दा लामो भए ठूलो फोहोर हो। समुदायको सामूहिक सङ्कलन (集団回収) मा \"पुरानो कपडा\" (古布) को रूपमा पनि उठाइन्छ।"
+ },
+ "一辺の長さがおおむね30cmを超えるもの。": {
+  "en": "Items with any side longer than about 30cm.",
+  "ne": "कुनै एक छेउ करिब 30cm भन्दा लामो सामान।"
+ },
+ "中の灰は水に濡らして「燃やすごみ」": {
+  "en": "Wet the ash inside with water and put it out as \"Burnable garbage\".",
+  "ne": "भित्रको खरानी पानीले भिजाएर \"जल्ने फोहोर\" मा फाल्नुहोस्।"
+ },
+ "中は空にしてください 食用油の空き缶は「飲食用缶」指定袋に入らない場合は「粗大ごみ」": {
+  "en": "Empty it. Empty cooking-oil cans go to \"Food/drink cans\" (飲食用缶). If it does not fit in the designated bag: \"Bulky garbage (booking needed)\".",
+  "ne": "भित्र खाली गर्नुहोस्। खाने तेलको खाली क्यान \"खानेपिउने क्यान\" (飲食用缶) मा। तोकिएको झोलामा नअटाए \"ठूलो फोहोर (बुकिङ चाहिन्छ)\"।"
+ },
+ "中身の見える透明・半透明の袋に入れてシュレッダー紙だけ入れて出してください。": {
+  "en": "Put only shredded paper into a clear or semi-clear bag that shows the contents, and put it out.",
+  "ne": "भित्र देखिने पारदर्शी वा अर्ध-पारदर्शी झोलामा श्रेडर गरेको कागज मात्र हालेर फाल्नुहोस्।"
+ },
+ "中身は「燃やすごみ」": {
+  "en": "The contents: \"Burnable garbage\".",
+  "ne": "भित्रको सामान \"जल्ने फोहोर\"।"
+ },
+ "中身は使い切ってください": {
+  "en": "Use up the contents.",
+  "ne": "भित्रको सामान पूरै सकाउनुहोस्।"
+ },
+ "中身は新聞紙などに浸して「燃やすごみ」": {
+  "en": "Soak the contents into newspaper, etc. and put out as \"Burnable garbage\".",
+  "ne": "भित्रको सामान अखबार आदिमा सोसाएर \"जल्ने फोहोर\" मा फाल्नुहोस्।"
+ },
+ "中身を使い切ってお出しください。": {
+  "en": "Use up the contents before putting it out.",
+  "ne": "भित्रको सामान पूरै सकाएर फाल्नुहोस्।"
+ },
+ "中身を使い切ってください": {
+  "en": "Use up the contents.",
+  "ne": "भित्रको सामान पूरै सकाउनुहोस्।"
+ },
+ "中身を使い切ってください。": {
+  "en": "Use up the contents.",
+  "ne": "भित्रको सामान पूरै सकाउनुहोस्।"
+ },
+ "中身を空にしてください": {
+  "en": "Empty the contents.",
+  "ne": "भित्रको सामान खाली गर्नुहोस्।"
+ },
+ "中身を空にしてください 指定袋に入らない場合は「粗大ごみ」": {
+  "en": "Empty the contents. If it does not fit in the designated bag: \"Bulky garbage (booking needed)\".",
+  "ne": "भित्रको सामान खाली गर्नुहोस्। तोकिएको झोलामा नअटाए \"ठूलो फोहोर (बुकिङ चाहिन्छ)\"।"
+ },
+ "中身を空にしてください 金属製は「燃やさないごみ」指定袋に入らない場合は「粗大ごみ」": {
+  "en": "Empty the contents. Metal ones: \"Non-burnable garbage\". If it does not fit in the designated bag: \"Bulky garbage (booking needed)\".",
+  "ne": "भित्रको सामान खाली गर्नुहोस्। धातुको सामान \"नजल्ने फोहोर\"। तोकिएको झोलामा नअटाए \"ठूलो फोहोर (बुकिङ चाहिन्छ)\"।"
+ },
+ "二輪車リサイクルコールセンターへお問い合わせください。 電話 050-3000-0727": {
+  "en": "Please contact the Motorcycle Recycling Call Center (二輪車リサイクルコールセンター). Tel: 050-3000-0727",
+  "ne": "मोटरसाइकल पुनर्चक्रण कल सेन्टर (二輪車リサイクルコールセンター) मा सम्पर्क गर्नुहोस्। फोन: 050-3000-0727"
+ },
+ "使用済小型充電式電池等として、区施設の窓口または特別出張所に設置した専用回収ボックスで回収しています。": {
+  "en": "Collected as used small rechargeable batteries, etc. in special collection boxes at ward facility counters or branch offices (特別出張所).",
+  "ne": "पुरानो सानो चार्ज गर्ने ब्याट्री आदिको रूपमा वडाका कार्यालयका काउन्टर वा शाखा कार्यालय (特別出張所) मा राखिएको विशेष सङ्कलन बाकसमा उठाइन्छ।"
+ },
+ "使用済小型充電式電池等として、区施設の窓口または特別出張所に設置した専用回収ボックスで回収しています。 また、販売店でも回収しています。": {
+  "en": "Collected as used small rechargeable batteries, etc. in special collection boxes at ward facility counters or branch offices (特別出張所). Stores also collect them.",
+  "ne": "पुरानो सानो चार्ज गर्ने ब्याट्री आदिको रूपमा वडाका कार्यालयका काउन्टर वा शाखा कार्यालय (特別出張所) मा राखिएको विशेष सङ्कलन बाकसमा उठाइन्छ। पसलहरूले पनि उठाउँछन्।"
+ },
+ "使用済小型電子機器等として区施設の窓口または特別出張所に設置した専用回収ボックスで回収しています。": {
+  "en": "Collected as used small electronic devices, etc. in special collection boxes at ward facility counters or branch offices (特別出張所).",
+  "ne": "पुरानो सानो इलेक्ट्रोनिक उपकरण आदिको रूपमा वडाका कार्यालयका काउन्टर वा शाखा कार्यालय (特別出張所) मा राखिएको विशेष सङ्कलन बाकसमा उठाइन्छ।"
+ },
+ "使用済小型電子機器等として区施設の窓口または特別出張所に設置した専用回収ボックスで回収しています。また、販売店等でも回収しています。": {
+  "en": "Collected as used small electronic devices, etc. in special collection boxes at ward facility counters or branch offices (特別出張所). Stores, etc. also collect them.",
+  "ne": "पुरानो सानो इलेक्ट्रोनिक उपकरण आदिको रूपमा वडाका कार्यालयका काउन्टर वा शाखा कार्यालय (特別出張所) मा राखिएको विशेष सङ्कलन बाकसमा उठाइन्छ। पसल आदिले पनि उठाउँछन्।"
+ },
+ "内側がアルミ製のものは「燃やすごみ」": {
+  "en": "Ones with aluminium on the inside: \"Burnable garbage\".",
+  "ne": "भित्रपट्टि एल्मुनियम भएको सामान \"जल्ने फोहोर\"।"
+ },
+ "内蔵プロジェクターで投影するテレビのこと": {
+  "en": "This means a TV that projects the picture with a built-in projector.",
+  "ne": "भित्रै प्रोजेक्टर भएर चित्र देखाउने टिभी।"
+ },
+ "冷房機能のあるものは「エアコン」製品に該当するため": {
+  "en": "Because items with a cooling function count as \"air conditioner\" (エアコン) products.",
+  "ne": "किनभने चिसो पार्ने सुविधा भएको सामान \"एयरकन्डिसनर\" (エアコン) मा पर्छ।"
+ },
+ "処理困難物です。専門事業者をご紹介します。": {
+  "en": "This is a hard-to-dispose item (処理困難物). We will introduce a specialist company.",
+  "ne": "यो फाल्न गाह्रो सामान (処理困難物) हो। विशेषज्ञ कम्पनी बताइदिन्छौं।"
+ },
+ "別袋に入れ「体温計」と表示してください。": {
+  "en": "Put it in a separate bag and mark it \"Thermometer\" (体温計).",
+  "ne": "छुट्टै झोलामा हालेर \"थर्मोमिटर\" (体温計) लेख्नुहोस्।"
+ },
+ "別袋に入れ「血圧計」と書いてください。": {
+  "en": "Put it in a separate bag and write \"Blood pressure monitor\" (血圧計).",
+  "ne": "छुट्टै झोलामा हालेर \"रक्तचाप नाप्ने मेसिन\" (血圧計) लेख्नुहोस्।"
+ },
+ "割れたものは「燃やさないごみ」": {
+  "en": "Broken ones: \"Non-burnable garbage\".",
+  "ne": "फुटेको सामान \"नजल्ने फोहोर\"।"
+ },
+ "割れたものは厚紙等に包んで【危険】と表示": {
+  "en": "Wrap broken ones in thick paper, etc. and mark them 「危険」 (danger).",
+  "ne": "फुटेको सामान बाक्लो कागज आदिमा बेरेर 「危険」 (खतरा) लेख्नुहोस्।"
+ },
+ "医療機関は自己処理となります": {
+  "en": "Medical institutions must dispose of these themselves.",
+  "ne": "अस्पताल/क्लिनिकले आफैं फाल्नुपर्छ।"
+ },
+ "厚さ5mm未満で100％プラスチック素材のものは「資源プラスチック」、そのほかは「燃やすごみ」です。": {
+  "en": "Items less than 5mm thick and made 100% of plastic go to \"Resource plastic\"; everything else is \"Burnable garbage\".",
+  "ne": "5mm भन्दा पातलो र पूरै (100%) प्लास्टिकले बनेको सामान \"पुन: प्रयोग हुने प्लास्टिक\", अरू सबै \"जल्ने फोहोर\" हो।"
+ },
+ "厚紙などで包み「危険」と表示してください。": {
+  "en": "Wrap in thick paper, etc. and mark it 「危険」 (danger).",
+  "ne": "बाक्लो कागज आदिमा बेरेर 「危険」 (खतरा) लेख्नुहोस्।"
+ },
+ "厚紙等に包んで【危険】と表示": {
+  "en": "Wrap in thick paper, etc. and mark it 「危険」 (danger).",
+  "ne": "बाक्लो कागज आदिमा बेरेर 「危険」 (खतरा) लेख्नुहोस्।"
+ },
+ "各辺の長さが30cm以下の場合は、燃やすごみです。": {
+  "en": "If every side is 30cm or less, it is Burnable garbage.",
+  "ne": "हरेक छेउ 30cm वा सोभन्दा कम भए जल्ने फोहोर हो।"
+ },
+ "各辺の長さが30cm以下の場合は、金属・陶器・ガラスごみです。": {
+  "en": "If every side is 30cm or less, it is Metal, ceramics & glass garbage.",
+  "ne": "हरेक छेउ 30cm वा सोभन्दा कम भए धातु, माटोका भाँडा र सिसाको फोहोर हो।"
+ },
+ "圧着ハガキは「燃やすごみ」": {
+  "en": "Pressure-sealed postcards (圧着ハガキ): \"Burnable garbage\".",
+  "ne": "थिचेर टाँसिएको पोस्टकार्ड (圧着ハガキ) \"जल्ने फोहोर\"।"
+ },
+ "大きいものは「排出禁止物」": {
+  "en": "Large ones are prohibited items (cannot be put out).",
+  "ne": "ठूलो सामान फाल्न नमिल्ने सामान (排出禁止物) हो।"
+ },
+ "大部分がプラスチック製の場合は「燃やすごみ」": {
+  "en": "If it is mostly plastic: \"Burnable garbage\".",
+  "ne": "धेरैजसो भाग प्लास्टिकको भए \"जल्ने फोहोर\"।"
+ },
+ "安全のため、1つずつ両面にテープを貼って出してください": {
+  "en": "For safety, put tape on both sides of each one before putting them out.",
+  "ne": "सुरक्षाका लागि हरेकको दुवैतिर टेप टाँसेर फाल्नुहोस्।"
+ },
+ "専門事事業者をご紹介します。": {
+  "en": "We will introduce a specialist company.",
+  "ne": "विशेषज्ञ कम्पनी बताइदिन्छौं।"
+ },
+ "専門事業者をご紹介します。": {
+  "en": "We will introduce a specialist company.",
+  "ne": "विशेषज्ञ कम्पनी बताइदिन्छौं।"
+ },
+ "小型家電製品は、金属・陶器・ガラスごみにお出しください。": {
+  "en": "Small home appliances go out as Metal, ceramics & glass garbage.",
+  "ne": "साना घरेलु बिजुली सामान धातु, माटोका भाँडा र सिसाको फोहोरमा फाल्नुहोस्।"
+ },
+ "必ずビニールを剥がしてお出しください。": {
+  "en": "Always peel off the plastic film before putting it out.",
+  "ne": "प्लास्टिकको खोल (भिनाइल) अनिवार्य रूपमा निकालेर फाल्नुहोस्।"
+ },
+ "必ず使い切り別の袋に入れ、「危険」と表示してください。": {
+  "en": "Always use it up, put it in a separate bag, and mark it 「危険」 (danger).",
+  "ne": "अनिवार्य रूपमा पूरै सकाएर, छुट्टै झोलामा हालेर 「危険」 (खतरा) लेख्नुहोस्।"
+ },
+ "感染性のおそれのあるものはかかりつけの医療機関・薬局にご相談ください。長いものは50cm以内に切断してください": {
+  "en": "For items that may be infectious, consult your regular clinic/hospital or pharmacy. Cut long items to within 50cm.",
+  "ne": "सङ्क्रमणको डर भएको सामानका लागि आफू जाने गरेको अस्पताल/क्लिनिक वा औषधि पसलमा सोध्नुहोस्। लामो सामान 50cm भित्र काट्नुहोस्।"
+ },
+ "折込チラシも一緒に出してください": {
+  "en": "Put out the flyers that came inside together with it.",
+  "ne": "भित्र आएका विज्ञापन पर्चा पनि सँगै फाल्नुहोस्।"
+ },
+ "指定袋に入らない場合は「粗大ごみ」": {
+  "en": "If it does not fit in the designated bag: \"Bulky garbage (booking needed)\".",
+  "ne": "तोकिएको झोलामा नअटाए \"ठूलो फोहोर (बुकिङ चाहिन्छ)\"।"
+ },
+ "指定袋に入らない場合は「粗大ごみ」木製・プラスチック製は「燃やすごみ」": {
+  "en": "If it does not fit in the designated bag: \"Bulky garbage (booking needed)\". Wooden or plastic ones: \"Burnable garbage\".",
+  "ne": "तोकिएको झोलामा नअटाए \"ठूलो फोहोर (बुकिङ चाहिन्छ)\"। काठ वा प्लास्टिकको सामान \"जल्ने फोहोर\"।"
+ },
+ "指定袋に入らない場合は「粗大ごみ」蛍光管は外して、蛍光管は「特定5品目」": {
+  "en": "If it does not fit in the designated bag: \"Bulky garbage (booking needed)\". Remove the fluorescent tubes; fluorescent tubes go to \"Special 5 items\".",
+  "ne": "तोकिएको झोलामा नअटाए \"ठूलो फोहोर (बुकिङ चाहिन्छ)\"। ट्युबलाइट (蛍光管) निकाल्नुहोस्, ट्युबलाइट \"विशेष ५ वस्तु\" मा।"
+ },
+ "指定袋に入らない場合は「粗大ごみ」蛍光管は外して「特定5品目」": {
+  "en": "If it does not fit in the designated bag: \"Bulky garbage (booking needed)\". Remove the fluorescent tubes and put them in \"Special 5 items\".",
+  "ne": "तोकिएको झोलामा नअटाए \"ठूलो फोहोर (बुकिङ चाहिन्छ)\"। ट्युबलाइट (蛍光管) निकालेर \"विशेष ५ वस्तु\" मा।"
+ },
+ "指定袋に入らない場合は「粗大ごみ」金属製は「燃やさないごみ」": {
+  "en": "If it does not fit in the designated bag: \"Bulky garbage (booking needed)\". Metal ones: \"Non-burnable garbage\".",
+  "ne": "तोकिएको झोलामा नअटाए \"ठूलो फोहोर (बुकिङ चाहिन्छ)\"। धातुको सामान \"नजल्ने फोहोर\"।"
+ },
+ "指定袋に入らない場合は「粗大ごみ」電池類が外せない場合は本体ごと「特定5品目」": {
+  "en": "If it does not fit in the designated bag: \"Bulky garbage (booking needed)\". If the batteries cannot be removed, put out the whole item as \"Special 5 items\".",
+  "ne": "तोकिएको झोलामा नअटाए \"ठूलो फोहोर (बुकिङ चाहिन्छ)\"। ब्याट्री निकाल्न नसके पूरै सामान \"विशेष ५ वस्तु\" मा।"
+ },
+ "指定袋に入らない場合は「粗大ごみ」電池類は外して、電池類は「特定5品目」": {
+  "en": "If it does not fit in the designated bag: \"Bulky garbage (booking needed)\". Remove the batteries; batteries go to \"Special 5 items\".",
+  "ne": "तोकिएको झोलामा नअटाए \"ठूलो फोहोर (बुकिङ चाहिन्छ)\"। ब्याट्री निकाल्नुहोस्, ब्याट्री \"विशेष ५ वस्तु\" मा।"
+ },
+ "指定袋に入るもので、プラスチック製は「燃やすごみ」、金属製は「燃やさないごみ」": {
+  "en": "Items that fit in the designated bag: plastic ones are \"Burnable garbage\", metal ones are \"Non-burnable garbage\".",
+  "ne": "तोकिएको झोलामा अटाउने सामानमध्ये प्लास्टिकको \"जल्ने फोहोर\", धातुको \"नजल्ने फोहोर\"।"
+ },
+ "指定袋に入る場合は「燃やさないごみ」": {
+  "en": "If it fits in the designated bag: \"Non-burnable garbage\".",
+  "ne": "तोकिएको झोलामा अटाए \"नजल्ने फोहोर\"।"
+ },
+ "指定袋に入る場合は「燃やさないごみ」電池類が外せない場合は本体ごと「特定5品目」": {
+  "en": "If it fits in the designated bag: \"Non-burnable garbage\". If the batteries cannot be removed, put out the whole item as \"Special 5 items\".",
+  "ne": "तोकिएको झोलामा अटाए \"नजल्ने फोहोर\"। ब्याट्री निकाल्न नसके पूरै सामान \"विशेष ५ वस्तु\" मा।"
+ },
+ "指定袋に入る場合は「燃やすごみ」": {
+  "en": "If it fits in the designated bag: \"Burnable garbage\".",
+  "ne": "तोकिएको झोलामा अटाए \"जल्ने फोहोर\"।"
+ },
+ "指定袋に入れば「燃やさないごみ」": {
+  "en": "If it fits in the designated bag: \"Non-burnable garbage\".",
+  "ne": "तोकिएको झोलामा अटाए \"नजल्ने फोहोर\"।"
+ },
+ "握りこぶしよりも小さいものは「燃やすごみ」 片手で持てる程度の重さで指定袋の口が縛れる状態のもの": {
+  "en": "Items smaller than a fist: \"Burnable garbage\". Items light enough to hold in one hand, and the designated bag can be tied shut.",
+  "ne": "मुट्ठीभन्दा सानो सामान \"जल्ने फोहोर\"। एक हातले उठाउन सकिने तौल र तोकिएको झोलाको मुख बाँध्न सकिने सामान।"
+ },
+ "断面が凹凸になっているものです。": {
+  "en": "Has a wavy (bumpy) cut edge.",
+  "ne": "काटेको छेउ लहरदार (उबडखाबड) हुन्छ।"
+ },
+ "新聞紙と一緒に出してください": {
+  "en": "Put it out together with newspapers.",
+  "ne": "अखबारसँगै फाल्नुहोस्।"
+ },
+ "新聞紙などに浸してください": {
+  "en": "Soak it into newspaper, etc.",
+  "ne": "पुरानो अखबार आदिमा सोसाउनुहोस्।"
+ },
+ "新聞紙などに浸してください。": {
+  "en": "Soak it into newspaper, etc.",
+  "ne": "पुरानो अखबार आदिमा सोसाउनुहोस्।"
+ },
+ "新聞紙に浸してから出してください": {
+  "en": "Soak it into newspaper before putting it out.",
+  "ne": "अखबारमा सोसाएर फाल्नुहोस्।"
+ },
+ "新聞紙等に浸してください": {
+  "en": "Soak it into newspaper, etc.",
+  "ne": "पुरानो अखबार आदिमा सोसाउनुहोस्।"
+ },
+ "木製のものは「燃やすごみ」": {
+  "en": "Wooden ones: \"Burnable garbage\".",
+  "ne": "काठको सामान \"जल्ने फोहोर\"।"
+ },
+ "木製は「燃やすごみ」": {
+  "en": "Wooden ones: \"Burnable garbage\".",
+  "ne": "काठको सामान \"जल्ने फोहोर\"।"
+ },
+ "木製またはプラスチック製で薄いもの、小型のものは「燃やすごみ」": {
+  "en": "Thin or small wooden or plastic ones: \"Burnable garbage\".",
+  "ne": "काठ वा प्लास्टिकको पातलो वा सानो सामान \"जल्ने फोहोर\"।"
+ },
+ "木製・プラスチック製は「燃やすごみ」": {
+  "en": "Wooden or plastic ones: \"Burnable garbage\".",
+  "ne": "काठ वा प्लास्टिकको सामान \"जल्ने फोहोर\"।"
+ },
+ "未使用の場合は「古紙類（雑誌・雑がみ）」": {
+  "en": "If unused: \"Old paper (magazines & mixed paper)\".",
+  "ne": "प्रयोग नगरेको भए \"पुरानो कागज (पत्रिका र अन्य कागज)\"।"
+ },
+ "検査用の採血針含む": {
+  "en": "Includes needles for blood tests.",
+  "ne": "रगत जाँच गर्ने सुई पनि पर्छ।"
+ },
+ "水に浸してから出してください": {
+  "en": "Soak it in water before putting it out.",
+  "ne": "पानीमा भिजाएर फाल्नुहोस्।"
+ },
+ "水分を吸収しない紙を含んでいる場合は、燃やすごみにお出しください。": {
+  "en": "If it includes paper that does not absorb water, put it out as Burnable garbage.",
+  "ne": "पानी नसोस्ने कागज मिसिएको भए जल्ने फोहोरमा फाल्नुहोस्।"
+ },
+ "水洗いして切り開いて出してください": {
+  "en": "Rinse with water, cut it open, and put it out.",
+  "ne": "पानीले धोएर, काटेर खोलेर फाल्नुहोस्।"
+ },
+ "汚れがとれないびん・薬品のびん・割れたびん等は、金属・陶器・ガラスごみにお出しください。": {
+  "en": "Bottles whose dirt does not come off, medicine bottles, broken bottles, etc. go out as Metal, ceramics & glass garbage.",
+  "ne": "फोहोर नहट्ने बोतल, औषधिको बोतल, फुटेको बोतल आदि धातु, माटोका भाँडा र सिसाको फोहोरमा फाल्नुहोस्।"
+ },
+ "汚れがとれない場合は、燃やすごみです。": {
+  "en": "If the dirt does not come off, it is Burnable garbage.",
+  "ne": "फोहोर नहटे जल्ने फोहोर हो।"
+ },
+ "汚れがとれない場合は、燃やすごみにお出しください。": {
+  "en": "If the dirt does not come off, put it out as Burnable garbage.",
+  "ne": "फोहोर नहटे जल्ने फोहोरमा फाल्नुहोस्।"
+ },
+ "汚れがひどい場合は「燃やすごみ」": {
+  "en": "If very dirty: \"Burnable garbage\".",
+  "ne": "धेरै फोहोर भए \"जल्ने फोहोर\"।"
+ },
+ "汚れている場合は、金属・陶器・ガラスごみです。": {
+  "en": "If dirty, it is Metal, ceramics & glass garbage.",
+  "ne": "फोहोर भए धातु, माटोका भाँडा र सिसाको फोहोर हो।"
+ },
+ "汚れの取れないものは、燃やすごみです。": {
+  "en": "Items whose dirt does not come off are Burnable garbage.",
+  "ne": "फोहोर नहट्ने सामान जल्ने फोहोर हो।"
+ },
+ "汚れの取れない場合は、燃やすごみです。": {
+  "en": "If the dirt does not come off, it is Burnable garbage.",
+  "ne": "फोहोर नहटे जल्ने फोहोर हो।"
+ },
+ "汚れの取れない缶、飲料・食品用以外の缶、一斗缶、塗料の缶は、金属・陶器・ガラスごみにお出しください。": {
+  "en": "Cans whose dirt does not come off, cans not for drinks or food, 18-litre cans (一斗缶), and paint cans go out as Metal, ceramics & glass garbage.",
+  "ne": "फोहोर नहट्ने क्यान, खानेपिउने कुराबाहेकका क्यान, १८ लिटरको ठूलो क्यान (一斗缶) र रङको क्यान धातु, माटोका भाँडा र सिसाको फोहोरमा फाल्नुहोस्।"
+ },
+ "汚物は、取り除いてお出しください。": {
+  "en": "Remove any filth (poop, etc.) before putting it out.",
+  "ne": "दिसा आदि फोहोर हटाएर फाल्नुहोस्।"
+ },
+ "汚物はトイレに流してください": {
+  "en": "Flush the filth (poop, etc.) down the toilet.",
+  "ne": "दिसा आदि फोहोर ट्वाइलेटमा बगाउनुहोस्।"
+ },
+ "消火器リサイクルセンターに相談してください 市で収集処理しないごみのページ参照": {
+  "en": "Please consult the Fire Extinguisher Recycling Center (消火器リサイクルセンター). See the page \"Garbage the city does not collect\" (市で収集処理しないごみ).",
+  "ne": "आगो निभाउने यन्त्र पुनर्चक्रण केन्द्र (消火器リサイクルセンター) मा सोध्नुहोस्। \"सहरले नउठाउने फोहोर\" (市で収集処理しないごみ) पेज हेर्नुहोस्।"
+ },
+ "液体の場合、布などに浸してください": {
+  "en": "If liquid, soak it into cloth, etc.",
+  "ne": "तरल भए कपडा आदिमा सोसाउनुहोस्।"
+ },
+ "液晶式テレビで電源として一次電池・バッテリーを使用するもの 電池類は外して、電池類は「特定5品目」": {
+  "en": "LCD TVs powered by disposable batteries or a battery pack. Remove the batteries; batteries go to \"Special 5 items\".",
+  "ne": "एकपटक प्रयोग हुने ब्याट्री वा ब्याट्री प्याकबाट चल्ने LCD टिभी। ब्याट्री निकाल्नुहोस्, ब्याट्री \"विशेष ५ वस्तु\" मा।"
+ },
+ "液状のものは新聞紙などに浸してください": {
+  "en": "Soak liquids into newspaper, etc.",
+  "ne": "तरल भए अखबार आदिमा सोसाउनुहोस्।"
+ },
+ "灯油と電池を除いてください。": {
+  "en": "Remove the kerosene and the batteries.",
+  "ne": "मट्टितेल र ब्याट्री निकाल्नुहोस्।"
+ },
+ "灯油は抜いてください 電池類は外して、電池類は「特定5品目」": {
+  "en": "Drain out the kerosene. Remove the batteries; batteries go to \"Special 5 items\".",
+  "ne": "मट्टितेल निकाल्नुहोस्। ब्याट्री निकाल्नुहोस्, ब्याट्री \"विशेष ५ वस्तु\" मा।"
+ },
+ "燃料は抜いて空にして出してください": {
+  "en": "Drain out the fuel so it is empty before putting it out.",
+  "ne": "इन्धन निकालेर खाली बनाएर फाल्नुहोस्।"
+ },
+ "片手で持てる程度の重さで指定袋が縛れる状態のもの": {
+  "en": "Items light enough to hold in one hand, and the designated bag can be tied.",
+  "ne": "एक हातले उठाउन सकिने तौल र तोकिएको झोला बाँध्न सकिने सामान।"
+ },
+ "片手で持てる程度の重さで指定袋が縛れる状態のものは「燃やさないごみ」": {
+  "en": "Items light enough to hold in one hand, with the designated bag able to be tied: \"Non-burnable garbage\".",
+  "ne": "एक हातले उठाउन सकिने तौल र तोकिएको झोला बाँध्न सकिने सामान \"नजल्ने फोहोर\"।"
+ },
+ "片手で持てる程度の重さで指定袋の口が縛れる状態のもの": {
+  "en": "Items light enough to hold in one hand, and the designated bag can be tied shut.",
+  "ne": "एक हातले उठाउन सकिने तौल र तोकिएको झोलाको मुख बाँध्न सकिने सामान।"
+ },
+ "片手で持てる程度の重さで指定袋の口が縛れる状態のもの 自治会・町内会単位は区役所建設課と事前協議してください": {
+  "en": "Items light enough to hold in one hand, and the designated bag can be tied shut. For a neighbourhood association (自治会・町内会) as a group, talk with the ward office Construction Section (区役所建設課) in advance.",
+  "ne": "एक हातले उठाउन सकिने तौल र तोकिएको झोलाको मुख बाँध्न सकिने सामान। टोल/छिमेकी समिति (自治会・町内会) को तर्फबाट भए पहिल्यै वडा कार्यालयको निर्माण शाखा (区役所建設課) सँग कुरा गर्नुहोस्।"
+ },
+ "空気は抜き、直径50cmに切断してください": {
+  "en": "Let the air out and cut it to 50cm in diameter.",
+  "ne": "हावा निकालेर 50cm व्यास (गोलाइ) मा काट्नुहोस्।"
+ },
+ "窓あき部分のフィルムは「燃やすごみ」": {
+  "en": "The film on the window part: \"Burnable garbage\".",
+  "ne": "झ्याल भएको भागको प्लास्टिक फिल्म \"जल्ने फोहोर\"।"
+ },
+ "端子部分やケーブルの差し込み口をテープで絶縁し、小型充電式電池単体をお出しください。（モバイルバッテリーも対象です。）なるべく電力を使い切ってお出しください。": {
+  "en": "Cover the metal terminals and cable sockets with tape to insulate them, and put out the small rechargeable battery by itself. (Mobile batteries / power banks are included.) Please use up the power as much as possible before putting it out.",
+  "ne": "टर्मिनल (धातुको भाग) र केबल घुसाउने ठाउँमा टेप टाँसेर बन्द गर्नुहोस्, र सानो चार्ज गर्ने ब्याट्री मात्र छुट्टै फाल्नुहोस्। (मोबाइल ब्याट्री/पावर बैंक पनि पर्छ।) सकेसम्म चार्ज सकाएर फाल्नुहोस्।"
+ },
+ "紙や布に染み込ませる。または、凝固剤で固めてください。": {
+  "en": "Soak it into paper or cloth. Or harden it with a solidifier (凝固剤).",
+  "ne": "कागज वा कपडामा सोसाउनुहोस्। अथवा जमाउने पदार्थ (凝固剤) ले जमाउनुहोस्।"
+ },
+ "紙や布に染み込ませるか、凝固剤で固めてください。": {
+  "en": "Soak it into paper or cloth, or harden it with a solidifier (凝固剤).",
+  "ne": "कागज वा कपडामा सोसाउनुहोस्, वा जमाउने पदार्थ (凝固剤) ले जमाउनुहोस्।"
+ },
+ "紙ケースに入れてください。": {
+  "en": "Put it in a paper case.",
+  "ne": "कागजको खोलमा हाल्नुहोस्।"
+ },
+ "紙以外は取り除いてください": {
+  "en": "Remove everything that is not paper.",
+  "ne": "कागजबाहेकका सबै कुरा निकाल्नुहोस्।"
+ },
+ "紙箱などに包んでください": {
+  "en": "Wrap it in a paper box, etc.",
+  "ne": "कागजको बाकस आदिमा बेर्नुहोस्।"
+ },
+ "紙製の容器はつぶして「古紙類（雑誌・雑がみ）」": {
+  "en": "Crush paper containers and put them in \"Old paper (magazines & mixed paper)\".",
+  "ne": "कागजको भाँडा चेप्टो पारेर \"पुरानो कागज (पत्रिका र अन्य कागज)\" मा।"
+ },
+ "紙製は「古紙類（雑誌・雑がみ）」": {
+  "en": "Paper ones: \"Old paper (magazines & mixed paper)\".",
+  "ne": "कागजको सामान \"पुरानो कागज (पत्रिका र अन्य कागज)\"।"
+ },
+ "紙製容器は「燃やすごみ」汚れがひどい場合は「燃やすごみ」": {
+  "en": "Paper containers: \"Burnable garbage\". If very dirty: \"Burnable garbage\".",
+  "ne": "कागजको भाँडा \"जल्ने फोहोर\"। धेरै फोहोर भए \"जल्ने फोहोर\"।"
+ },
+ "縛るか、束ねてください。": {
+  "en": "Tie it up or bundle it.",
+  "ne": "डोरीले बाँध्नुहोस् वा मुठा बनाउनुहोस्।"
+ },
+ "縛るか束ねてください。": {
+  "en": "Tie it up or bundle it.",
+  "ne": "डोरीले बाँध्नुहोस् वा मुठा बनाउनुहोस्।"
+ },
+ "繊維製のレンジフィルターは「燃やすごみ」": {
+  "en": "Fabric (fibre) range-hood filters: \"Burnable garbage\".",
+  "ne": "कपडा (रेसा) को भान्साको धुवाँ फिल्टर \"जल्ने फोहोर\"।"
+ },
+ "缶のふたは外して「プラマーク容器包装」 ※プラマーク付のものに限る": {
+  "en": "Remove the can lid and put it in \"Plastic packaging (プラ mark)\". ※ Only ones with the プラ mark.",
+  "ne": "क्यानको बिर्को निकालेर \"प्लास्टिक प्याकेजिङ (プラ चिन्ह)\" मा। ※ プラ चिन्ह भएको मात्र।"
+ },
+ "耐火性の金庫は材質や大きさにかかわらず収集できません。また、耐火性でない金庫についても、一辺の長さが30㎝を超えるものは収集できません。購入店、メーカーに引き取ってもらうか、専門業者に依頼してください。": {
+  "en": "Fire-resistant safes cannot be collected, whatever their material or size. Safes that are not fire-resistant also cannot be collected if any side is longer than 30cm. Have the store you bought it from or the maker take it back, or ask a specialist company.",
+  "ne": "आगो नलाग्ने तिजोरी सामग्री वा साइज जेसुकै भए पनि उठाइँदैन। आगो नलाग्ने नभएको तिजोरी पनि कुनै एक छेउ 30cm भन्दा लामो भए उठाइँदैन। किनेको पसल वा बनाउने कम्पनीलाई फिर्ता लिन लगाउनुहोस्, वा विशेषज्ञ कम्पनीलाई भन्नुहोस्।"
+ },
+ "胴衣・袴・小手・竹刀など 指定袋に入らない場合は「粗大ごみ」": {
+  "en": "Practice jackets (胴衣), hakama (袴), gloves (小手), bamboo swords (竹刀), etc. If it does not fit in the designated bag: \"Bulky garbage (booking needed)\".",
+  "ne": "अभ्यासको लुगा (胴衣), हाकामा (袴), पन्जा (小手), बाँसको तरवार (竹刀) आदि। तोकिएको झोलामा नअटाए \"ठूलो फोहोर (बुकिङ चाहिन्छ)\"।"
+ },
+ "蛍光灯は「特定5品目」": {
+  "en": "Fluorescent lights: \"Special 5 items\".",
+  "ne": "ट्युबलाइट (蛍光灯) \"विशेष ५ वस्तु\"।"
+ },
+ "製図用のもの厚紙などで先端を覆ってください": {
+  "en": "For drafting ones: cover the tip with thick paper, etc.",
+  "ne": "नक्सा कोर्ने (製図用) सामान: टुप्पो बाक्लो कागज आदिले छोप्नुहोस्।"
+ },
+ "設置型・耐火性の金庫は「粗大ごみ」": {
+  "en": "Installed (fixed) safes and fire-resistant safes: \"Bulky garbage (booking needed)\".",
+  "ne": "जडान गरिएको (設置型) र आगो नलाग्ने तिजोरी \"ठूलो फोहोर (बुकिङ चाहिन्छ)\"।"
+ },
+ "豆乳のパック等": {
+  "en": "Soy milk cartons, etc.",
+  "ne": "सोया दूधको कार्टुन आदि।"
+ },
+ "販売店にご相談ください": {
+  "en": "Please consult the store.",
+  "ne": "पसलमा सोध्नुहोस्।"
+ },
+ "販売店にご相談ください。": {
+  "en": "Please consult the store.",
+  "ne": "पसलमा सोध्नुहोस्।"
+ },
+ "販売店の回収ボックスもご利用ください": {
+  "en": "You can also use the store's collection box.",
+  "ne": "पसलको सङ्कलन बाकस पनि प्रयोग गर्नुहोस्।"
+ },
+ "販売店または二輪車リサイクルコールセンターにご相談ください 市で収集処理しないごみのページ参照": {
+  "en": "Please consult the store or the Motorcycle Recycling Call Center (二輪車リサイクルコールセンター). See the page \"Garbage the city does not collect\" (市で収集処理しないごみ).",
+  "ne": "पसल वा मोटरसाइकल पुनर्चक्रण कल सेन्टर (二輪車リサイクルコールセンター) मा सोध्नुहोस्। \"सहरले नउठाउने फोहोर\" (市で収集処理しないごみ) पेज हेर्नुहोस्।"
+ },
+ "軽く洗い、乾かすこと": {
+  "en": "Rinse lightly and let it dry.",
+  "ne": "हल्का धोएर सुकाउनुहोस्।"
+ },
+ "金属・陶器・ガラス等でできているものは「金属・陶器・ガラスごみ」、そのほかは「燃やすごみ」です。": {
+  "en": "Items made of metal, ceramics, glass, etc. go to \"Metal, ceramics & glass garbage\"; everything else is \"Burnable garbage\".",
+  "ne": "धातु, माटोका भाँडा, सिसा आदिले बनेको सामान \"धातु, माटोका भाँडा र सिसाको फोहोर\", अरू सबै \"जल्ने फोहोर\" हो।"
+ },
+ "金属製などは「燃やさないごみ」": {
+  "en": "Metal ones, etc.: \"Non-burnable garbage\".",
+  "ne": "धातु आदिको सामान \"नजल्ने फोहोर\"।"
+ },
+ "金属製のものは「燃やさないごみ」指定袋に入らない場合は「粗大ごみ」": {
+  "en": "Metal ones: \"Non-burnable garbage\". If it does not fit in the designated bag: \"Bulky garbage (booking needed)\".",
+  "ne": "धातुको सामान \"नजल्ने फोहोर\"। तोकिएको झोलामा नअटाए \"ठूलो फोहोर (बुकिङ चाहिन्छ)\"।"
+ },
+ "金属製は「燃やさないごみ」": {
+  "en": "Metal ones: \"Non-burnable garbage\".",
+  "ne": "धातुको सामान \"नजल्ने फोहोर\"।"
+ },
+ "金属製は「燃やさないごみ」 ホースは50cm以内に切断してください": {
+  "en": "Metal ones: \"Non-burnable garbage\". Cut hoses to within 50cm.",
+  "ne": "धातुको सामान \"नजल्ने फोहोर\"। पाइप (होस) 50cm भित्र काट्नुहोस्।"
+ },
+ "金属製は「燃やさないごみ」50cm以上は「粗大ごみ」": {
+  "en": "Metal ones: \"Non-burnable garbage\". 50cm or more: \"Bulky garbage (booking needed)\".",
+  "ne": "धातुको सामान \"नजल्ने फोहोर\"। 50cm वा सोभन्दा ठूलो भए \"ठूलो फोहोर (बुकिङ चाहिन्छ)\"।"
+ },
+ "金属製は「燃やさないごみ」指定袋に入らない場合は「粗大ごみ」": {
+  "en": "Metal ones: \"Non-burnable garbage\". If it does not fit in the designated bag: \"Bulky garbage (booking needed)\".",
+  "ne": "धातुको सामान \"नजल्ने फोहोर\"। तोकिएको झोलामा नअटाए \"ठूलो फोहोर (बुकिङ चाहिन्छ)\"।"
+ },
+ "金属製は「燃やさないごみ」直径50cm以上は「粗大ごみ」": {
+  "en": "Metal ones: \"Non-burnable garbage\". 50cm or more in diameter: \"Bulky garbage (booking needed)\".",
+  "ne": "धातुको सामान \"नजल्ने फोहोर\"। व्यास (गोलाइ) 50cm वा सोभन्दा ठूलो भए \"ठूलो फोहोर (बुकिङ चाहिन्छ)\"।"
+ },
+ "金属製は「燃やさないごみ」電池は外して、電池は「特定5品目」": {
+  "en": "Metal ones: \"Non-burnable garbage\". Remove the batteries; batteries go to \"Special 5 items\".",
+  "ne": "धातुको सामान \"नजल्ने फोहोर\"। ब्याट्री निकाल्नुहोस्, ब्याट्री \"विशेष ५ वस्तु\" मा।"
+ },
+ "金属製は「燃やさないごみ」電池類が外せない場合は本体ごと「特定5品目」": {
+  "en": "Metal ones: \"Non-burnable garbage\". If the batteries cannot be removed, put out the whole item as \"Special 5 items\".",
+  "ne": "धातुको सामान \"नजल्ने फोहोर\"। ब्याट्री निकाल्न नसके पूरै सामान \"विशेष ५ वस्तु\" मा।"
+ },
+ "金属製・ガラス製は「燃やさないごみ」": {
+  "en": "Metal or glass ones: \"Non-burnable garbage\".",
+  "ne": "धातु वा सिसाको सामान \"नजल्ने फोहोर\"।"
+ },
+ "金属部分は取り除く。個人情報保護に注意ください。": {
+  "en": "Remove the metal parts. Take care to protect personal information.",
+  "ne": "धातुका भाग निकाल्नुहोस्। व्यक्तिगत जानकारी सुरक्षित राख्न ध्यान दिनुहोस्।"
+ },
+ "銀紙は「燃やすごみ」": {
+  "en": "Foil: \"Burnable garbage\".",
+  "ne": "चाँदी रङको पन्नी \"जल्ने फोहोर\"।"
+ },
+ "長さ1m・直径15cm以内に切断してください": {
+  "en": "Cut to within 1m long and 15cm in diameter.",
+  "ne": "लम्बाइ 1m र व्यास (मोटाइ) 15cm भित्र हुने गरी काट्नुहोस्।"
+ },
+ "長さ1m・直径15cm以内に切断してください 竹垣など加工したものは「燃やすごみ」": {
+  "en": "Cut to within 1m long and 15cm in diameter. Processed items such as bamboo fences: \"Burnable garbage\".",
+  "ne": "लम्बाइ 1m र व्यास (मोटाइ) 15cm भित्र हुने गरी काट्नुहोस्। बाँसको बार जस्ता बनाइएको सामान \"जल्ने फोहोर\"।"
+ },
+ "長さ50cm、太さ10cm以上は「粗大ごみ」": {
+  "en": "50cm or longer, 10cm or thicker: \"Bulky garbage (booking needed)\".",
+  "ne": "लम्बाइ 50cm, मोटाइ 10cm वा सोभन्दा बढी भए \"ठूलो फोहोर (बुकिङ चाहिन्छ)\"।"
+ },
+ "長さ50cm以内、太さ10cm以内": {
+  "en": "Length within 50cm, thickness within 10cm.",
+  "ne": "लम्बाइ 50cm भित्र, मोटाइ 10cm भित्र।"
+ },
+ "長さが30cm以下の場合は、金属・陶器・ガラスです。": {
+  "en": "If the length is 30cm or less, it is Metal, ceramics & glass garbage.",
+  "ne": "लम्बाइ 30cm वा सोभन्दा कम भए धातु, माटोका भाँडा र सिसाको फोहोर हो।"
+ },
+ "防水加工紙は、燃やすごみに出してください。": {
+  "en": "Put waterproofed paper out as Burnable garbage.",
+  "ne": "पानी नछिर्ने बनाइएको कागज जल्ने फोहोरमा फाल्नुहोस्।"
+ },
+ "集団回収では、「古布」としても回収しています。": {
+  "en": "Community group collection (集団回収) also collects it as \"old cloth\" (古布).",
+  "ne": "समुदायको सामूहिक सङ्कलन (集団回収) मा \"पुरानो कपडा\" (古布) को रूपमा पनि उठाइन्छ।"
+ },
+ "集団回収では、「古布」として回収しています。": {
+  "en": "Community group collection (集団回収) collects it as \"old cloth\" (古布).",
+  "ne": "समुदायको सामूहिक सङ्कलन (集団回収) मा \"पुरानो कपडा\" (古布) को रूपमा उठाइन्छ।"
+ },
+ "雨の日でも回収しています。": {
+  "en": "Collected even on rainy days.",
+  "ne": "पानी परेको दिन पनि उठाइन्छ।"
+ },
+ "雨の日も回収しています。": {
+  "en": "Collected even on rainy days.",
+  "ne": "पानी परेको दिन पनि उठाइन्छ।"
+ },
+ "電子式は「燃やさないごみ」": {
+  "en": "Electronic ones: \"Non-burnable garbage\".",
+  "ne": "इलेक्ट्रोनिक सामान \"नजल्ने फोहोर\"।"
+ },
+ "電極にテープを貼って絶縁してください。 小型充電式電池及びモバイルバッテリーは別袋に入れてください。 変形、破損している場合は新宿清掃事務所または各清掃センターへお問い合わせください。": {
+  "en": "Put tape on the terminals to insulate them. Put small rechargeable batteries and mobile batteries in a separate bag. If deformed or damaged, contact the Shinjuku Sanitation Office (新宿清掃事務所) or a cleaning center (清掃センター).",
+  "ne": "टर्मिनलमा टेप टाँसेर बन्द गर्नुहोस्। सानो चार्ज गर्ने ब्याट्री र मोबाइल ब्याट्री छुट्टै झोलामा हाल्नुहोस्। आकार बिग्रिएको वा भाँचिएको भए शिन्जुकु सफाइ कार्यालय (新宿清掃事務所) वा सफाइ केन्द्र (清掃センター) मा सोध्नुहोस्।"
+ },
+ "電池類が外せない場合は本体ごと「特定5品目」": {
+  "en": "If the batteries cannot be removed, put out the whole item as \"Special 5 items\".",
+  "ne": "ब्याट्री निकाल्न नसके पूरै सामान \"विशेष ५ वस्तु\" मा।"
+ },
+ "電池類が外せない場合は本体ごと「特定5品目」水銀温度計は「特定5品目」": {
+  "en": "If the batteries cannot be removed, put out the whole item as \"Special 5 items\". Mercury thermometers: \"Special 5 items\".",
+  "ne": "ब्याट्री निकाल्न नसके पूरै सामान \"विशेष ५ वस्तु\" मा। पारो भएको थर्मोमिटर \"विशेष ५ वस्तु\"।"
+ },
+ "電池類が外せる場合は本体は「燃やさないごみ」電池類は「特定５品目」": {
+  "en": "If the batteries can be removed, the item itself is \"Non-burnable garbage\", and the batteries are \"Special 5 items\".",
+  "ne": "ब्याट्री निकाल्न सकिए सामान \"नजल्ने फोहोर\", ब्याट्री \"विशेष ५ वस्तु\"।"
+ },
+ "電池類は外して、電池類は「特定5品目」": {
+  "en": "Remove the batteries; batteries go to \"Special 5 items\".",
+  "ne": "ब्याट्री निकाल्नुहोस्, ब्याट्री \"विशेष ५ वस्तु\" मा।"
+ },
+ "電池類は外して、電池類は「特定5品目」、外せない場合は本体ごと「特定5品目」": {
+  "en": "Remove the batteries; batteries go to \"Special 5 items\". If they cannot be removed, put out the whole item as \"Special 5 items\".",
+  "ne": "ब्याट्री निकाल्नुहोस्, ब्याट्री \"विशेष ५ वस्तु\" मा। निकाल्न नसके पूरै सामान \"विशेष ५ वस्तु\" मा।"
+ },
+ "電池類は外して、電池類は「特定5品目」外せない場合は本体ごと「特定5品目」": {
+  "en": "Remove the batteries; batteries go to \"Special 5 items\". If they cannot be removed, put out the whole item as \"Special 5 items\".",
+  "ne": "ब्याट्री निकाल्नुहोस्, ब्याट्री \"विशेष ५ वस्तु\" मा। निकाल्न नसके पूरै सामान \"विशेष ५ वस्तु\" मा।"
+ },
+ "電池類は外して、電池類は「特定5品目」水銀血圧計は「特定5品目」": {
+  "en": "Remove the batteries; batteries go to \"Special 5 items\". Mercury blood pressure monitors: \"Special 5 items\".",
+  "ne": "ब्याट्री निकाल्नुहोस्, ब्याट्री \"विशेष ५ वस्तु\" मा। पारो भएको रक्तचाप नाप्ने मेसिन \"विशेष ५ वस्तु\"।"
+ },
+ "電池類は外して、電池類は「特定5品目」電池類が外せない場合は本体ごと「特定5品目」": {
+  "en": "Remove the batteries; batteries go to \"Special 5 items\". If the batteries cannot be removed, put out the whole item as \"Special 5 items\".",
+  "ne": "ब्याट्री निकाल्नुहोस्, ब्याट्री \"विशेष ५ वस्तु\" मा। ब्याट्री निकाल्न नसके पूरै सामान \"विशेष ५ वस्तु\" मा।"
+ },
+ "飲み薬用のものは「飲食用・化粧品びん」・「飲食用缶」": {
+  "en": "Ones for oral medicine: \"Food/drink & cosmetic bottles\" (飲食用・化粧品びん) or \"Food/drink cans\" (飲食用缶).",
+  "ne": "खाने औषधिको भए \"खानेपिउने र सौन्दर्य सामग्रीको बोतल\" (飲食用・化粧品びん) वा \"खानेपिउने क्यान\" (飲食用缶)।"
+ },
+ "飲食用でないものは「燃やさないごみ」": {
+  "en": "Ones not for food or drink: \"Non-burnable garbage\".",
+  "ne": "खानेपिउने कुराको नभए \"नजल्ने फोहोर\"।"
+ },
+ "飲食用の容器に限る 飲食用でないものは「燃やさないごみ」": {
+  "en": "Only food and drink containers. Ones not for food or drink: \"Non-burnable garbage\".",
+  "ne": "खानेपिउने कुराको भाँडा मात्र। खानेपिउने कुराको नभए \"नजल्ने फोहोर\"।"
+ },
+ "麻製は「燃やすごみ」": {
+  "en": "Hemp/linen ones (麻): \"Burnable garbage\".",
+  "ne": "सन (麻) को सामान \"जल्ने फोहोर\"।"
+ },
+ "１ｍ以内に切断してください": {
+  "en": "Cut to within 1m.",
+  "ne": "1m भित्र काट्नुहोस्।"
+ },
+ "５０ｃｍ以内に切断してください 金属製は「燃やさないごみ」": {
+  "en": "Cut to within 50cm. Metal ones: \"Non-burnable garbage\".",
+  "ne": "50cm भित्र काट्नुहोस्। धातुको सामान \"नजल्ने फोहोर\"।"
+ }
+}

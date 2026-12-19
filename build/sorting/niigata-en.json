@@ -1,0 +1,6480 @@
+{
+ "CD・CDROM（ケース含む）": {
+  "en": "CD / CD-ROM (incl. case)",
+  "alt": [
+   "compact disc",
+   "cd-rom",
+   "cd case"
+  ]
+ },
+ "CD（MD）コンポ": {
+  "en": "CD/MD stereo system",
+  "alt": [
+   "stereo",
+   "hi-fi",
+   "mini system"
+  ]
+ },
+ "DVDプレーヤー・レコーダー": {
+  "en": "DVD player / recorder",
+  "alt": [
+   "dvd player",
+   "dvd recorder"
+  ]
+ },
+ "DVD・DVDROM（ケース含む）": {
+  "en": "DVD / DVD-ROM (incl. case)",
+  "alt": [
+   "dvd",
+   "disc",
+   "dvd case"
+  ]
+ },
+ "ETC": {
+  "en": "ETC unit (car toll device)",
+  "alt": [
+   "etc card reader",
+   "toll device"
+  ]
+ },
+ "ICレコーダー": {
+  "en": "Voice recorder",
+  "alt": [
+   "ic recorder",
+   "dictaphone",
+   "audio recorder"
+  ]
+ },
+ "IHヒーター": {
+  "en": "Induction cooktop",
+  "alt": [
+   "ih cooker",
+   "induction hob",
+   "hot plate"
+  ]
+ },
+ "LED電球": {
+  "en": "LED light bulb",
+  "alt": [
+   "led bulb",
+   "led lamp",
+   "light bulb"
+  ]
+ },
+ "MD（ケース含む）": {
+  "en": "MiniDisc (incl. case)",
+  "alt": [
+   "md",
+   "minidisc"
+  ]
+ },
+ "PHS": {
+  "en": "PHS phone",
+  "alt": [
+   "mobile phone",
+   "cell phone"
+  ]
+ },
+ "SDカード": {
+  "en": "SD card",
+  "alt": [
+   "memory card",
+   "microsd"
+  ]
+ },
+ "T字カミソリ（金属製）": {
+  "en": "Razor (metal)",
+  "alt": [
+   "safety razor",
+   "shaver"
+  ]
+ },
+ "USBメモリー": {
+  "en": "USB flash drive",
+  "alt": [
+   "usb stick",
+   "thumb drive",
+   "memory stick"
+  ]
+ },
+ "あんか": {
+  "en": "Foot warmer",
+  "alt": [
+   "bed warmer",
+   "anka"
+  ]
+ },
+ "うちわ": {
+  "en": "Hand fan (paddle fan)",
+  "alt": [
+   "uchiwa",
+   "fan"
+  ]
+ },
+ "おけ（プラスチック製・木製）": {
+  "en": "Wash tub / bucket (plastic, wooden)",
+  "alt": [
+   "tub",
+   "bucket",
+   "oke"
+  ]
+ },
+ "おたま（金属製）": {
+  "en": "Ladle (metal)",
+  "alt": [
+   "soup ladle",
+   "otama"
+  ]
+ },
+ "おぼん": {
+  "en": "Serving tray",
+  "alt": [
+   "tray",
+   "obon"
+  ]
+ },
+ "おまる（プラ製）": {
+  "en": "Potty (plastic)",
+  "alt": [
+   "potty chair",
+   "potty training"
+  ]
+ },
+ "おむつ": {
+  "en": "Diapers",
+  "alt": [
+   "nappies",
+   "diaper",
+   "nappy"
+  ]
+ },
+ "おもちゃ（プラスチック製・木製）": {
+  "en": "Toys (plastic, wooden)",
+  "alt": [
+   "toy"
+  ]
+ },
+ "おもり（釣り用鉛製品）": {
+  "en": "Fishing sinker (lead)",
+  "alt": [
+   "sinker",
+   "fishing weight",
+   "lead weight"
+  ]
+ },
+ "おろし金（プラスチック製）": {
+  "en": "Grater (plastic)",
+  "alt": [
+   "grater"
+  ]
+ },
+ "お手拭き（おてふき）": {
+  "en": "Wet hand towel (oshibori)",
+  "alt": [
+   "oshibori",
+   "wet wipe",
+   "hand towel"
+  ]
+ },
+ "お手拭き（おてふき）の包装フィルム": {
+  "en": "Wet towel wrapper film",
+  "alt": [
+   "oshibori wrapper",
+   "wrapper"
+  ]
+ },
+ "お茶の缶": {
+  "en": "Tea can",
+  "alt": [
+   "tea tin",
+   "tea caddy"
+  ]
+ },
+ "お菓子の箱（紙製）": {
+  "en": "Snack box (paper)",
+  "alt": [
+   "candy box",
+   "sweets box",
+   "cookie box"
+  ]
+ },
+ "お菓子の缶": {
+  "en": "Snack tin",
+  "alt": [
+   "cookie tin",
+   "candy tin"
+  ]
+ },
+ "お菓子の袋（プラ製）": {
+  "en": "Snack bag (plastic)",
+  "alt": [
+   "candy wrapper",
+   "chip bag",
+   "crisp packet"
+  ]
+ },
+ "かつら": {
+  "en": "Wig",
+  "alt": [
+   "hairpiece"
+  ]
+ },
+ "かなづち（大工道具）": {
+  "en": "Hammer",
+  "alt": [
+   "carpentry tool"
+  ]
+ },
+ "かばん類（皮革製品・布製品）": {
+  "en": "Bags (leather, cloth)",
+  "alt": [
+   "bag",
+   "handbag",
+   "purse",
+   "backpack"
+  ]
+ },
+ "かま（草刈り用）": {
+  "en": "Sickle",
+  "alt": [
+   "scythe",
+   "grass cutter"
+  ]
+ },
+ "かんな（大工工具）": {
+  "en": "Wood plane",
+  "alt": [
+   "plane",
+   "carpentry tool"
+  ]
+ },
+ "きり": {
+  "en": "Gimlet / awl",
+  "alt": [
+   "awl",
+   "hand drill"
+  ]
+ },
+ "くさり（金属製）": {
+  "en": "Chain (metal)",
+  "alt": [
+   "chain"
+  ]
+ },
+ "くつべら（プラスチック製・木製）": {
+  "en": "Shoehorn (plastic, wooden)",
+  "alt": [
+   "shoe horn"
+  ]
+ },
+ "くつ箱": {
+  "en": "Shoe cabinet",
+  "alt": [
+   "shoe rack",
+   "shoe box"
+  ]
+ },
+ "くつ購入時の詰め物（プラスチック製）": {
+  "en": "Shoe stuffing from new shoes (plastic)",
+  "alt": [
+   "shoe filler",
+   "packing"
+  ]
+ },
+ "くつ（スキー靴以外）": {
+  "en": "Shoes (except ski boots)",
+  "alt": [
+   "shoe",
+   "sneakers",
+   "boots"
+  ]
+ },
+ "こたつ・板": {
+  "en": "Kotatsu (heated table) & top board",
+  "alt": [
+   "kotatsu",
+   "heated table"
+  ]
+ },
+ "こたつ布団": {
+  "en": "Kotatsu quilt",
+  "alt": [
+   "kotatsu futon",
+   "kotatsu blanket"
+  ]
+ },
+ "ごみ箱（プラスチック製）": {
+  "en": "Trash can (plastic)",
+  "alt": [
+   "garbage can",
+   "rubbish bin",
+   "wastebasket"
+  ]
+ },
+ "ざる（金属製）": {
+  "en": "Colander (metal)",
+  "alt": [
+   "strainer",
+   "sieve",
+   "zaru"
+  ]
+ },
+ "じゅうたん": {
+  "en": "Carpet / rug",
+  "alt": [
+   "rug",
+   "carpet"
+  ]
+ },
+ "じょうろ": {
+  "en": "Watering can",
+  "alt": [
+   "watering pot"
+  ]
+ },
+ "すのこ": {
+  "en": "Slatted board (sunoko)",
+  "alt": [
+   "duckboard",
+   "slatted mat",
+   "sunoko"
+  ]
+ },
+ "すべり台": {
+  "en": "Slide (playground)",
+  "alt": [
+   "slide",
+   "children's slide"
+  ]
+ },
+ "すりこぎ棒": {
+  "en": "Wooden pestle",
+  "alt": [
+   "pestle",
+   "surikogi"
+  ]
+ },
+ "すりばち（陶器製）": {
+  "en": "Mortar (ceramic)",
+  "alt": [
+   "suribachi",
+   "grinding bowl"
+  ]
+ },
+ "そり（プラスチック製）": {
+  "en": "Sled (plastic)",
+  "alt": [
+   "sledge",
+   "toboggan"
+  ]
+ },
+ "そろばん": {
+  "en": "Abacus",
+  "alt": [
+   "soroban"
+  ]
+ },
+ "たばこの包装フィルム": {
+  "en": "Cigarette pack wrapper film",
+  "alt": [
+   "cigarette wrapper",
+   "cellophane"
+  ]
+ },
+ "たばこの箱": {
+  "en": "Cigarette box",
+  "alt": [
+   "cigarette pack",
+   "tobacco box"
+  ]
+ },
+ "たまごの容器（プラスチック製）": {
+  "en": "Egg carton (plastic)",
+  "alt": [
+   "egg pack",
+   "egg tray"
+  ]
+ },
+ "たまごの殼（から）": {
+  "en": "Eggshells",
+  "alt": [
+   "egg shell",
+   "eggshell"
+  ]
+ },
+ "たらい": {
+  "en": "Washtub",
+  "alt": [
+   "basin",
+   "tub"
+  ]
+ },
+ "たわし": {
+  "en": "Scrubbing brush",
+  "alt": [
+   "scrub brush",
+   "tawashi"
+  ]
+ },
+ "たんす": {
+  "en": "Chest of drawers",
+  "alt": [
+   "dresser",
+   "wardrobe",
+   "tansu"
+  ]
+ },
+ "ちりとり（プラスチック製）": {
+  "en": "Dustpan (plastic)",
+  "alt": [
+   "dust pan"
+  ]
+ },
+ "ついたて": {
+  "en": "Partition screen",
+  "alt": [
+   "room divider",
+   "screen"
+  ]
+ },
+ "つっぱり棒（プラスチック製）": {
+  "en": "Tension rod (plastic)",
+  "alt": [
+   "spring rod",
+   "expansion rod"
+  ]
+ },
+ "てんぷら油": {
+  "en": "Tempura oil (used cooking oil)",
+  "alt": [
+   "cooking oil",
+   "frying oil",
+   "used oil"
+  ]
+ },
+ "なわとびの縄（なわ）": {
+  "en": "Jump rope",
+  "alt": [
+   "skipping rope"
+  ]
+ },
+ "ぬいぐるみ": {
+  "en": "Stuffed toy",
+  "alt": [
+   "plush toy",
+   "teddy bear",
+   "soft toy"
+  ]
+ },
+ "ぬか": {
+  "en": "Rice bran",
+  "alt": [
+   "nuka",
+   "bran"
+  ]
+ },
+ "ねじ（ビス）": {
+  "en": "Screws",
+  "alt": [
+   "screw",
+   "bolt"
+  ]
+ },
+ "のこぎり": {
+  "en": "Saw",
+  "alt": [
+   "handsaw"
+  ]
+ },
+ "のみ（大工道具）": {
+  "en": "Chisel",
+  "alt": [
+   "wood chisel"
+  ]
+ },
+ "のれん": {
+  "en": "Shop curtain (noren)",
+  "alt": [
+   "noren",
+   "doorway curtain"
+  ]
+ },
+ "はかり（デジタル）": {
+  "en": "Scale (digital)",
+  "alt": [
+   "kitchen scale",
+   "weighing scale"
+  ]
+ },
+ "はさみ": {
+  "en": "Scissors",
+  "alt": [
+   "shears"
+  ]
+ },
+ "はし": {
+  "en": "Chopsticks",
+  "alt": [
+   "hashi",
+   "chopstick"
+  ]
+ },
+ "ひげそり（金属製）": {
+  "en": "Razor (metal)",
+  "alt": [
+   "shaver",
+   "razor blade"
+  ]
+ },
+ "ひな壇": {
+  "en": "Hina doll display stand",
+  "alt": [
+   "hinamatsuri",
+   "doll stand",
+   "hina dolls"
+  ]
+ },
+ "びんのふた（プラスチック製）": {
+  "en": "Bottle cap (plastic)",
+  "alt": [
+   "bottle lid",
+   "cap"
+  ]
+ },
+ "びん（飲食用）": {
+  "en": "Glass bottles / jars (food & drink)",
+  "alt": [
+   "bottle",
+   "jar",
+   "glass bottle"
+  ]
+ },
+ "ほうき": {
+  "en": "Broom",
+  "alt": []
+ },
+ "まな板": {
+  "en": "Cutting board",
+  "alt": [
+   "chopping board"
+  ]
+ },
+ "みりんの容器（ガラス製）": {
+  "en": "Mirin bottle (glass)",
+  "alt": [
+   "mirin",
+   "glass bottle"
+  ]
+ },
+ "やかん": {
+  "en": "Kettle",
+  "alt": [
+   "tea kettle"
+  ]
+ },
+ "やすり": {
+  "en": "File (tool)",
+  "alt": [
+   "rasp",
+   "nail file"
+  ]
+ },
+ "よしず（日よけ用すだれなど）": {
+  "en": "Reed screen (sunshade)",
+  "alt": [
+   "sunshade",
+   "bamboo blind",
+   "yoshizu"
+  ]
+ },
+ "ろうそく": {
+  "en": "Candle",
+  "alt": [
+   "candles"
+  ]
+ },
+ "アイスクリームの容器・ふた（紙製）": {
+  "en": "Ice cream cup & lid (paper)",
+  "alt": [
+   "ice cream container"
+  ]
+ },
+ "アイスピック": {
+  "en": "Ice pick",
+  "alt": []
+ },
+ "アイス枕": {
+  "en": "Ice pillow",
+  "alt": [
+   "cold pack",
+   "ice pack"
+  ]
+ },
+ "アイロン": {
+  "en": "Iron (clothes)",
+  "alt": [
+   "clothes iron",
+   "steam iron"
+  ]
+ },
+ "アイロンプリントの紙": {
+  "en": "Iron-on transfer paper",
+  "alt": [
+   "transfer paper"
+  ]
+ },
+ "アイロン台": {
+  "en": "Ironing board",
+  "alt": [
+   "iron board"
+  ]
+ },
+ "アクセサリー（宝飾品）": {
+  "en": "Accessories (jewelry)",
+  "alt": [
+   "jewelry",
+   "jewellery",
+   "necklace",
+   "earrings"
+  ]
+ },
+ "アクリルケース": {
+  "en": "Acrylic case",
+  "alt": [
+   "display case",
+   "plastic case"
+  ]
+ },
+ "アコーディオンカーテン": {
+  "en": "Accordion door",
+  "alt": [
+   "folding door",
+   "accordion curtain"
+  ]
+ },
+ "アタッシュケース": {
+  "en": "Attaché case",
+  "alt": [
+   "briefcase"
+  ]
+ },
+ "アダプター": {
+  "en": "Adapter",
+  "alt": [
+   "ac adapter",
+   "charger",
+   "adaptor"
+  ]
+ },
+ "アルバム": {
+  "en": "Photo album",
+  "alt": [
+   "album"
+  ]
+ },
+ "アルミサッシ": {
+  "en": "Aluminum window frame",
+  "alt": [
+   "aluminium sash",
+   "window frame"
+  ]
+ },
+ "アルミホイル・箔・容器": {
+  "en": "Aluminum foil & containers",
+  "alt": [
+   "aluminium foil",
+   "tin foil",
+   "foil tray"
+  ]
+ },
+ "アルミ加工紙": {
+  "en": "Aluminum-lined paper",
+  "alt": [
+   "foil paper",
+   "aluminium paper"
+  ]
+ },
+ "アルミ缶": {
+  "en": "Aluminum can",
+  "alt": [
+   "aluminium can",
+   "drink can",
+   "soda can"
+  ]
+ },
+ "アンテナ（パラボラアンテナなど）": {
+  "en": "Antenna (incl. satellite dish)",
+  "alt": [
+   "aerial",
+   "satellite dish"
+  ]
+ },
+ "アンプ（楽器用）": {
+  "en": "Amplifier (instrument)",
+  "alt": [
+   "amp",
+   "guitar amp"
+  ]
+ },
+ "イヤホン": {
+  "en": "Earphones",
+  "alt": [
+   "earbuds",
+   "headphones"
+  ]
+ },
+ "インクジェットカートリッジ": {
+  "en": "Inkjet cartridge",
+  "alt": [
+   "ink cartridge",
+   "printer ink"
+  ]
+ },
+ "インクリボン": {
+  "en": "Ink ribbon",
+  "alt": [
+   "printer ribbon"
+  ]
+ },
+ "インスタントカメラ": {
+  "en": "Instant camera",
+  "alt": [
+   "polaroid",
+   "instax"
+  ]
+ },
+ "インスタントラーメンの袋": {
+  "en": "Instant noodle bag",
+  "alt": [
+   "ramen packet",
+   "noodle wrapper"
+  ]
+ },
+ "ウィッグ": {
+  "en": "Wig",
+  "alt": [
+   "hairpiece"
+  ]
+ },
+ "ウィンドウエアコン": {
+  "en": "Window air conditioner",
+  "alt": [
+   "window ac",
+   "air con"
+  ]
+ },
+ "ウィンドウファン（冷房機能なし）": {
+  "en": "Window fan (no cooling)",
+  "alt": [
+   "fan"
+  ]
+ },
+ "ウェットティッシュ": {
+  "en": "Wet wipes",
+  "alt": [
+   "baby wipes",
+   "wet tissue"
+  ]
+ },
+ "ウッドカーペット": {
+  "en": "Wood flooring mat",
+  "alt": [
+   "wood carpet",
+   "floor mat"
+  ]
+ },
+ "ウレタン": {
+  "en": "Urethane foam",
+  "alt": [
+   "foam",
+   "polyurethane"
+  ]
+ },
+ "エアコン（室内機・室外機）": {
+  "en": "Air conditioner (indoor & outdoor unit)",
+  "alt": [
+   "ac",
+   "air con",
+   "aircon"
+  ]
+ },
+ "エアロバイク": {
+  "en": "Exercise bike",
+  "alt": [
+   "stationary bike",
+   "aerobike"
+  ]
+ },
+ "オアシス（生花用海綿）": {
+  "en": "Floral foam (Oasis)",
+  "alt": [
+   "oasis",
+   "flower foam"
+  ]
+ },
+ "オイルの缶": {
+  "en": "Oil can",
+  "alt": [
+   "oil tin"
+  ]
+ },
+ "オイルヒーター（電気暖房器具）": {
+  "en": "Oil heater (electric)",
+  "alt": [
+   "oil-filled radiator",
+   "heater"
+  ]
+ },
+ "オルガン": {
+  "en": "Organ",
+  "alt": [
+   "keyboard",
+   "electric organ"
+  ]
+ },
+ "オルゴール": {
+  "en": "Music box",
+  "alt": [
+   "musical box"
+  ]
+ },
+ "オーディオラック": {
+  "en": "Audio rack",
+  "alt": [
+   "stereo rack"
+  ]
+ },
+ "オーディオ機器": {
+  "en": "Audio equipment",
+  "alt": [
+   "stereo",
+   "speakers",
+   "amplifier"
+  ]
+ },
+ "オートバイ": {
+  "en": "Motorcycle",
+  "alt": [
+   "motorbike",
+   "bike"
+  ]
+ },
+ "オーブントースター": {
+  "en": "Toaster oven",
+  "alt": [
+   "toaster",
+   "oven toaster"
+  ]
+ },
+ "オーブンレンジ": {
+  "en": "Microwave oven (with oven)",
+  "alt": [
+   "microwave",
+   "oven"
+  ]
+ },
+ "カイロ": {
+  "en": "Disposable hand warmer",
+  "alt": [
+   "kairo",
+   "heat pack",
+   "hand warmer"
+  ]
+ },
+ "カセットコンロ": {
+  "en": "Portable gas stove",
+  "alt": [
+   "camping stove",
+   "butane stove"
+  ]
+ },
+ "カセットテープ": {
+  "en": "Cassette tape",
+  "alt": [
+   "cassette",
+   "audio tape"
+  ]
+ },
+ "カセットデッキ": {
+  "en": "Cassette deck",
+  "alt": [
+   "tape deck"
+  ]
+ },
+ "カセットボンベ": {
+  "en": "Gas canister (butane)",
+  "alt": [
+   "butane can",
+   "gas cartridge"
+  ]
+ },
+ "カセットボンベのキャップ": {
+  "en": "Gas canister cap",
+  "alt": [
+   "canister cap"
+  ]
+ },
+ "カタログ": {
+  "en": "Catalog",
+  "alt": [
+   "catalogue",
+   "brochure"
+  ]
+ },
+ "カッターの刃": {
+  "en": "Box cutter blade",
+  "alt": [
+   "utility knife blade",
+   "cutter blade"
+  ]
+ },
+ "カップ麺類の包装フィルム・スープなどの袋": {
+  "en": "Cup noodle wrap & soup packets",
+  "alt": [
+   "cup noodle film",
+   "soup packet"
+  ]
+ },
+ "カップ麺類の容器（プラスチック製）": {
+  "en": "Cup noodle container (plastic)",
+  "alt": [
+   "instant noodle cup",
+   "cup ramen"
+  ]
+ },
+ "カミソリの刃": {
+  "en": "Razor blade",
+  "alt": [
+   "blade"
+  ]
+ },
+ "カメラ": {
+  "en": "Camera",
+  "alt": []
+ },
+ "カラオケ演奏装置": {
+  "en": "Karaoke machine",
+  "alt": [
+   "karaoke"
+  ]
+ },
+ "カラーボックス": {
+  "en": "Cube storage shelf (color box)",
+  "alt": [
+   "color box",
+   "storage shelf",
+   "bookshelf"
+  ]
+ },
+ "カレンダー": {
+  "en": "Calendar",
+  "alt": []
+ },
+ "カーステレオ・ナビゲーションシステム": {
+  "en": "Car stereo / car navigation system",
+  "alt": [
+   "car audio",
+   "gps",
+   "car navi"
+  ]
+ },
+ "カーテン": {
+  "en": "Curtain",
+  "alt": [
+   "curtains",
+   "drapes"
+  ]
+ },
+ "カーテンレール": {
+  "en": "Curtain rail",
+  "alt": [
+   "curtain rod"
+  ]
+ },
+ "カード類": {
+  "en": "Cards (plastic cards)",
+  "alt": [
+   "credit card",
+   "point card",
+   "card"
+  ]
+ },
+ "カーペット": {
+  "en": "Carpet",
+  "alt": [
+   "rug"
+  ]
+ },
+ "カーボン紙": {
+  "en": "Carbon paper",
+  "alt": [
+   "carbon copy paper"
+  ]
+ },
+ "ガスオーブンレンジ": {
+  "en": "Gas oven",
+  "alt": [
+   "gas range",
+   "gas stove"
+  ]
+ },
+ "ガスカートリッジ": {
+  "en": "Gas cartridge",
+  "alt": [
+   "butane can",
+   "gas canister"
+  ]
+ },
+ "ガスコンロ・テーブル・レンジ": {
+  "en": "Gas stove / cooker",
+  "alt": [
+   "gas range",
+   "gas hob"
+  ]
+ },
+ "ガスボンベ（LPガス用）": {
+  "en": "LP gas cylinder",
+  "alt": [
+   "propane tank",
+   "gas bottle"
+  ]
+ },
+ "ガス炉（陶芸用）": {
+  "en": "Gas kiln (pottery)",
+  "alt": [
+   "kiln"
+  ]
+ },
+ "ガソリン・灯油・軽油": {
+  "en": "Gasoline / kerosene / diesel",
+  "alt": [
+   "petrol",
+   "kerosene",
+   "diesel",
+   "fuel"
+  ]
+ },
+ "ガソリン携行缶": {
+  "en": "Gasoline can",
+  "alt": [
+   "jerry can",
+   "fuel can",
+   "petrol can"
+  ]
+ },
+ "ガムの包み紙": {
+  "en": "Gum wrapper",
+  "alt": [
+   "chewing gum wrapper"
+  ]
+ },
+ "ガムテープ": {
+  "en": "Packing tape",
+  "alt": [
+   "duct tape",
+   "gummed tape"
+  ]
+ },
+ "ガラス製品（コップなど）": {
+  "en": "Glassware (cups etc.)",
+  "alt": [
+   "glass",
+   "drinking glass"
+  ]
+ },
+ "ガラス（板）": {
+  "en": "Glass sheet",
+  "alt": [
+   "plate glass",
+   "pane",
+   "window glass"
+  ]
+ },
+ "キックボード": {
+  "en": "Kick scooter",
+  "alt": [
+   "scooter"
+  ]
+ },
+ "キッチンガード（アルミ箔）": {
+  "en": "Stove splash guard (aluminum foil)",
+  "alt": [
+   "splash guard",
+   "oil guard"
+  ]
+ },
+ "キッチンガード（金属製）": {
+  "en": "Stove splash guard (metal)",
+  "alt": [
+   "splash guard",
+   "oil guard"
+  ]
+ },
+ "キッチンペーパー": {
+  "en": "Paper towels",
+  "alt": [
+   "kitchen paper",
+   "kitchen roll"
+  ]
+ },
+ "キャップ（プラスチック製）": {
+  "en": "Cap / lid (plastic)",
+  "alt": [
+   "bottle cap",
+   "lid"
+  ]
+ },
+ "キャビネット（飾り棚）": {
+  "en": "Display cabinet",
+  "alt": [
+   "cabinet",
+   "curio cabinet"
+  ]
+ },
+ "キャリアケース（車載用）": {
+  "en": "Car roof box",
+  "alt": [
+   "roof carrier",
+   "cargo box"
+  ]
+ },
+ "キーホルダー": {
+  "en": "Keychain",
+  "alt": [
+   "key ring",
+   "key holder"
+  ]
+ },
+ "キーボード（パソコン用）": {
+  "en": "Computer keyboard",
+  "alt": [
+   "keyboard"
+  ]
+ },
+ "キーボード（鍵盤楽器）": {
+  "en": "Electronic keyboard (instrument)",
+  "alt": [
+   "keyboard",
+   "synthesizer"
+  ]
+ },
+ "ギター・ケース": {
+  "en": "Guitar / guitar case",
+  "alt": [
+   "guitar",
+   "guitar case"
+  ]
+ },
+ "クッキングテーブル": {
+  "en": "Kitchen counter table",
+  "alt": [
+   "kitchen table",
+   "cooking table"
+  ]
+ },
+ "クリアファイル": {
+  "en": "Clear file folder",
+  "alt": [
+   "plastic folder",
+   "clear folder"
+  ]
+ },
+ "クリスマスツリー（電飾など含む）": {
+  "en": "Christmas tree (incl. lights)",
+  "alt": [
+   "xmas tree",
+   "christmas lights"
+  ]
+ },
+ "クリップ（プラスチック製）": {
+  "en": "Clip (plastic)",
+  "alt": [
+   "paper clip",
+   "hair clip"
+  ]
+ },
+ "クリーナー": {
+  "en": "Cleaner (vacuum)",
+  "alt": [
+   "vacuum cleaner",
+   "hoover"
+  ]
+ },
+ "クリーニングの包装袋": {
+  "en": "Dry-cleaning bag",
+  "alt": [
+   "laundry bag",
+   "garment bag"
+  ]
+ },
+ "クレヨン": {
+  "en": "Crayons",
+  "alt": [
+   "crayon"
+  ]
+ },
+ "クーラーボックス（プラスチック製）": {
+  "en": "Cooler box (plastic)",
+  "alt": [
+   "cool box",
+   "ice chest"
+  ]
+ },
+ "クーラー（室内機・室外機）": {
+  "en": "Air conditioner (indoor & outdoor unit)",
+  "alt": [
+   "ac",
+   "air con",
+   "cooler"
+  ]
+ },
+ "グローブ（野球用）": {
+  "en": "Baseball glove",
+  "alt": [
+   "mitt",
+   "glove"
+  ]
+ },
+ "グローランプ": {
+  "en": "Glow starter (fluorescent)",
+  "alt": [
+   "starter",
+   "glow lamp"
+  ]
+ },
+ "ケチャップの容器（プラスチック製）": {
+  "en": "Ketchup bottle (plastic)",
+  "alt": [
+   "ketchup",
+   "squeeze bottle"
+  ]
+ },
+ "ケーブル（電子機器等用）": {
+  "en": "Cable (electronics)",
+  "alt": [
+   "cord",
+   "wire",
+   "usb cable"
+  ]
+ },
+ "ゲームソフト": {
+  "en": "Video game (software)",
+  "alt": [
+   "game cartridge",
+   "game disc"
+  ]
+ },
+ "ゲーム機": {
+  "en": "Game console",
+  "alt": [
+   "video game console",
+   "nintendo",
+   "playstation"
+  ]
+ },
+ "コップ（ガラス製）": {
+  "en": "Drinking glass",
+  "alt": [
+   "glass",
+   "cup",
+   "tumbler"
+  ]
+ },
+ "コピー機": {
+  "en": "Photocopier",
+  "alt": [
+   "copier",
+   "copy machine"
+  ]
+ },
+ "コピー用紙": {
+  "en": "Copy paper",
+  "alt": [
+   "printer paper",
+   "a4 paper"
+  ]
+ },
+ "コルクボード": {
+  "en": "Cork board",
+  "alt": [
+   "bulletin board",
+   "notice board"
+  ]
+ },
+ "コルク抜き": {
+  "en": "Corkscrew",
+  "alt": [
+   "bottle opener"
+  ]
+ },
+ "コルク（栓）": {
+  "en": "Cork (stopper)",
+  "alt": [
+   "wine cork"
+  ]
+ },
+ "コロコロ（粘着ローラー）": {
+  "en": "Lint roller",
+  "alt": [
+   "sticky roller",
+   "korokoro"
+  ]
+ },
+ "コンクリートブロック": {
+  "en": "Concrete block",
+  "alt": [
+   "cinder block",
+   "breeze block"
+  ]
+ },
+ "コンセント・プラグ": {
+  "en": "Outlet / plug",
+  "alt": [
+   "power outlet",
+   "socket",
+   "plug"
+  ]
+ },
+ "コンタクトレンズ": {
+  "en": "Contact lenses",
+  "alt": [
+   "contacts",
+   "contact lens"
+  ]
+ },
+ "コンタクトレンズの保存容器": {
+  "en": "Contact lens case",
+  "alt": [
+   "lens case"
+  ]
+ },
+ "コンパクト（鏡付き）": {
+  "en": "Compact (with mirror)",
+  "alt": [
+   "makeup compact",
+   "compact mirror"
+  ]
+ },
+ "コンパス": {
+  "en": "Compass (drawing)",
+  "alt": [
+   "drawing compass"
+  ]
+ },
+ "コンポスト（生ごみ処理機）": {
+  "en": "Compost bin",
+  "alt": [
+   "composter",
+   "food waste processor"
+  ]
+ },
+ "コードリール": {
+  "en": "Cord reel",
+  "alt": [
+   "extension cord reel",
+   "cable reel"
+  ]
+ },
+ "コーヒーメーカー": {
+  "en": "Coffee maker",
+  "alt": [
+   "coffee machine"
+  ]
+ },
+ "ゴムボート": {
+  "en": "Rubber boat",
+  "alt": [
+   "inflatable boat",
+   "dinghy"
+  ]
+ },
+ "ゴム手袋": {
+  "en": "Rubber gloves",
+  "alt": [
+   "dishwashing gloves"
+  ]
+ },
+ "ゴルフクラブ・バッグ": {
+  "en": "Golf clubs / golf bag",
+  "alt": [
+   "golf club",
+   "golf bag"
+  ]
+ },
+ "ゴルフボール": {
+  "en": "Golf ball",
+  "alt": [
+   "golf balls"
+  ]
+ },
+ "サイクリングマシン": {
+  "en": "Exercise bike",
+  "alt": [
+   "stationary bike",
+   "cycling machine"
+  ]
+ },
+ "サイドボード（家具）": {
+  "en": "Sideboard",
+  "alt": [
+   "buffet",
+   "cabinet"
+  ]
+ },
+ "サイリウム（ケミカルライト）": {
+  "en": "Glow stick",
+  "alt": [
+   "chemical light",
+   "light stick"
+  ]
+ },
+ "サインペン（プラスチック製）": {
+  "en": "Felt-tip pen (plastic)",
+  "alt": [
+   "marker",
+   "felt pen"
+  ]
+ },
+ "サッカーボール": {
+  "en": "Soccer ball",
+  "alt": [
+   "football"
+  ]
+ },
+ "サマーベッド": {
+  "en": "Sun lounger",
+  "alt": [
+   "deck chair",
+   "lounge chair"
+  ]
+ },
+ "サングラス（プラスチック製）": {
+  "en": "Sunglasses (plastic)",
+  "alt": [
+   "shades"
+  ]
+ },
+ "サンシェード": {
+  "en": "Sunshade",
+  "alt": [
+   "car sunshade",
+   "awning"
+  ]
+ },
+ "サンダル": {
+  "en": "Sandals",
+  "alt": [
+   "sandal",
+   "flip-flops"
+  ]
+ },
+ "サンドバッグ": {
+  "en": "Punching bag",
+  "alt": [
+   "punch bag",
+   "sandbag"
+  ]
+ },
+ "サーキュレーター": {
+  "en": "Air circulator",
+  "alt": [
+   "circulator fan",
+   "fan"
+  ]
+ },
+ "サーフボード": {
+  "en": "Surfboard",
+  "alt": [
+   "surf board"
+  ]
+ },
+ "シャベル（金属製）": {
+  "en": "Shovel (metal)",
+  "alt": [
+   "spade"
+  ]
+ },
+ "シャワーヘッド（プラスチック製）": {
+  "en": "Shower head (plastic)",
+  "alt": [
+   "showerhead"
+  ]
+ },
+ "シャンプー・リンスの容器（プラスチック製）": {
+  "en": "Shampoo / conditioner bottle (plastic)",
+  "alt": [
+   "shampoo bottle",
+   "rinse bottle"
+  ]
+ },
+ "シャープペンシル": {
+  "en": "Mechanical pencil",
+  "alt": [
+   "propelling pencil"
+  ]
+ },
+ "シャープペンシルの芯ケース（プラスチック製）": {
+  "en": "Pencil lead case (plastic)",
+  "alt": [
+   "lead case",
+   "refill case"
+  ]
+ },
+ "シュレッダー": {
+  "en": "Paper shredder",
+  "alt": [
+   "shredder"
+  ]
+ },
+ "シュレッダー紙": {
+  "en": "Shredded paper",
+  "alt": [
+   "paper shreds"
+  ]
+ },
+ "ショッピングカート": {
+  "en": "Shopping trolley (personal)",
+  "alt": [
+   "shopping cart",
+   "granny cart"
+  ]
+ },
+ "シリコン製品・樹脂": {
+  "en": "Silicone / resin products",
+  "alt": [
+   "silicone",
+   "resin"
+  ]
+ },
+ "シンナー": {
+  "en": "Paint thinner",
+  "alt": [
+   "thinner",
+   "solvent"
+  ]
+ },
+ "シーツ": {
+  "en": "Bed sheets",
+  "alt": [
+   "sheet",
+   "bedsheet"
+  ]
+ },
+ "シール・ステッカー・セロハンなど": {
+  "en": "Stickers / labels / cellophane",
+  "alt": [
+   "sticker",
+   "label",
+   "cellophane"
+  ]
+ },
+ "ジャケット": {
+  "en": "Jacket",
+  "alt": [
+   "coat"
+  ]
+ },
+ "ジャッキ（ガレージ用）": {
+  "en": "Car jack",
+  "alt": [
+   "jack",
+   "floor jack"
+  ]
+ },
+ "ジャムのびん": {
+  "en": "Jam jar",
+  "alt": [
+   "jar",
+   "glass jar"
+  ]
+ },
+ "ジューサー": {
+  "en": "Juicer",
+  "alt": [
+   "blender"
+  ]
+ },
+ "ジョイントマット": {
+  "en": "Foam floor mat (interlocking)",
+  "alt": [
+   "puzzle mat",
+   "play mat"
+  ]
+ },
+ "スキャナー": {
+  "en": "Scanner",
+  "alt": []
+ },
+ "スキーウェア": {
+  "en": "Ski wear",
+  "alt": [
+   "ski jacket",
+   "ski suit"
+  ]
+ },
+ "スキーキャリア": {
+  "en": "Ski carrier (car rack)",
+  "alt": [
+   "ski rack",
+   "roof rack"
+  ]
+ },
+ "スキー板（ストック含む）": {
+  "en": "Skis (incl. poles)",
+  "alt": [
+   "ski",
+   "ski poles"
+  ]
+ },
+ "スキー靴・スケート靴": {
+  "en": "Ski boots / skates",
+  "alt": [
+   "ski boots",
+   "ice skates",
+   "skate shoes"
+  ]
+ },
+ "スクーター": {
+  "en": "Scooter (motor)",
+  "alt": [
+   "moped",
+   "motor scooter"
+  ]
+ },
+ "スケートボード": {
+  "en": "Skateboard",
+  "alt": [
+   "skate board"
+  ]
+ },
+ "スコップ（プラスチック製）": {
+  "en": "Scoop / trowel (plastic)",
+  "alt": [
+   "shovel",
+   "trowel",
+   "scoop"
+  ]
+ },
+ "スタンプ": {
+  "en": "Stamp (rubber stamp)",
+  "alt": [
+   "rubber stamp"
+  ]
+ },
+ "スタンプ台（金属製）": {
+  "en": "Ink pad (metal)",
+  "alt": [
+   "stamp pad"
+  ]
+ },
+ "スチール缶": {
+  "en": "Steel can",
+  "alt": [
+   "tin can",
+   "food can"
+  ]
+ },
+ "ステレオセット": {
+  "en": "Stereo system",
+  "alt": [
+   "stereo",
+   "hi-fi"
+  ]
+ },
+ "ストッキング": {
+  "en": "Stockings",
+  "alt": [
+   "tights",
+   "pantyhose"
+  ]
+ },
+ "ストック（登山用）": {
+  "en": "Trekking poles",
+  "alt": [
+   "hiking poles",
+   "walking stick"
+  ]
+ },
+ "ストロー": {
+  "en": "Straw",
+  "alt": [
+   "drinking straw"
+  ]
+ },
+ "ストローの外袋（プラスチック製）": {
+  "en": "Straw wrapper (plastic)",
+  "alt": [
+   "straw packaging"
+  ]
+ },
+ "ストーブガード": {
+  "en": "Heater guard",
+  "alt": [
+   "stove guard",
+   "fireguard"
+  ]
+ },
+ "ストーブ（石油式）": {
+  "en": "Kerosene heater",
+  "alt": [
+   "oil heater",
+   "kerosene stove"
+  ]
+ },
+ "ストーブ（電気・ガス式）": {
+  "en": "Heater (electric, gas)",
+  "alt": [
+   "electric heater",
+   "gas heater",
+   "stove"
+  ]
+ },
+ "スナック菓子の袋": {
+  "en": "Snack bag",
+  "alt": [
+   "chip bag",
+   "crisp packet"
+  ]
+ },
+ "スノーダンプ": {
+  "en": "Snow scoop (sled shovel)",
+  "alt": [
+   "snow pusher",
+   "snow dump",
+   "snow shovel"
+  ]
+ },
+ "スノーブラシ（プラスチック製）": {
+  "en": "Snow brush (plastic)",
+  "alt": [
+   "ice scraper",
+   "car snow brush"
+  ]
+ },
+ "スノーボード": {
+  "en": "Snowboard",
+  "alt": []
+ },
+ "スノーボード用靴（ハード）": {
+  "en": "Snowboard boots (hard)",
+  "alt": [
+   "snowboard boots"
+  ]
+ },
+ "スパイクシューズ": {
+  "en": "Spiked shoes",
+  "alt": [
+   "cleats",
+   "spikes"
+  ]
+ },
+ "スピーカー": {
+  "en": "Speaker",
+  "alt": [
+   "speakers"
+  ]
+ },
+ "スプリングマットレス": {
+  "en": "Spring mattress",
+  "alt": [
+   "mattress"
+  ]
+ },
+ "スプレー缶（化粧品・殺虫剤など）": {
+  "en": "Spray can (cosmetics, insecticide, etc.)",
+  "alt": [
+   "aerosol can",
+   "spray"
+  ]
+ },
+ "スプーン（金属製）": {
+  "en": "Spoon (metal)",
+  "alt": [
+   "spoon"
+  ]
+ },
+ "スポンジ製品（たわしなど）": {
+  "en": "Sponge products (scrubbers etc.)",
+  "alt": [
+   "sponge",
+   "kitchen sponge"
+  ]
+ },
+ "スライサー（プラスチック製）": {
+  "en": "Slicer (plastic)",
+  "alt": [
+   "vegetable slicer",
+   "mandoline"
+  ]
+ },
+ "スリッパ": {
+  "en": "Slippers",
+  "alt": [
+   "slipper"
+  ]
+ },
+ "スレート板": {
+  "en": "Slate board",
+  "alt": [
+   "slate",
+   "roofing slate"
+  ]
+ },
+ "スーツ": {
+  "en": "Suit",
+  "alt": [
+   "clothes"
+  ]
+ },
+ "スーツケース（キャリーケース）": {
+  "en": "Suitcase",
+  "alt": [
+   "luggage",
+   "rolling suitcase"
+  ]
+ },
+ "ズボンプレッサー": {
+  "en": "Trouser press",
+  "alt": [
+   "pants press"
+  ]
+ },
+ "セメント": {
+  "en": "Cement",
+  "alt": [
+   "concrete"
+  ]
+ },
+ "セロハンテープ": {
+  "en": "Clear tape (Scotch tape)",
+  "alt": [
+   "sellotape",
+   "scotch tape",
+   "tape"
+  ]
+ },
+ "セロハンテープの芯": {
+  "en": "Tape core",
+  "alt": [
+   "tape roll core"
+  ]
+ },
+ "ゼリー・プリンの容器": {
+  "en": "Jelly / pudding cup",
+  "alt": [
+   "pudding container",
+   "jelly cup"
+  ]
+ },
+ "ソファー": {
+  "en": "Sofa",
+  "alt": [
+   "couch",
+   "settee"
+  ]
+ },
+ "ソファーベッド": {
+  "en": "Sofa bed",
+  "alt": [
+   "futon sofa"
+  ]
+ },
+ "ソースの容器（プラスチック製）": {
+  "en": "Sauce bottle (plastic)",
+  "alt": [
+   "sauce container"
+  ]
+ },
+ "タイツ": {
+  "en": "Tights",
+  "alt": [
+   "pantyhose",
+   "leggings"
+  ]
+ },
+ "タイプライター": {
+  "en": "Typewriter",
+  "alt": []
+ },
+ "タイヤチェーン": {
+  "en": "Tire chains",
+  "alt": [
+   "snow chains",
+   "tyre chains"
+  ]
+ },
+ "タイヤ（車・バイク）": {
+  "en": "Tire (car, motorcycle)",
+  "alt": [
+   "tyre",
+   "car tire"
+  ]
+ },
+ "タイル": {
+  "en": "Tiles",
+  "alt": [
+   "tile"
+  ]
+ },
+ "タイルカーペット": {
+  "en": "Carpet tiles",
+  "alt": [
+   "carpet tile",
+   "floor tile"
+  ]
+ },
+ "タオル": {
+  "en": "Towel",
+  "alt": [
+   "towels"
+  ]
+ },
+ "タオルケット": {
+  "en": "Towel blanket",
+  "alt": [
+   "light blanket"
+  ]
+ },
+ "タッパー": {
+  "en": "Food storage container (Tupperware)",
+  "alt": [
+   "tupperware",
+   "plastic container"
+  ]
+ },
+ "タブレットコンピューター": {
+  "en": "Tablet computer",
+  "alt": [
+   "tablet",
+   "ipad"
+  ]
+ },
+ "タンブラー": {
+  "en": "Tumbler",
+  "alt": [
+   "travel mug",
+   "cup"
+  ]
+ },
+ "ダイレクトメールなどのチラシ": {
+  "en": "Direct mail flyers",
+  "alt": [
+   "junk mail",
+   "leaflet",
+   "flyer"
+  ]
+ },
+ "ダイレクトメールの封筒（紙製）": {
+  "en": "Direct mail envelope (paper)",
+  "alt": [
+   "envelope",
+   "junk mail"
+  ]
+ },
+ "ダンベル・鉄アレイ": {
+  "en": "Dumbbells",
+  "alt": [
+   "dumbbell",
+   "weights"
+  ]
+ },
+ "チャイルドシート": {
+  "en": "Child car seat",
+  "alt": [
+   "car seat",
+   "baby seat"
+  ]
+ },
+ "チューナー（衛星テレビ用など）": {
+  "en": "TV tuner (satellite etc.)",
+  "alt": [
+   "tuner",
+   "set-top box"
+  ]
+ },
+ "チューブの容器（プラスチック製）": {
+  "en": "Tube container (plastic)",
+  "alt": [
+   "squeeze tube",
+   "tube"
+  ]
+ },
+ "チョーク": {
+  "en": "Chalk",
+  "alt": []
+ },
+ "チラシ（折り込みチラシ）": {
+  "en": "Flyers (newspaper inserts)",
+  "alt": [
+   "leaflet",
+   "flyer",
+   "advert"
+  ]
+ },
+ "ティッシュペーパー": {
+  "en": "Tissue paper",
+  "alt": [
+   "tissues",
+   "kleenex"
+  ]
+ },
+ "ティッシュペーパーの紙箱": {
+  "en": "Tissue box",
+  "alt": [
+   "kleenex box"
+  ]
+ },
+ "テニスボール": {
+  "en": "Tennis ball",
+  "alt": [
+   "tennis balls"
+  ]
+ },
+ "テレビ": {
+  "en": "TV",
+  "alt": [
+   "television",
+   "tv set"
+  ]
+ },
+ "テレビ台": {
+  "en": "TV stand",
+  "alt": [
+   "tv cabinet",
+   "tv unit"
+  ]
+ },
+ "テンキー（パソコン用）": {
+  "en": "Numeric keypad",
+  "alt": [
+   "number pad",
+   "numpad"
+  ]
+ },
+ "テント": {
+  "en": "Tent",
+  "alt": []
+ },
+ "テーブル": {
+  "en": "Table",
+  "alt": []
+ },
+ "テープカッター": {
+  "en": "Tape dispenser",
+  "alt": [
+   "tape cutter"
+  ]
+ },
+ "テープレコーダー": {
+  "en": "Tape recorder",
+  "alt": [
+   "cassette recorder"
+  ]
+ },
+ "ディスプレイ（パソコン用）": {
+  "en": "Computer monitor",
+  "alt": [
+   "monitor",
+   "display",
+   "screen"
+  ]
+ },
+ "デジタルカメラ": {
+  "en": "Digital camera",
+  "alt": [
+   "camera"
+  ]
+ },
+ "デスク": {
+  "en": "Desk",
+  "alt": []
+ },
+ "デスクマット": {
+  "en": "Desk mat",
+  "alt": [
+   "desk pad"
+  ]
+ },
+ "トイレットペーパーの芯": {
+  "en": "Toilet paper roll core",
+  "alt": [
+   "toilet roll tube",
+   "cardboard tube"
+  ]
+ },
+ "トイレブラシ": {
+  "en": "Toilet brush",
+  "alt": []
+ },
+ "トタン板": {
+  "en": "Corrugated metal sheet",
+  "alt": [
+   "galvanized iron sheet",
+   "tin sheet"
+  ]
+ },
+ "トランクケース": {
+  "en": "Trunk case",
+  "alt": [
+   "suitcase",
+   "trunk"
+  ]
+ },
+ "トランポリン": {
+  "en": "Trampoline",
+  "alt": []
+ },
+ "トレイ（プラスチック製）": {
+  "en": "Tray (plastic)",
+  "alt": [
+   "food tray",
+   "meat tray"
+  ]
+ },
+ "トレーニング用のベンチ": {
+  "en": "Weight bench",
+  "alt": [
+   "exercise bench"
+  ]
+ },
+ "トロフィー": {
+  "en": "Trophy",
+  "alt": [
+   "trophies"
+  ]
+ },
+ "トースター": {
+  "en": "Toaster",
+  "alt": []
+ },
+ "ドライバー": {
+  "en": "Screwdriver",
+  "alt": [
+   "screw driver"
+  ]
+ },
+ "ドライフラワー": {
+  "en": "Dried flowers",
+  "alt": [
+   "dried flower"
+  ]
+ },
+ "ドライヤー": {
+  "en": "Hair dryer",
+  "alt": [
+   "hairdryer",
+   "blow dryer"
+  ]
+ },
+ "ドラム缶": {
+  "en": "Oil drum",
+  "alt": [
+   "drum",
+   "barrel"
+  ]
+ },
+ "ドリンク剤のびん": {
+  "en": "Energy drink bottle (glass)",
+  "alt": [
+   "tonic bottle",
+   "small bottle"
+  ]
+ },
+ "ナイフ・なた": {
+  "en": "Knife / hatchet",
+  "alt": [
+   "knife",
+   "machete",
+   "hatchet"
+  ]
+ },
+ "ナツメ球": {
+  "en": "Small night-light bulb",
+  "alt": [
+   "night light bulb",
+   "mini bulb"
+  ]
+ },
+ "ニス": {
+  "en": "Varnish",
+  "alt": []
+ },
+ "ネオン管": {
+  "en": "Neon tube",
+  "alt": [
+   "neon light",
+   "neon sign"
+  ]
+ },
+ "ネクタイ": {
+  "en": "Necktie",
+  "alt": [
+   "tie"
+  ]
+ },
+ "ネクタイピン": {
+  "en": "Tie clip",
+  "alt": [
+   "tie pin",
+   "tie bar"
+  ]
+ },
+ "ネット（果物の容器）": {
+  "en": "Fruit net (packaging)",
+  "alt": [
+   "mesh bag",
+   "fruit net"
+  ]
+ },
+ "ノート": {
+  "en": "Notebook",
+  "alt": [
+   "exercise book",
+   "notepad"
+  ]
+ },
+ "ハガキ": {
+  "en": "Postcard",
+  "alt": [
+   "postcards",
+   "hagaki"
+  ]
+ },
+ "ハブ（ネットワーク機器）": {
+  "en": "Network hub",
+  "alt": [
+   "hub",
+   "switch"
+  ]
+ },
+ "ハロゲンヒーター": {
+  "en": "Halogen heater",
+  "alt": [
+   "heater"
+  ]
+ },
+ "ハンガー": {
+  "en": "Hanger",
+  "alt": [
+   "coat hanger",
+   "clothes hanger"
+  ]
+ },
+ "ハンガーラック": {
+  "en": "Clothes rack",
+  "alt": [
+   "garment rack",
+   "hanger rack"
+  ]
+ },
+ "ハンドル（自動車）": {
+  "en": "Steering wheel (car)",
+  "alt": [
+   "steering wheel"
+  ]
+ },
+ "ハンドル（自転車）": {
+  "en": "Handlebars (bicycle)",
+  "alt": [
+   "bike handlebar"
+  ]
+ },
+ "ハンマー": {
+  "en": "Hammer",
+  "alt": [
+   "mallet"
+  ]
+ },
+ "ハードディスクドライブ": {
+  "en": "Hard disk drive",
+  "alt": [
+   "hdd",
+   "hard drive"
+  ]
+ },
+ "バイク": {
+  "en": "Motorcycle",
+  "alt": [
+   "motorbike",
+   "bike"
+  ]
+ },
+ "バインダー": {
+  "en": "Binder",
+  "alt": [
+   "ring binder",
+   "file"
+  ]
+ },
+ "バケツ（プラスチック製）": {
+  "en": "Bucket (plastic)",
+  "alt": [
+   "pail"
+  ]
+ },
+ "バスケットゴール": {
+  "en": "Basketball hoop",
+  "alt": [
+   "basketball goal"
+  ]
+ },
+ "バスケットボール": {
+  "en": "Basketball",
+  "alt": []
+ },
+ "バックル": {
+  "en": "Buckle",
+  "alt": [
+   "belt buckle"
+  ]
+ },
+ "バッテリー（車・バイク用）": {
+  "en": "Car / motorcycle battery",
+  "alt": [
+   "car battery"
+  ]
+ },
+ "バット（木製）": {
+  "en": "Baseball bat (wooden)",
+  "alt": [
+   "bat"
+  ]
+ },
+ "バリカン（電動）": {
+  "en": "Hair clippers (electric)",
+  "alt": [
+   "clippers",
+   "trimmer"
+  ]
+ },
+ "バレーボール": {
+  "en": "Volleyball",
+  "alt": []
+ },
+ "バンパー（自動車部品）": {
+  "en": "Car bumper",
+  "alt": [
+   "bumper"
+  ]
+ },
+ "バーベキューセット・鉄板": {
+  "en": "BBQ set / grill plate",
+  "alt": [
+   "barbecue grill",
+   "bbq"
+  ]
+ },
+ "バーベル": {
+  "en": "Barbell",
+  "alt": [
+   "weights"
+  ]
+ },
+ "パイプハンガー（洋服掛）": {
+  "en": "Pipe clothes rack",
+  "alt": [
+   "clothes rack",
+   "garment rack"
+  ]
+ },
+ "パソコンケース": {
+  "en": "Laptop case",
+  "alt": [
+   "computer bag",
+   "laptop bag"
+  ]
+ },
+ "パソコン用ラック": {
+  "en": "Computer rack",
+  "alt": [
+   "computer desk",
+   "pc rack"
+  ]
+ },
+ "パソコン（ノート型含む）": {
+  "en": "Computer (incl. laptop)",
+  "alt": [
+   "pc",
+   "laptop",
+   "notebook computer"
+  ]
+ },
+ "パチンコの玉・パチスロのメダル": {
+  "en": "Pachinko balls / pachislot medals",
+  "alt": [
+   "pachinko",
+   "slot tokens"
+  ]
+ },
+ "パチンコ・パチスロ台": {
+  "en": "Pachinko / pachislot machine",
+  "alt": [
+   "pachinko machine",
+   "slot machine"
+  ]
+ },
+ "パネルヒーター": {
+  "en": "Panel heater",
+  "alt": [
+   "electric heater"
+  ]
+ },
+ "パレット（絵画用）": {
+  "en": "Paint palette",
+  "alt": [
+   "palette"
+  ]
+ },
+ "パンチ（プラスチック製）": {
+  "en": "Hole punch (plastic)",
+  "alt": [
+   "paper punch"
+  ]
+ },
+ "パンフレット": {
+  "en": "Pamphlet",
+  "alt": [
+   "brochure",
+   "leaflet"
+  ]
+ },
+ "ビデオカメラ": {
+  "en": "Video camera",
+  "alt": [
+   "camcorder"
+  ]
+ },
+ "ビデオテープ": {
+  "en": "Videotape",
+  "alt": [
+   "vhs tape",
+   "video cassette"
+  ]
+ },
+ "ビデオデッキ": {
+  "en": "VCR",
+  "alt": [
+   "video recorder",
+   "vhs player"
+  ]
+ },
+ "ビニールひも": {
+  "en": "Plastic string",
+  "alt": [
+   "plastic twine",
+   "vinyl string"
+  ]
+ },
+ "ビニールシート": {
+  "en": "Plastic sheet (tarp)",
+  "alt": [
+   "tarp",
+   "tarpaulin",
+   "picnic sheet"
+  ]
+ },
+ "ビューラー": {
+  "en": "Eyelash curler",
+  "alt": [
+   "lash curler"
+  ]
+ },
+ "ビーズ・クッション": {
+  "en": "Beads / cushion",
+  "alt": [
+   "bead cushion",
+   "beanbag",
+   "cushion"
+  ]
+ },
+ "ビーチパラソル": {
+  "en": "Beach umbrella",
+  "alt": [
+   "parasol"
+  ]
+ },
+ "ビーチボール": {
+  "en": "Beach ball",
+  "alt": [
+   "inflatable ball"
+  ]
+ },
+ "ビールびん": {
+  "en": "Beer bottle",
+  "alt": [
+   "glass bottle"
+  ]
+ },
+ "ビールびんのふた": {
+  "en": "Beer bottle cap",
+  "alt": [
+   "bottle cap",
+   "crown cap"
+  ]
+ },
+ "ビールケース": {
+  "en": "Beer crate",
+  "alt": [
+   "beer case"
+  ]
+ },
+ "ビー玉": {
+  "en": "Marbles",
+  "alt": [
+   "marble"
+  ]
+ },
+ "ピアノ": {
+  "en": "Piano",
+  "alt": []
+ },
+ "ピザの空き箱": {
+  "en": "Empty pizza box",
+  "alt": [
+   "pizza box"
+  ]
+ },
+ "ピン（金属製）": {
+  "en": "Pin (metal)",
+  "alt": [
+   "pin",
+   "safety pin"
+  ]
+ },
+ "ピーラー（プラスチック製）": {
+  "en": "Peeler (plastic)",
+  "alt": [
+   "vegetable peeler"
+  ]
+ },
+ "ファイル（紙製）": {
+  "en": "File folder (paper)",
+  "alt": [
+   "folder",
+   "file"
+  ]
+ },
+ "ファスナー（金属製）": {
+  "en": "Zipper (metal)",
+  "alt": [
+   "zip",
+   "fastener"
+  ]
+ },
+ "ファックス": {
+  "en": "Fax machine",
+  "alt": [
+   "fax"
+  ]
+ },
+ "ファンヒーター": {
+  "en": "Fan heater",
+  "alt": [
+   "kerosene fan heater",
+   "heater"
+  ]
+ },
+ "フェンス（柵）": {
+  "en": "Fence",
+  "alt": [
+   "fencing",
+   "railing"
+  ]
+ },
+ "フォーク（金属製）": {
+  "en": "Fork (metal)",
+  "alt": [
+   "fork"
+  ]
+ },
+ "フック（金属製）": {
+  "en": "Hook (metal)",
+  "alt": [
+   "hook"
+  ]
+ },
+ "フライパン": {
+  "en": "Frying pan",
+  "alt": [
+   "skillet",
+   "fry pan"
+  ]
+ },
+ "フラワースタンド": {
+  "en": "Flower stand",
+  "alt": [
+   "plant stand"
+  ]
+ },
+ "フロッピーディスク": {
+  "en": "Floppy disk",
+  "alt": [
+   "floppy",
+   "diskette"
+  ]
+ },
+ "ブラインド": {
+  "en": "Window blind",
+  "alt": [
+   "blinds",
+   "venetian blind"
+  ]
+ },
+ "ブランコ": {
+  "en": "Swing",
+  "alt": [
+   "swing set"
+  ]
+ },
+ "ブルーレイディスク": {
+  "en": "Blu-ray disc",
+  "alt": [
+   "blu-ray",
+   "bd"
+  ]
+ },
+ "ブルーレイレコーダー・プレーヤー": {
+  "en": "Blu-ray recorder / player",
+  "alt": [
+   "blu-ray player"
+  ]
+ },
+ "ブロック（コンクリート製）": {
+  "en": "Concrete block",
+  "alt": [
+   "cinder block",
+   "breeze block"
+  ]
+ },
+ "プラスチック製のケース": {
+  "en": "Plastic case",
+  "alt": [
+   "plastic box",
+   "storage case"
+  ]
+ },
+ "プラスチック製の包装・フィルム": {
+  "en": "Plastic packaging / film",
+  "alt": [
+   "plastic wrap",
+   "plastic packaging"
+  ]
+ },
+ "プラズマテレビ": {
+  "en": "Plasma TV",
+  "alt": [
+   "television",
+   "tv"
+  ]
+ },
+ "プラモデル": {
+  "en": "Plastic model kit",
+  "alt": [
+   "model kit",
+   "gunpla"
+  ]
+ },
+ "プランターの土": {
+  "en": "Planter soil",
+  "alt": [
+   "potting soil",
+   "soil",
+   "dirt"
+  ]
+ },
+ "プランター（プラスチック製）": {
+  "en": "Planter (plastic)",
+  "alt": [
+   "flower pot",
+   "plant pot",
+   "planter box"
+  ]
+ },
+ "プリンター（パソコン用など）": {
+  "en": "Printer (computer etc.)",
+  "alt": [
+   "printer"
+  ]
+ },
+ "プロジェクションテレビ": {
+  "en": "Projection TV",
+  "alt": [
+   "television",
+   "projector"
+  ]
+ },
+ "プロパンガスのボンベ": {
+  "en": "Propane gas cylinder",
+  "alt": [
+   "propane tank",
+   "lpg bottle"
+  ]
+ },
+ "プール（幼児用）": {
+  "en": "Kiddie pool",
+  "alt": [
+   "paddling pool",
+   "inflatable pool"
+  ]
+ },
+ "ヘアアイロン": {
+  "en": "Hair iron",
+  "alt": [
+   "hair straightener",
+   "curling iron"
+  ]
+ },
+ "ヘアバンド": {
+  "en": "Hairband",
+  "alt": [
+   "headband"
+  ]
+ },
+ "ヘアピン": {
+  "en": "Hairpin",
+  "alt": [
+   "bobby pin",
+   "hair clip"
+  ]
+ },
+ "ヘッドホン": {
+  "en": "Headphones",
+  "alt": [
+   "headphone",
+   "headset"
+  ]
+ },
+ "ヘルスメーター": {
+  "en": "Bathroom scale",
+  "alt": [
+   "weighing scale",
+   "scale"
+  ]
+ },
+ "ヘルメット": {
+  "en": "Helmet",
+  "alt": [
+   "bike helmet"
+  ]
+ },
+ "ベッド": {
+  "en": "Bed",
+  "alt": [
+   "bed frame"
+  ]
+ },
+ "ベビーカー（乳母車うばくるま）": {
+  "en": "Baby stroller",
+  "alt": [
+   "pram",
+   "pushchair",
+   "buggy"
+  ]
+ },
+ "ベビーガード（ストーブガード含む）": {
+  "en": "Baby gate (incl. heater guard)",
+  "alt": [
+   "safety gate",
+   "stair gate"
+  ]
+ },
+ "ベビーバス": {
+  "en": "Baby bath",
+  "alt": [
+   "baby tub"
+  ]
+ },
+ "ベビーベッド（乳幼児用寝台）": {
+  "en": "Baby crib",
+  "alt": [
+   "cot",
+   "crib"
+  ]
+ },
+ "ベルト": {
+  "en": "Belt",
+  "alt": []
+ },
+ "ベンジン": {
+  "en": "Benzine (cleaning solvent)",
+  "alt": [
+   "solvent",
+   "benzine"
+  ]
+ },
+ "ペットのふん": {
+  "en": "Pet waste",
+  "alt": [
+   "dog poop",
+   "pet poop",
+   "pet feces"
+  ]
+ },
+ "ペットのトイレ用砂": {
+  "en": "Pet litter",
+  "alt": [
+   "cat litter",
+   "kitty litter"
+  ]
+ },
+ "ペットの小屋・かご・柵（さく）": {
+  "en": "Pet house / cage / fence",
+  "alt": [
+   "pet cage",
+   "kennel",
+   "pet carrier"
+  ]
+ },
+ "ペットシート": {
+  "en": "Pet pad",
+  "alt": [
+   "puppy pad",
+   "pee pad"
+  ]
+ },
+ "ペットボトル": {
+  "en": "PET bottle",
+  "alt": [
+   "plastic bottle",
+   "water bottle"
+  ]
+ },
+ "ペットボトルのキャップ・ラベル": {
+  "en": "PET bottle caps & labels",
+  "alt": [
+   "bottle cap",
+   "bottle label"
+  ]
+ },
+ "ペット用の缶詰": {
+  "en": "Pet food can",
+  "alt": [
+   "dog food can",
+   "cat food can"
+  ]
+ },
+ "ペンキ": {
+  "en": "Paint",
+  "alt": [
+   "house paint"
+  ]
+ },
+ "ペンキの缶": {
+  "en": "Paint can",
+  "alt": [
+   "paint tin"
+  ]
+ },
+ "ペンチ": {
+  "en": "Pliers",
+  "alt": []
+ },
+ "ホイールキャップ（自動車部品）": {
+  "en": "Hubcap (car)",
+  "alt": [
+   "wheel cap",
+   "wheel cover"
+  ]
+ },
+ "ホイール（自動車部品）": {
+  "en": "Car wheel (rim)",
+  "alt": [
+   "rim",
+   "alloy wheel"
+  ]
+ },
+ "ホッチキス（本体・針）": {
+  "en": "Stapler & staples",
+  "alt": [
+   "stapler",
+   "staples"
+  ]
+ },
+ "ホットプレート": {
+  "en": "Electric griddle (hot plate)",
+  "alt": [
+   "hot plate",
+   "griddle"
+  ]
+ },
+ "ホワイトボード": {
+  "en": "Whiteboard",
+  "alt": [
+   "white board"
+  ]
+ },
+ "ホース": {
+  "en": "Hose",
+  "alt": [
+   "garden hose"
+  ]
+ },
+ "ホースリール": {
+  "en": "Hose reel",
+  "alt": []
+ },
+ "ホームベーカリー（パン製造機）": {
+  "en": "Bread maker",
+  "alt": [
+   "bread machine"
+  ]
+ },
+ "ボウリングのピン": {
+  "en": "Bowling pin",
+  "alt": [
+   "skittle"
+  ]
+ },
+ "ボウリングのボール（球）": {
+  "en": "Bowling ball",
+  "alt": []
+ },
+ "ボウル": {
+  "en": "Bowl",
+  "alt": [
+   "mixing bowl"
+  ]
+ },
+ "ボタン電池": {
+  "en": "Button battery",
+  "alt": [
+   "coin cell",
+   "button cell"
+  ]
+ },
+ "ボルト・ナット": {
+  "en": "Bolts / nuts",
+  "alt": [
+   "bolt",
+   "nut"
+  ]
+ },
+ "ボードゲーム": {
+  "en": "Board game",
+  "alt": [
+   "board games"
+  ]
+ },
+ "ボールペン・マジックペンなど": {
+  "en": "Ballpoint pens / markers",
+  "alt": [
+   "pen",
+   "ballpoint",
+   "marker"
+  ]
+ },
+ "ボール（球）": {
+  "en": "Ball",
+  "alt": []
+ },
+ "ポスター": {
+  "en": "Poster",
+  "alt": [
+   "posters"
+  ]
+ },
+ "ポット（保温・湯沸かし）": {
+  "en": "Thermos pot / electric kettle",
+  "alt": [
+   "hot water pot",
+   "kettle",
+   "thermos"
+  ]
+ },
+ "ポリタンク": {
+  "en": "Plastic tank (jerry can)",
+  "alt": [
+   "jerry can",
+   "kerosene can",
+   "water tank"
+  ]
+ },
+ "ポリバケツ": {
+  "en": "Plastic bucket",
+  "alt": [
+   "pail",
+   "bucket"
+  ]
+ },
+ "ポリ袋": {
+  "en": "Plastic bag",
+  "alt": [
+   "poly bag",
+   "garbage bag"
+  ]
+ },
+ "ポータブルテレビ": {
+  "en": "Portable TV",
+  "alt": [
+   "television",
+   "tv"
+  ]
+ },
+ "ポータブルトイレ": {
+  "en": "Portable toilet (commode)",
+  "alt": [
+   "commode",
+   "bedside toilet"
+  ]
+ },
+ "マイク": {
+  "en": "Microphone",
+  "alt": [
+   "mic"
+  ]
+ },
+ "マウスパッド": {
+  "en": "Mouse pad",
+  "alt": [
+   "mouse mat"
+  ]
+ },
+ "マウス（パソコン用）": {
+  "en": "Computer mouse",
+  "alt": [
+   "mouse"
+  ]
+ },
+ "マグネット": {
+  "en": "Magnet",
+  "alt": [
+   "fridge magnet"
+  ]
+ },
+ "マスカラ": {
+  "en": "Mascara",
+  "alt": [
+   "makeup"
+  ]
+ },
+ "マスク": {
+  "en": "Face mask",
+  "alt": [
+   "mask"
+  ]
+ },
+ "マッサージ機": {
+  "en": "Massage machine",
+  "alt": [
+   "massager",
+   "massage chair"
+  ]
+ },
+ "マッチ": {
+  "en": "Matches",
+  "alt": [
+   "match",
+   "matchbox"
+  ]
+ },
+ "マットレス": {
+  "en": "Mattress",
+  "alt": []
+ },
+ "マニュキュアのびん": {
+  "en": "Nail polish bottle",
+  "alt": [
+   "nail varnish",
+   "manicure"
+  ]
+ },
+ "マネキン（頭部）": {
+  "en": "Mannequin head",
+  "alt": [
+   "wig stand",
+   "mannequin"
+  ]
+ },
+ "マフラー（えり巻き）": {
+  "en": "Scarf",
+  "alt": [
+   "muffler"
+  ]
+ },
+ "マヨネーズの容器（プラスチック製）": {
+  "en": "Mayonnaise bottle (plastic)",
+  "alt": [
+   "mayo bottle",
+   "squeeze bottle"
+  ]
+ },
+ "マラカス": {
+  "en": "Maracas",
+  "alt": [
+   "maraca"
+  ]
+ },
+ "マンホールのふた（プラスチック製）": {
+  "en": "Manhole cover (plastic)",
+  "alt": [
+   "drain cover"
+  ]
+ },
+ "マーガリンの外箱（紙製）": {
+  "en": "Margarine box (paper)",
+  "alt": [
+   "margarine carton"
+  ]
+ },
+ "マーガリンの容器（プラスチック製）": {
+  "en": "Margarine tub (plastic)",
+  "alt": [
+   "margarine container",
+   "butter tub"
+  ]
+ },
+ "ミキサー": {
+  "en": "Blender",
+  "alt": [
+   "mixer",
+   "food processor"
+  ]
+ },
+ "ミシン": {
+  "en": "Sewing machine",
+  "alt": []
+ },
+ "ミニコンポ": {
+  "en": "Mini stereo system",
+  "alt": [
+   "mini component",
+   "stereo"
+  ]
+ },
+ "ミルクの缶": {
+  "en": "Milk powder can",
+  "alt": [
+   "formula can",
+   "milk can"
+  ]
+ },
+ "メモリー（パソコン用）": {
+  "en": "Computer memory (RAM)",
+  "alt": [
+   "ram",
+   "memory module"
+  ]
+ },
+ "モップ": {
+  "en": "Mop",
+  "alt": [
+   "floor mop"
+  ]
+ },
+ "モバイルバッテリー": {
+  "en": "Power bank",
+  "alt": [
+   "portable charger",
+   "mobile battery"
+  ]
+ },
+ "ヨガマット": {
+  "en": "Yoga mat",
+  "alt": [
+   "exercise mat"
+  ]
+ },
+ "ヨット": {
+  "en": "Sailboat",
+  "alt": [
+   "yacht"
+  ]
+ },
+ "ライター": {
+  "en": "Lighter",
+  "alt": [
+   "cigarette lighter"
+  ]
+ },
+ "ラケット": {
+  "en": "Racket",
+  "alt": [
+   "tennis racket",
+   "racquet"
+  ]
+ },
+ "ラジオ・ラジカセ・ラジコン": {
+  "en": "Radio / boombox / RC toy",
+  "alt": [
+   "radio",
+   "boombox",
+   "radio control car"
+  ]
+ },
+ "ラック": {
+  "en": "Rack",
+  "alt": [
+   "shelf",
+   "shelving"
+  ]
+ },
+ "ラップ": {
+  "en": "Plastic wrap",
+  "alt": [
+   "cling film",
+   "saran wrap"
+  ]
+ },
+ "ラップの刃": {
+  "en": "Plastic wrap cutter blade",
+  "alt": [
+   "wrap cutter",
+   "cling film blade"
+  ]
+ },
+ "ラップの芯": {
+  "en": "Plastic wrap core",
+  "alt": [
+   "wrap roll core",
+   "cardboard tube"
+  ]
+ },
+ "ラバーカップ（すっぽん）": {
+  "en": "Plunger",
+  "alt": [
+   "toilet plunger"
+  ]
+ },
+ "ラベルライター": {
+  "en": "Label printer",
+  "alt": [
+   "label maker"
+  ]
+ },
+ "ラミネート加工紙": {
+  "en": "Laminated paper",
+  "alt": [
+   "laminate"
+  ]
+ },
+ "ランドセル": {
+  "en": "School backpack (randoseru)",
+  "alt": [
+   "randoseru",
+   "school bag"
+  ]
+ },
+ "ランニングマシン": {
+  "en": "Treadmill",
+  "alt": [
+   "running machine"
+  ]
+ },
+ "リコーダー": {
+  "en": "Recorder (instrument)",
+  "alt": [
+   "flute"
+  ]
+ },
+ "リビングボード": {
+  "en": "Living room cabinet",
+  "alt": [
+   "sideboard",
+   "cabinet"
+  ]
+ },
+ "リモコン（家電製品類）": {
+  "en": "Remote control",
+  "alt": [
+   "remote",
+   "tv remote"
+  ]
+ },
+ "リヤカー": {
+  "en": "Pull cart (rear cart)",
+  "alt": [
+   "hand cart",
+   "trailer"
+  ]
+ },
+ "リュックサック類": {
+  "en": "Backpack",
+  "alt": [
+   "rucksack",
+   "daypack"
+  ]
+ },
+ "リール（釣り用）": {
+  "en": "Fishing reel",
+  "alt": [
+   "reel"
+  ]
+ },
+ "ルアー（釣り用）": {
+  "en": "Fishing lure",
+  "alt": [
+   "lure"
+  ]
+ },
+ "ルーター": {
+  "en": "Router",
+  "alt": [
+   "wifi router",
+   "modem"
+  ]
+ },
+ "レインコート": {
+  "en": "Raincoat",
+  "alt": [
+   "rain jacket"
+  ]
+ },
+ "レコード": {
+  "en": "Vinyl record",
+  "alt": [
+   "record",
+   "lp"
+  ]
+ },
+ "レコードプレーヤー": {
+  "en": "Record player",
+  "alt": [
+   "turntable"
+  ]
+ },
+ "レシート": {
+  "en": "Receipt",
+  "alt": [
+   "receipts"
+  ]
+ },
+ "レジャーテーブル": {
+  "en": "Outdoor folding table",
+  "alt": [
+   "camping table",
+   "picnic table"
+  ]
+ },
+ "レジャーボート（ゴムボート）": {
+  "en": "Leisure boat (rubber boat)",
+  "alt": [
+   "inflatable boat",
+   "dinghy"
+  ]
+ },
+ "レトルトパックの外箱": {
+  "en": "Retort pouch box",
+  "alt": [
+   "ready meal box",
+   "curry box"
+  ]
+ },
+ "レンジフィルター": {
+  "en": "Range hood filter",
+  "alt": [
+   "cooker hood filter",
+   "vent filter"
+  ]
+ },
+ "レンジ台": {
+  "en": "Microwave stand",
+  "alt": [
+   "kitchen rack"
+  ]
+ },
+ "レンズ（ガラス製）": {
+  "en": "Lens (glass)",
+  "alt": [
+   "glass lens"
+  ]
+ },
+ "ロウ紙": {
+  "en": "Wax paper",
+  "alt": [
+   "waxed paper"
+  ]
+ },
+ "ロッカー": {
+  "en": "Locker",
+  "alt": [
+   "metal locker"
+  ]
+ },
+ "ローラースケート（インラインスケート）": {
+  "en": "Roller skates (inline skates)",
+  "alt": [
+   "rollerblades",
+   "inline skates"
+  ]
+ },
+ "ワイパー（自動車部品）": {
+  "en": "Windshield wiper",
+  "alt": [
+   "wiper blade",
+   "windscreen wiper"
+  ]
+ },
+ "ワインのびん": {
+  "en": "Wine bottle",
+  "alt": [
+   "glass bottle"
+  ]
+ },
+ "ワインオープナー": {
+  "en": "Wine opener",
+  "alt": [
+   "corkscrew"
+  ]
+ },
+ "ワインセラー": {
+  "en": "Wine cellar (fridge)",
+  "alt": [
+   "wine fridge",
+   "wine cooler"
+  ]
+ },
+ "ワゴン（台所用品）": {
+  "en": "Kitchen cart",
+  "alt": [
+   "kitchen trolley",
+   "wagon"
+  ]
+ },
+ "ワックス": {
+  "en": "Wax",
+  "alt": [
+   "floor wax",
+   "car wax"
+  ]
+ },
+ "ワックス加工紙": {
+  "en": "Wax-coated paper",
+  "alt": [
+   "wax paper"
+  ]
+ },
+ "ワープロ": {
+  "en": "Word processor",
+  "alt": []
+ },
+ "一升びん": {
+  "en": "1.8L sake bottle (isshobin)",
+  "alt": [
+   "sake bottle",
+   "isshobin",
+   "big bottle"
+  ]
+ },
+ "一升びんのフタ": {
+  "en": "1.8L sake bottle cap",
+  "alt": [
+   "bottle cap",
+   "sake bottle lid"
+  ]
+ },
+ "一斗缶（いっとかん）": {
+  "en": "18L metal can",
+  "alt": [
+   "square can",
+   "oil can",
+   "itto-kan"
+  ]
+ },
+ "一輪車（スポーツ用・荷物運搬用）": {
+  "en": "Unicycle / wheelbarrow",
+  "alt": [
+   "unicycle",
+   "wheelbarrow"
+  ]
+ },
+ "七輪（しちりん）": {
+  "en": "Charcoal grill (shichirin)",
+  "alt": [
+   "shichirin",
+   "hibachi grill",
+   "clay grill"
+  ]
+ },
+ "万年筆（プラスチック製）": {
+  "en": "Fountain pen (plastic)",
+  "alt": [
+   "pen"
+  ]
+ },
+ "万歩計（まんぽけい）": {
+  "en": "Pedometer",
+  "alt": [
+   "step counter"
+  ]
+ },
+ "三味線（しゃみせん）": {
+  "en": "Shamisen (Japanese lute)",
+  "alt": [
+   "shamisen",
+   "instrument"
+  ]
+ },
+ "三輪車（子供用）": {
+  "en": "Tricycle (kids)",
+  "alt": [
+   "trike"
+  ]
+ },
+ "下敷き": {
+  "en": "Pencil board (writing pad)",
+  "alt": [
+   "shitajiki",
+   "writing mat"
+  ]
+ },
+ "下着": {
+  "en": "Underwear",
+  "alt": [
+   "undies",
+   "lingerie"
+  ]
+ },
+ "下駄箱（げたばこ）": {
+  "en": "Shoe cabinet",
+  "alt": [
+   "getabako",
+   "shoe rack"
+  ]
+ },
+ "下駄（げた）": {
+  "en": "Geta (wooden sandals)",
+  "alt": [
+   "geta",
+   "wooden clogs"
+  ]
+ },
+ "不織布マスク（ふしょくふますく）": {
+  "en": "Disposable face mask",
+  "alt": [
+   "mask",
+   "surgical mask",
+   "non-woven mask"
+  ]
+ },
+ "串（木製）": {
+  "en": "Skewer (wooden)",
+  "alt": [
+   "bamboo skewer",
+   "kushi"
+  ]
+ },
+ "丸太（まるた）": {
+  "en": "Log",
+  "alt": [
+   "timber",
+   "tree trunk"
+  ]
+ },
+ "乳母車（うばくるま）・老人車（手押し車）": {
+  "en": "Baby stroller / senior walker cart",
+  "alt": [
+   "pram",
+   "pushchair",
+   "walker",
+   "shopping walker"
+  ]
+ },
+ "乳酸菌飲料容器（プラスチック製）": {
+  "en": "Yakult-type drink bottle (plastic)",
+  "alt": [
+   "yakult bottle",
+   "probiotic drink"
+  ]
+ },
+ "乾燥剤（シリカゲルなど）": {
+  "en": "Desiccant (silica gel)",
+  "alt": [
+   "silica gel",
+   "drying agent"
+  ]
+ },
+ "乾電池": {
+  "en": "Dry cell battery",
+  "alt": [
+   "battery",
+   "aa battery",
+   "batteries"
+  ]
+ },
+ "人工芝": {
+  "en": "Artificial turf",
+  "alt": [
+   "fake grass",
+   "astroturf"
+  ]
+ },
+ "人形": {
+  "en": "Doll",
+  "alt": [
+   "dolls",
+   "figurine"
+  ]
+ },
+ "人形ケース": {
+  "en": "Doll case",
+  "alt": [
+   "glass case",
+   "display case"
+  ]
+ },
+ "仏壇（ぶつだん）": {
+  "en": "Buddhist altar",
+  "alt": [
+   "butsudan",
+   "altar"
+  ]
+ },
+ "付け毛": {
+  "en": "Hair extensions",
+  "alt": [
+   "hairpiece",
+   "extensions"
+  ]
+ },
+ "体温計（水銀が入っているもの）": {
+  "en": "Mercury thermometer",
+  "alt": [
+   "thermometer"
+  ]
+ },
+ "体重計": {
+  "en": "Bathroom scale",
+  "alt": [
+   "weighing scale",
+   "scale"
+  ]
+ },
+ "使い捨てカメラ": {
+  "en": "Disposable camera",
+  "alt": [
+   "single-use camera"
+  ]
+ },
+ "使い捨てトイレ・携帯トイレ": {
+  "en": "Disposable / portable toilet bag",
+  "alt": [
+   "emergency toilet",
+   "portable toilet"
+  ]
+ },
+ "便器（べんき）": {
+  "en": "Toilet bowl",
+  "alt": [
+   "toilet"
+  ]
+ },
+ "便座（洗浄用など）": {
+  "en": "Toilet seat (incl. bidet seat)",
+  "alt": [
+   "washlet",
+   "bidet seat"
+  ]
+ },
+ "保冷剤（ほれいざい）": {
+  "en": "Ice pack",
+  "alt": [
+   "cold pack",
+   "gel pack"
+  ]
+ },
+ "健康器具（ルームランナーなど）": {
+  "en": "Fitness equipment (treadmill etc.)",
+  "alt": [
+   "exercise machine",
+   "treadmill"
+  ]
+ },
+ "側溝のふた（コンクリート製）": {
+  "en": "Gutter cover (concrete)",
+  "alt": [
+   "drain cover",
+   "ditch cover"
+  ]
+ },
+ "側溝の汚泥": {
+  "en": "Gutter sludge",
+  "alt": [
+   "ditch mud",
+   "drain sludge"
+  ]
+ },
+ "傘立て（かさたて）": {
+  "en": "Umbrella stand",
+  "alt": [
+   "umbrella holder"
+  ]
+ },
+ "傘（かさ）": {
+  "en": "Umbrella",
+  "alt": [
+   "umbrellas",
+   "kasa"
+  ]
+ },
+ "充電器": {
+  "en": "Charger",
+  "alt": [
+   "phone charger"
+  ]
+ },
+ "充電式電池": {
+  "en": "Rechargeable battery",
+  "alt": [
+   "rechargeable batteries",
+   "ni-mh"
+  ]
+ },
+ "光磁気ディスク": {
+  "en": "Magneto-optical disk",
+  "alt": [
+   "mo disk"
+  ]
+ },
+ "入れ歯": {
+  "en": "Dentures",
+  "alt": [
+   "false teeth"
+  ]
+ },
+ "入浴剤の缶": {
+  "en": "Bath salt can",
+  "alt": [
+   "bath powder can"
+  ]
+ },
+ "写真・ネガ・フィルム": {
+  "en": "Photos / negatives / film",
+  "alt": [
+   "photo",
+   "photograph",
+   "negatives"
+  ]
+ },
+ "写真立て": {
+  "en": "Photo frame",
+  "alt": [
+   "picture frame"
+  ]
+ },
+ "冷凍食品の袋（プラスチック製）": {
+  "en": "Frozen food bag (plastic)",
+  "alt": [
+   "frozen food packaging"
+  ]
+ },
+ "冷温庫・冷蔵庫・冷凍庫": {
+  "en": "Refrigerator / freezer",
+  "alt": [
+   "fridge",
+   "freezer",
+   "refrigerator"
+  ]
+ },
+ "冷風機（冷房機能なし）": {
+  "en": "Air cooler (no AC)",
+  "alt": [
+   "cooling fan",
+   "evaporative cooler"
+  ]
+ },
+ "剣山（生花用）": {
+  "en": "Kenzan (flower frog)",
+  "alt": [
+   "kenzan",
+   "flower frog",
+   "ikebana"
+  ]
+ },
+ "剣道の用具": {
+  "en": "Kendo equipment",
+  "alt": [
+   "kendo armor",
+   "bogu"
+  ]
+ },
+ "割りばし": {
+  "en": "Disposable chopsticks",
+  "alt": [
+   "waribashi",
+   "wooden chopsticks"
+  ]
+ },
+ "割りばしの外袋": {
+  "en": "Chopstick wrapper",
+  "alt": [
+   "chopstick sleeve"
+  ]
+ },
+ "割れた皿・食器・びん": {
+  "en": "Broken plates / dishes / bottles",
+  "alt": [
+   "broken glass",
+   "broken dishes"
+  ]
+ },
+ "劇薬（農薬・毒物）": {
+  "en": "Hazardous chemicals (pesticides, poisons)",
+  "alt": [
+   "pesticide",
+   "poison"
+  ]
+ },
+ "劇薬（農薬・毒物）のからびん": {
+  "en": "Empty pesticide / poison bottle",
+  "alt": [
+   "pesticide bottle"
+  ]
+ },
+ "加湿器": {
+  "en": "Humidifier",
+  "alt": []
+ },
+ "加熱式たばこ（本体）": {
+  "en": "Heated tobacco device",
+  "alt": [
+   "iqos",
+   "heat-not-burn"
+  ]
+ },
+ "包丁": {
+  "en": "Kitchen knife",
+  "alt": [
+   "knife",
+   "chef's knife"
+  ]
+ },
+ "包装紙（ほうそうし）": {
+  "en": "Wrapping paper",
+  "alt": [
+   "gift wrap"
+  ]
+ },
+ "化粧品のびん（ガラス製）": {
+  "en": "Cosmetics bottle (glass)",
+  "alt": [
+   "perfume bottle",
+   "glass bottle"
+  ]
+ },
+ "化粧品の容器（プラスチック製）": {
+  "en": "Cosmetics container (plastic)",
+  "alt": [
+   "makeup container",
+   "lotion bottle"
+  ]
+ },
+ "医療用チューブ": {
+  "en": "Medical tube",
+  "alt": [
+   "medical tubing",
+   "catheter"
+  ]
+ },
+ "印鑑（いんかん）・ケース": {
+  "en": "Personal seal & case (hanko)",
+  "alt": [
+   "hanko",
+   "inkan",
+   "stamp"
+  ]
+ },
+ "収納ケース（プラスチック製・木製）": {
+  "en": "Storage box (plastic, wooden)",
+  "alt": [
+   "storage case",
+   "storage container"
+  ]
+ },
+ "口紅ケース": {
+  "en": "Lipstick case",
+  "alt": [
+   "lipstick"
+  ]
+ },
+ "台拭き（だいふき）": {
+  "en": "Table cloth (wiping cloth)",
+  "alt": [
+   "dish cloth",
+   "dishcloth",
+   "rag"
+  ]
+ },
+ "台車": {
+  "en": "Hand truck (flat cart)",
+  "alt": [
+   "trolley",
+   "dolly",
+   "cart"
+  ]
+ },
+ "名刺（めいし）": {
+  "en": "Business card",
+  "alt": [
+   "meishi",
+   "name card"
+  ]
+ },
+ "哺乳びん": {
+  "en": "Baby bottle",
+  "alt": [
+   "feeding bottle"
+  ]
+ },
+ "噴霧器（ふんむき）": {
+  "en": "Sprayer",
+  "alt": [
+   "garden sprayer",
+   "mister"
+  ]
+ },
+ "固形燃料（着火剤）": {
+  "en": "Solid fuel (fire starter)",
+  "alt": [
+   "fire starter",
+   "firelighter"
+  ]
+ },
+ "園芸用の支柱": {
+  "en": "Garden stake",
+  "alt": [
+   "plant support",
+   "plant stake"
+  ]
+ },
+ "園芸用の柵": {
+  "en": "Garden fence",
+  "alt": [
+   "garden edging"
+  ]
+ },
+ "土": {
+  "en": "Soil",
+  "alt": [
+   "dirt",
+   "earth"
+  ]
+ },
+ "圧着はがき": {
+  "en": "Sealed postcard",
+  "alt": [
+   "pressure-sealed postcard"
+  ]
+ },
+ "地球儀": {
+  "en": "Globe",
+  "alt": [
+   "world globe"
+  ]
+ },
+ "基板": {
+  "en": "Circuit board",
+  "alt": [
+   "pcb"
+  ]
+ },
+ "塗料(ペンキ）": {
+  "en": "Paint",
+  "alt": []
+ },
+ "塗料缶（ペンキなど）": {
+  "en": "Paint can",
+  "alt": [
+   "paint tin"
+  ]
+ },
+ "塩ビ管": {
+  "en": "PVC pipe",
+  "alt": [
+   "vinyl pipe"
+  ]
+ },
+ "墨汁（ぼくじゅう）": {
+  "en": "Calligraphy ink",
+  "alt": [
+   "sumi ink",
+   "bokuju"
+  ]
+ },
+ "壁紙・クロス類": {
+  "en": "Wallpaper",
+  "alt": [
+   "wall covering"
+  ]
+ },
+ "変圧器": {
+  "en": "Transformer",
+  "alt": [
+   "voltage converter"
+  ]
+ },
+ "天体望遠鏡": {
+  "en": "Telescope",
+  "alt": [
+   "astronomical telescope"
+  ]
+ },
+ "姿見": {
+  "en": "Full-length mirror",
+  "alt": [
+   "standing mirror"
+  ]
+ },
+ "学習机（がくしゅうつくえ）": {
+  "en": "Kids' study desk",
+  "alt": [
+   "study desk",
+   "school desk"
+  ]
+ },
+ "安全ピン": {
+  "en": "Safety pin",
+  "alt": [
+   "pin"
+  ]
+ },
+ "定規（プラスチック製）": {
+  "en": "Ruler (plastic)",
+  "alt": [
+   "ruler"
+  ]
+ },
+ "寝袋": {
+  "en": "Sleeping bag",
+  "alt": []
+ },
+ "封筒": {
+  "en": "Envelope",
+  "alt": [
+   "envelopes"
+  ]
+ },
+ "将棋盤（しょうぎばん）": {
+  "en": "Shogi board",
+  "alt": [
+   "shogi",
+   "japanese chess board"
+  ]
+ },
+ "将棋（しょうぎ）の駒": {
+  "en": "Shogi pieces",
+  "alt": [
+   "shogi",
+   "chess pieces"
+  ]
+ },
+ "小型充電式バッテリー": {
+  "en": "Small rechargeable battery",
+  "alt": [
+   "lithium battery",
+   "rechargeable battery"
+  ]
+ },
+ "小鉢（陶磁器製）": {
+  "en": "Small bowl (ceramic)",
+  "alt": [
+   "dish",
+   "bowl"
+  ]
+ },
+ "工具類（ドライバー・スパナなど）": {
+  "en": "Tools (screwdriver, wrench, etc.)",
+  "alt": [
+   "tools",
+   "wrench",
+   "spanner",
+   "screwdriver"
+  ]
+ },
+ "巻尺": {
+  "en": "Tape measure",
+  "alt": [
+   "measuring tape"
+  ]
+ },
+ "布団乾燥機（ふとんかんそうき）": {
+  "en": "Futon dryer",
+  "alt": [
+   "bedding dryer"
+  ]
+ },
+ "布団（ふとん）": {
+  "en": "Futon (bedding)",
+  "alt": [
+   "futon",
+   "comforter",
+   "duvet"
+  ]
+ },
+ "帽子（ぼうし）": {
+  "en": "Hat",
+  "alt": [
+   "cap"
+  ]
+ },
+ "座卓（ざたく）": {
+  "en": "Low table",
+  "alt": [
+   "zataku",
+   "floor table"
+  ]
+ },
+ "座布団（ざぶとん）": {
+  "en": "Floor cushion",
+  "alt": [
+   "zabuton",
+   "cushion"
+  ]
+ },
+ "座椅子（ざいす）": {
+  "en": "Floor chair",
+  "alt": [
+   "zaisu",
+   "legless chair"
+  ]
+ },
+ "延長コード（テーブルタップ）": {
+  "en": "Extension cord / power strip",
+  "alt": [
+   "extension lead",
+   "power strip"
+  ]
+ },
+ "建具（障子・網戸・扉など）": {
+  "en": "Doors & sliding panels (shoji, screens, doors)",
+  "alt": [
+   "door",
+   "shoji",
+   "sliding door"
+  ]
+ },
+ "弁当箱・容器": {
+  "en": "Lunch box / food container",
+  "alt": [
+   "bento box",
+   "bento"
+  ]
+ },
+ "彫刻刀（ちょうこくとう）": {
+  "en": "Carving knife (woodcut)",
+  "alt": [
+   "carving tool",
+   "chisel"
+  ]
+ },
+ "急須（きゅうす）": {
+  "en": "Teapot",
+  "alt": [
+   "kyusu",
+   "tea pot"
+  ]
+ },
+ "感熱発泡紙（点字本等）": {
+  "en": "Heat-swelling paper (Braille books etc.)",
+  "alt": [
+   "braille paper",
+   "swell paper"
+  ]
+ },
+ "感熱紙（ファックス用紙・レシートなど）": {
+  "en": "Thermal paper (fax paper, receipts)",
+  "alt": [
+   "thermal paper",
+   "receipt"
+  ]
+ },
+ "懐中電灯（かいちゅうでんとう）": {
+  "en": "Flashlight",
+  "alt": [
+   "torch"
+  ]
+ },
+ "扇風機": {
+  "en": "Electric fan",
+  "alt": [
+   "fan"
+  ]
+ },
+ "手提げ金庫": {
+  "en": "Cash box",
+  "alt": [
+   "portable safe"
+  ]
+ },
+ "手紙": {
+  "en": "Letter",
+  "alt": [
+   "letters",
+   "mail"
+  ]
+ },
+ "手袋": {
+  "en": "Gloves",
+  "alt": [
+   "glove",
+   "mittens"
+  ]
+ },
+ "手鏡（てかがみ）": {
+  "en": "Hand mirror",
+  "alt": [
+   "mirror"
+  ]
+ },
+ "拡声器": {
+  "en": "Megaphone",
+  "alt": [
+   "loudspeaker",
+   "bullhorn"
+  ]
+ },
+ "掃除機": {
+  "en": "Vacuum cleaner",
+  "alt": [
+   "vacuum",
+   "hoover"
+  ]
+ },
+ "接着剤": {
+  "en": "Glue / adhesive",
+  "alt": [
+   "glue",
+   "adhesive",
+   "super glue"
+  ]
+ },
+ "換気扇": {
+  "en": "Ventilation fan",
+  "alt": [
+   "exhaust fan",
+   "extractor fan"
+  ]
+ },
+ "携帯用音楽プレーヤー": {
+  "en": "Portable music player",
+  "alt": [
+   "mp3 player",
+   "ipod"
+  ]
+ },
+ "携帯電話・スマートフォン": {
+  "en": "Mobile phone / smartphone",
+  "alt": [
+   "cell phone",
+   "smartphone",
+   "iphone"
+  ]
+ },
+ "教科書・ノート": {
+  "en": "Textbooks / notebooks",
+  "alt": [
+   "textbook",
+   "notebook"
+  ]
+ },
+ "数珠（じゅず）": {
+  "en": "Buddhist prayer beads",
+  "alt": [
+   "juzu",
+   "rosary"
+  ]
+ },
+ "整理たんす": {
+  "en": "Chest of drawers",
+  "alt": [
+   "dresser"
+  ]
+ },
+ "敷物（しきもの）（ござ・じゅうたんなど）": {
+  "en": "Rugs / mats (goza, carpet etc.)",
+  "alt": [
+   "rug",
+   "mat",
+   "goza"
+  ]
+ },
+ "文房具（プラスチック製）（マジックぺんなど）": {
+  "en": "Stationery (plastic, e.g. markers)",
+  "alt": [
+   "stationery",
+   "marker",
+   "pen"
+  ]
+ },
+ "文鎮（ぶんちん）": {
+  "en": "Paperweight",
+  "alt": [
+   "paper weight"
+  ]
+ },
+ "断熱材": {
+  "en": "Insulation material",
+  "alt": [
+   "insulation"
+  ]
+ },
+ "新聞紙": {
+  "en": "Newspaper",
+  "alt": [
+   "newspapers"
+  ]
+ },
+ "方位磁石（コンパス）": {
+  "en": "Compass (magnetic)",
+  "alt": [
+   "compass"
+  ]
+ },
+ "時計": {
+  "en": "Clock / watch",
+  "alt": [
+   "clock",
+   "watch",
+   "wristwatch"
+  ]
+ },
+ "書籍（辞書・辞典）": {
+  "en": "Books (dictionaries)",
+  "alt": [
+   "dictionary",
+   "book"
+  ]
+ },
+ "書道用紙": {
+  "en": "Calligraphy paper",
+  "alt": [
+   "shodo paper"
+  ]
+ },
+ "木の実": {
+  "en": "Nuts / acorns",
+  "alt": [
+   "acorn",
+   "pine cone",
+   "tree nuts"
+  ]
+ },
+ "木の板": {
+  "en": "Wooden board",
+  "alt": [
+   "plank",
+   "wood board"
+  ]
+ },
+ "木の枝": {
+  "en": "Tree branches",
+  "alt": [
+   "branch",
+   "twigs"
+  ]
+ },
+ "木刀（ぼくとう）": {
+  "en": "Wooden sword",
+  "alt": [
+   "bokuto",
+   "bokken"
+  ]
+ },
+ "木材": {
+  "en": "Lumber",
+  "alt": [
+   "wood",
+   "timber"
+  ]
+ },
+ "木箱": {
+  "en": "Wooden box",
+  "alt": [
+   "crate"
+  ]
+ },
+ "本棚・箱（ほんだな・はこ）": {
+  "en": "Bookshelf / box",
+  "alt": [
+   "bookcase",
+   "bookshelf"
+  ]
+ },
+ "本（書籍・雑誌・まんが本など）": {
+  "en": "Books (incl. magazines, manga)",
+  "alt": [
+   "book",
+   "magazine",
+   "manga",
+   "comics"
+  ]
+ },
+ "机": {
+  "en": "Desk",
+  "alt": [
+   "table"
+  ]
+ },
+ "杖（つえ）（木製）": {
+  "en": "Cane (wooden)",
+  "alt": [
+   "walking stick"
+  ]
+ },
+ "杭（くい）": {
+  "en": "Stake",
+  "alt": [
+   "post",
+   "peg"
+  ]
+ },
+ "杵（きね）": {
+  "en": "Mochi mallet (kine)",
+  "alt": [
+   "kine",
+   "wooden mallet"
+  ]
+ },
+ "板ガラス": {
+  "en": "Sheet glass",
+  "alt": [
+   "window glass",
+   "pane"
+  ]
+ },
+ "板（ベニヤ板など）": {
+  "en": "Board (plywood etc.)",
+  "alt": [
+   "plywood",
+   "board"
+  ]
+ },
+ "枕（まくら）": {
+  "en": "Pillow",
+  "alt": [
+   "makura"
+  ]
+ },
+ "果物が入っているネット": {
+  "en": "Fruit net bag",
+  "alt": [
+   "mesh bag"
+  ]
+ },
+ "枝": {
+  "en": "Branches",
+  "alt": [
+   "branch",
+   "twigs"
+  ]
+ },
+ "枯れ葉": {
+  "en": "Dead leaves",
+  "alt": [
+   "leaves",
+   "fallen leaves"
+  ]
+ },
+ "栄養ドリンクのびん": {
+  "en": "Energy drink bottle (glass)",
+  "alt": [
+   "tonic bottle"
+  ]
+ },
+ "栓抜き": {
+  "en": "Bottle opener",
+  "alt": [
+   "opener"
+  ]
+ },
+ "根": {
+  "en": "Roots",
+  "alt": [
+   "tree roots"
+  ]
+ },
+ "梱包材（こんぽうざい）（プラスチック製）": {
+  "en": "Packing material (plastic)",
+  "alt": [
+   "bubble wrap",
+   "packaging"
+  ]
+ },
+ "棚（たな）": {
+  "en": "Shelf",
+  "alt": [
+   "shelves",
+   "rack"
+  ]
+ },
+ "椅子（いす）": {
+  "en": "Chair",
+  "alt": [
+   "chairs",
+   "seat"
+  ]
+ },
+ "植木鉢（プラスチック製）": {
+  "en": "Flower pot (plastic)",
+  "alt": [
+   "plant pot",
+   "planter"
+  ]
+ },
+ "植木鉢（陶器製）": {
+  "en": "Flower pot (ceramic)",
+  "alt": [
+   "plant pot",
+   "clay pot"
+  ]
+ },
+ "楽器類（金属製）": {
+  "en": "Musical instruments (metal)",
+  "alt": [
+   "instrument",
+   "trumpet"
+  ]
+ },
+ "櫛（くし）・ブラシ（プラスチック製）": {
+  "en": "Comb / brush (plastic)",
+  "alt": [
+   "comb",
+   "hairbrush"
+  ]
+ },
+ "歩行器（ほこうき）": {
+  "en": "Walker",
+  "alt": [
+   "walking frame",
+   "baby walker"
+  ]
+ },
+ "歯ブラシ": {
+  "en": "Toothbrush",
+  "alt": [
+   "tooth brush"
+  ]
+ },
+ "歯磨き粉のチューブ容器": {
+  "en": "Toothpaste tube",
+  "alt": [
+   "toothpaste"
+  ]
+ },
+ "段ボール": {
+  "en": "Cardboard",
+  "alt": [
+   "cardboard box",
+   "corrugated box"
+  ]
+ },
+ "殺虫剤（スプレー式）": {
+  "en": "Insecticide spray",
+  "alt": [
+   "bug spray",
+   "insect spray"
+  ]
+ },
+ "毛布（もうふ）": {
+  "en": "Blanket",
+  "alt": [
+   "blankets"
+  ]
+ },
+ "水中眼鏡（プラスチック製）": {
+  "en": "Swimming goggles (plastic)",
+  "alt": [
+   "goggles"
+  ]
+ },
+ "水切りかご": {
+  "en": "Dish drainer",
+  "alt": [
+   "dish rack",
+   "drying rack"
+  ]
+ },
+ "水枕（みずまくら）": {
+  "en": "Water pillow (cooling)",
+  "alt": [
+   "cold pillow"
+  ]
+ },
+ "水槽（プラスチック製）": {
+  "en": "Fish tank (plastic)",
+  "alt": [
+   "aquarium"
+  ]
+ },
+ "水着": {
+  "en": "Swimsuit",
+  "alt": [
+   "swimwear",
+   "bathing suit"
+  ]
+ },
+ "水筒（プラスチック製）": {
+  "en": "Water bottle (plastic)",
+  "alt": [
+   "flask",
+   "canteen"
+  ]
+ },
+ "水銀血圧計": {
+  "en": "Mercury blood pressure monitor",
+  "alt": [
+   "sphygmomanometer"
+  ]
+ },
+ "氷枕": {
+  "en": "Ice pillow",
+  "alt": [
+   "cold pack"
+  ]
+ },
+ "油かす（家庭園芸用）": {
+  "en": "Oil cake fertilizer (gardening)",
+  "alt": [
+   "fertilizer",
+   "oil cake"
+  ]
+ },
+ "油紙・油とり紙": {
+  "en": "Oil paper / oil-blotting paper",
+  "alt": [
+   "blotting paper",
+   "greaseproof paper"
+  ]
+ },
+ "油（食用）・エンジンオイルなど": {
+  "en": "Oil (cooking, engine oil, etc.)",
+  "alt": [
+   "cooking oil",
+   "motor oil"
+  ]
+ },
+ "波板（なみいた）": {
+  "en": "Corrugated sheet",
+  "alt": [
+   "corrugated roofing",
+   "plastic sheet"
+  ]
+ },
+ "注射針": {
+  "en": "Syringe needle",
+  "alt": [
+   "needle",
+   "syringe"
+  ]
+ },
+ "洋服": {
+  "en": "Clothes",
+  "alt": [
+   "clothing"
+  ]
+ },
+ "洋服ブラシ": {
+  "en": "Clothes brush",
+  "alt": [
+   "lint brush"
+  ]
+ },
+ "洋服掛け": {
+  "en": "Clothes rack",
+  "alt": [
+   "coat rack",
+   "hanger"
+  ]
+ },
+ "洋酒のびん": {
+  "en": "Liquor bottle",
+  "alt": [
+   "whisky bottle",
+   "spirits bottle"
+  ]
+ },
+ "洗剤の容器（プラスチック製）": {
+  "en": "Detergent bottle (plastic)",
+  "alt": [
+   "soap bottle",
+   "dish soap bottle"
+  ]
+ },
+ "洗濯かご": {
+  "en": "Laundry basket",
+  "alt": [
+   "laundry hamper"
+  ]
+ },
+ "洗濯機": {
+  "en": "Washing machine",
+  "alt": [
+   "washer"
+  ]
+ },
+ "洗濯用ネット・はさみ・ハンガー（プラスチック製）": {
+  "en": "Laundry net / pegs / hangers (plastic)",
+  "alt": [
+   "laundry bag",
+   "clothes pegs",
+   "clothespins"
+  ]
+ },
+ "洗面化粧台（せんめんけしょうだい）": {
+  "en": "Bathroom vanity unit",
+  "alt": [
+   "vanity",
+   "washbasin"
+  ]
+ },
+ "洗面器（プラスチック製）": {
+  "en": "Wash basin (plastic)",
+  "alt": [
+   "basin",
+   "bowl"
+  ]
+ },
+ "浄水器": {
+  "en": "Water purifier",
+  "alt": [
+   "water filter"
+  ]
+ },
+ "浄水器（ポット型）・カートリッジ": {
+  "en": "Water filter pitcher / cartridge",
+  "alt": [
+   "brita",
+   "filter cartridge"
+  ]
+ },
+ "浮き輪": {
+  "en": "Swim ring",
+  "alt": [
+   "inflatable ring",
+   "rubber ring"
+  ]
+ },
+ "浮き（釣り用）": {
+  "en": "Fishing float",
+  "alt": [
+   "bobber"
+  ]
+ },
+ "海苔のびん": {
+  "en": "Seaweed jar (glass)",
+  "alt": [
+   "nori jar"
+  ]
+ },
+ "海苔の缶": {
+  "en": "Seaweed tin",
+  "alt": [
+   "nori can"
+  ]
+ },
+ "消しゴム": {
+  "en": "Eraser",
+  "alt": [
+   "rubber"
+  ]
+ },
+ "消火器": {
+  "en": "Fire extinguisher",
+  "alt": [
+   "extinguisher"
+  ]
+ },
+ "消臭剤（しょうしゅうざい）": {
+  "en": "Deodorizer",
+  "alt": [
+   "air freshener",
+   "odor eliminator"
+  ]
+ },
+ "液晶テレビ": {
+  "en": "LCD TV",
+  "alt": [
+   "television",
+   "flat-screen tv"
+  ]
+ },
+ "温度計（電子式含む）": {
+  "en": "Thermometer (incl. digital)",
+  "alt": [
+   "thermometer"
+  ]
+ },
+ "湯たんぽ": {
+  "en": "Hot water bottle",
+  "alt": [
+   "yutanpo"
+  ]
+ },
+ "湯のみ": {
+  "en": "Teacup",
+  "alt": [
+   "tea cup",
+   "yunomi"
+  ]
+ },
+ "湯沸かし器（ゆわかしき）": {
+  "en": "Water heater",
+  "alt": [
+   "boiler"
+  ]
+ },
+ "湿布薬（しっぷやく）": {
+  "en": "Medicated patch",
+  "alt": [
+   "pain relief patch",
+   "compress"
+  ]
+ },
+ "漬物石": {
+  "en": "Pickling stone",
+  "alt": [
+   "tsukemono stone",
+   "weight stone"
+  ]
+ },
+ "瀬戸物（せともの）": {
+  "en": "Ceramics / pottery",
+  "alt": [
+   "pottery",
+   "dishes",
+   "china"
+  ]
+ },
+ "火災警報器": {
+  "en": "Fire alarm",
+  "alt": [
+   "smoke detector",
+   "smoke alarm"
+  ]
+ },
+ "火鉢（ひばち）": {
+  "en": "Hibachi (charcoal brazier)",
+  "alt": [
+   "hibachi",
+   "brazier"
+  ]
+ },
+ "灯油タンク（ホームタンク）": {
+  "en": "Kerosene tank (home tank)",
+  "alt": [
+   "oil tank",
+   "heating oil tank"
+  ]
+ },
+ "灯油ポンプ（手動式）": {
+  "en": "Kerosene pump (manual)",
+  "alt": [
+   "siphon pump",
+   "oil pump"
+  ]
+ },
+ "灯油ポンプ（電動式）": {
+  "en": "Kerosene pump (electric)",
+  "alt": [
+   "siphon pump",
+   "oil pump"
+  ]
+ },
+ "灯油・軽油・ガソリン類": {
+  "en": "Kerosene / diesel / gasoline",
+  "alt": [
+   "petrol",
+   "fuel",
+   "kerosene"
+  ]
+ },
+ "灯油容器（ポリタンク）": {
+  "en": "Kerosene container (plastic tank)",
+  "alt": [
+   "jerry can",
+   "kerosene can"
+  ]
+ },
+ "灰・あく": {
+  "en": "Ash",
+  "alt": [
+   "ashes"
+  ]
+ },
+ "灰皿": {
+  "en": "Ashtray",
+  "alt": [
+   "ash tray"
+  ]
+ },
+ "炊飯器": {
+  "en": "Rice cooker",
+  "alt": []
+ },
+ "炭・石炭・練炭・豆炭": {
+  "en": "Charcoal / coal briquettes",
+  "alt": [
+   "charcoal",
+   "coal",
+   "briquette"
+  ]
+ },
+ "点滴用バッグ": {
+  "en": "IV drip bag",
+  "alt": [
+   "iv bag"
+  ]
+ },
+ "無線機（トランシーバーなど含む）": {
+  "en": "Radio transceiver (walkie-talkie etc.)",
+  "alt": [
+   "walkie-talkie",
+   "two-way radio"
+  ]
+ },
+ "煉瓦（レンガ）": {
+  "en": "Brick",
+  "alt": [
+   "bricks"
+  ]
+ },
+ "照明器具": {
+  "en": "Light fixture",
+  "alt": [
+   "lamp",
+   "ceiling light"
+  ]
+ },
+ "爪とぎ・やすり": {
+  "en": "Cat scratcher / nail file",
+  "alt": [
+   "scratching post",
+   "nail file"
+  ]
+ },
+ "爪切り": {
+  "en": "Nail clippers",
+  "alt": [
+   "nail cutter"
+  ]
+ },
+ "牛乳びん": {
+  "en": "Milk bottle",
+  "alt": [
+   "glass bottle"
+  ]
+ },
+ "牛乳びんのふた（プラスチック製）": {
+  "en": "Milk bottle cap (plastic)",
+  "alt": [
+   "bottle cap"
+  ]
+ },
+ "牛乳びんのふた（紙製）": {
+  "en": "Milk bottle cap (paper)",
+  "alt": [
+   "bottle cap"
+  ]
+ },
+ "牛乳パック": {
+  "en": "Milk carton",
+  "alt": [
+   "juice carton"
+  ]
+ },
+ "物干し竿・台（ものほしざお・だい）": {
+  "en": "Laundry pole & stand",
+  "alt": [
+   "clothesline pole",
+   "drying rack"
+  ]
+ },
+ "物置（ものおき）": {
+  "en": "Storage shed",
+  "alt": [
+   "shed"
+  ]
+ },
+ "犬小屋・犬用ケージ（柵）": {
+  "en": "Dog house / dog cage",
+  "alt": [
+   "kennel",
+   "dog crate"
+  ]
+ },
+ "玄関マット（布製・ビニール製）": {
+  "en": "Doormat (cloth, vinyl)",
+  "alt": [
+   "door mat",
+   "entrance mat"
+  ]
+ },
+ "王冠（ビールびんなどのふた）": {
+  "en": "Bottle cap (crown cap)",
+  "alt": [
+   "beer cap",
+   "crown cap"
+  ]
+ },
+ "珪藻土（けいそうど）製品": {
+  "en": "Diatomaceous earth products",
+  "alt": [
+   "diatomite bath mat",
+   "bath mat"
+  ]
+ },
+ "球根": {
+  "en": "Flower bulbs",
+  "alt": [
+   "bulb"
+  ]
+ },
+ "瓦（かわら）": {
+  "en": "Roof tile",
+  "alt": [
+   "kawara",
+   "tiles"
+  ]
+ },
+ "生ごみ": {
+  "en": "Food waste",
+  "alt": [
+   "kitchen waste",
+   "food scraps",
+   "organic waste"
+  ]
+ },
+ "生ごみ処理機": {
+  "en": "Food waste processor",
+  "alt": [
+   "garbage disposer",
+   "composter"
+  ]
+ },
+ "生理用品": {
+  "en": "Sanitary products",
+  "alt": [
+   "sanitary pads",
+   "tampons",
+   "menstrual products"
+  ]
+ },
+ "生花": {
+  "en": "Fresh flowers",
+  "alt": [
+   "flowers",
+   "cut flowers"
+  ]
+ },
+ "画びょう": {
+  "en": "Thumbtack",
+  "alt": [
+   "drawing pin",
+   "push pin"
+  ]
+ },
+ "画板（がばん）": {
+  "en": "Drawing board",
+  "alt": [
+   "easel board"
+  ]
+ },
+ "畳（たたみ）": {
+  "en": "Tatami mat",
+  "alt": [
+   "tatami"
+  ]
+ },
+ "発泡スチロール（商品の包装材・保冷用）": {
+  "en": "Styrofoam (packaging, cooler boxes)",
+  "alt": [
+   "polystyrene",
+   "styrofoam",
+   "foam box"
+  ]
+ },
+ "発炎筒": {
+  "en": "Emergency flare",
+  "alt": [
+   "road flare",
+   "flare"
+  ]
+ },
+ "百科事典": {
+  "en": "Encyclopedia",
+  "alt": [
+   "encyclopaedia"
+  ]
+ },
+ "皿（陶磁器・瀬戸物）": {
+  "en": "Plates (ceramic)",
+  "alt": [
+   "dishes",
+   "plate"
+  ]
+ },
+ "目薬の外箱": {
+  "en": "Eye drop box",
+  "alt": [
+   "eye drops packaging"
+  ]
+ },
+ "目薬の容器": {
+  "en": "Eye drop bottle",
+  "alt": [
+   "eye drops"
+  ]
+ },
+ "眼鏡ケース": {
+  "en": "Glasses case",
+  "alt": [
+   "spectacle case"
+  ]
+ },
+ "石けん・ケース（プラスチック製）・包装紙": {
+  "en": "Soap / soap case (plastic) / wrapper",
+  "alt": [
+   "soap",
+   "soap dish"
+  ]
+ },
+ "石油類": {
+  "en": "Petroleum products",
+  "alt": [
+   "kerosene",
+   "oil",
+   "fuel"
+  ]
+ },
+ "石灰": {
+  "en": "Lime",
+  "alt": [
+   "garden lime",
+   "quicklime"
+  ]
+ },
+ "石膏（せっこう）・ボード": {
+  "en": "Plaster / plasterboard",
+  "alt": [
+   "gypsum board",
+   "drywall"
+  ]
+ },
+ "石（漬物石・庭石）": {
+  "en": "Stones (pickling, garden)",
+  "alt": [
+   "stone",
+   "rocks"
+  ]
+ },
+ "砂": {
+  "en": "Sand",
+  "alt": []
+ },
+ "砂利（じゃり）": {
+  "en": "Gravel",
+  "alt": [
+   "pebbles"
+  ]
+ },
+ "砂時計": {
+  "en": "Hourglass",
+  "alt": [
+   "sand timer"
+  ]
+ },
+ "砥石（といし）": {
+  "en": "Whetstone",
+  "alt": [
+   "sharpening stone"
+  ]
+ },
+ "硯（すずり）": {
+  "en": "Inkstone (calligraphy)",
+  "alt": [
+   "suzuri",
+   "ink stone"
+  ]
+ },
+ "碁盤（ごばん）": {
+  "en": "Go board",
+  "alt": [
+   "go",
+   "goban"
+  ]
+ },
+ "碁石（ごいし）": {
+  "en": "Go stones",
+  "alt": [
+   "go pieces"
+  ]
+ },
+ "磁石": {
+  "en": "Magnet",
+  "alt": [
+   "magnets"
+  ]
+ },
+ "空きびん": {
+  "en": "Empty bottles",
+  "alt": [
+   "glass bottle",
+   "bottles",
+   "jars"
+  ]
+ },
+ "空き缶": {
+  "en": "Empty cans",
+  "alt": [
+   "cans",
+   "tin can",
+   "drink can"
+  ]
+ },
+ "空気入れ（自転車用）": {
+  "en": "Bicycle pump",
+  "alt": [
+   "air pump",
+   "tire pump"
+  ]
+ },
+ "空気清浄機": {
+  "en": "Air purifier",
+  "alt": [
+   "air cleaner"
+  ]
+ },
+ "竹": {
+  "en": "Bamboo",
+  "alt": []
+ },
+ "竿（さお）（物干し用・魚釣り用）": {
+  "en": "Pole (laundry, fishing)",
+  "alt": [
+   "clothesline pole",
+   "fishing rod"
+  ]
+ },
+ "笛（プラスチック製）": {
+  "en": "Whistle / recorder (plastic)",
+  "alt": [
+   "whistle",
+   "flute"
+  ]
+ },
+ "笠（かさ）": {
+  "en": "Woven hat (kasa)",
+  "alt": [
+   "straw hat",
+   "lampshade"
+  ]
+ },
+ "筆箱（ふでばこ）": {
+  "en": "Pencil case",
+  "alt": [
+   "pencil box"
+  ]
+ },
+ "筆（ふで）": {
+  "en": "Brush (calligraphy)",
+  "alt": [
+   "paintbrush",
+   "fude"
+  ]
+ },
+ "簡易消火器": {
+  "en": "Spray fire extinguisher",
+  "alt": [
+   "fire extinguisher"
+  ]
+ },
+ "簾（すだれ）": {
+  "en": "Bamboo blind (sudare)",
+  "alt": [
+   "sudare",
+   "reed blind"
+  ]
+ },
+ "米ぬか": {
+  "en": "Rice bran",
+  "alt": [
+   "nuka",
+   "bran"
+  ]
+ },
+ "米びつ（ライサー）": {
+  "en": "Rice storage bin",
+  "alt": [
+   "rice dispenser",
+   "rice container"
+  ]
+ },
+ "米袋（紙製）": {
+  "en": "Rice bag (paper)",
+  "alt": [
+   "rice sack"
+  ]
+ },
+ "粉ミルクの缶": {
+  "en": "Formula milk can",
+  "alt": [
+   "baby formula can",
+   "milk powder can"
+  ]
+ },
+ "粘土（ねんど）": {
+  "en": "Clay",
+  "alt": [
+   "modeling clay",
+   "play dough"
+  ]
+ },
+ "精米機": {
+  "en": "Rice polisher",
+  "alt": [
+   "rice milling machine"
+  ]
+ },
+ "糊のついた紙": {
+  "en": "Paper with glue / adhesive",
+  "alt": [
+   "sticky paper",
+   "label paper"
+  ]
+ },
+ "糊（のり）": {
+  "en": "Glue",
+  "alt": [
+   "paste",
+   "glue stick"
+  ]
+ },
+ "納豆の容器（プラスチック製）": {
+  "en": "Natto container (plastic)",
+  "alt": [
+   "natto"
+  ]
+ },
+ "紙おむつ": {
+  "en": "Disposable diapers",
+  "alt": [
+   "nappies",
+   "diaper",
+   "nappy"
+  ]
+ },
+ "紙やすり": {
+  "en": "Sandpaper",
+  "alt": [
+   "sand paper"
+  ]
+ },
+ "紙コップ・皿": {
+  "en": "Paper cups / plates",
+  "alt": [
+   "paper cup",
+   "paper plate"
+  ]
+ },
+ "紙パック": {
+  "en": "Paper carton",
+  "alt": [
+   "milk carton",
+   "juice carton"
+  ]
+ },
+ "紙袋": {
+  "en": "Paper bag",
+  "alt": [
+   "paper bags"
+  ]
+ },
+ "結束バンド": {
+  "en": "Cable ties",
+  "alt": [
+   "zip ties"
+  ]
+ },
+ "絵の具": {
+  "en": "Paints (art)",
+  "alt": [
+   "watercolor",
+   "acrylic paint",
+   "paint tube"
+  ]
+ },
+ "網戸": {
+  "en": "Window screen",
+  "alt": [
+   "insect screen",
+   "fly screen"
+  ]
+ },
+ "網戸の網": {
+  "en": "Screen mesh",
+  "alt": [
+   "insect mesh"
+  ]
+ },
+ "綿（わた）": {
+  "en": "Cotton wadding",
+  "alt": [
+   "stuffing",
+   "padding"
+  ]
+ },
+ "線香・箱": {
+  "en": "Incense sticks & box",
+  "alt": [
+   "incense",
+   "senko"
+  ]
+ },
+ "編み機": {
+  "en": "Knitting machine",
+  "alt": []
+ },
+ "緩衝材（かんしょうざい）（プラスチック製）": {
+  "en": "Cushioning material (plastic)",
+  "alt": [
+   "bubble wrap",
+   "packing peanuts"
+  ]
+ },
+ "缶バッジ": {
+  "en": "Pin badge",
+  "alt": [
+   "button badge",
+   "pin"
+  ]
+ },
+ "缶詰用の缶・ふた": {
+  "en": "Food tin & lid",
+  "alt": [
+   "canned food can",
+   "tin can"
+  ]
+ },
+ "置物（金属製）": {
+  "en": "Ornament (metal)",
+  "alt": [
+   "figurine",
+   "decoration"
+  ]
+ },
+ "美顔器（びがんき）": {
+  "en": "Facial beauty device",
+  "alt": [
+   "facial massager",
+   "beauty device"
+  ]
+ },
+ "老人車（シルバーカート）": {
+  "en": "Senior walker cart",
+  "alt": [
+   "rollator",
+   "shopping walker"
+  ]
+ },
+ "耳かき": {
+  "en": "Ear pick",
+  "alt": [
+   "earpick",
+   "ear cleaner"
+  ]
+ },
+ "肥料袋（プラスチック製）": {
+  "en": "Fertilizer bag (plastic)",
+  "alt": [
+   "fertiliser bag"
+  ]
+ },
+ "肥料（家庭菜園などで使用したもの）": {
+  "en": "Fertilizer (home garden)",
+  "alt": [
+   "fertiliser",
+   "manure"
+  ]
+ },
+ "脇机": {
+  "en": "Side desk",
+  "alt": [
+   "side drawer",
+   "pedestal"
+  ]
+ },
+ "脚立・はしご": {
+  "en": "Stepladder / ladder",
+  "alt": [
+   "ladder",
+   "step stool"
+  ]
+ },
+ "脱衣かご": {
+  "en": "Laundry basket (changing room)",
+  "alt": [
+   "clothes basket"
+  ]
+ },
+ "脱酸素剤・脱脂綿・脱臭剤（プラスチック製）": {
+  "en": "Oxygen absorber / cotton wool / deodorizer (plastic)",
+  "alt": [
+   "oxygen absorber",
+   "cotton wool",
+   "deodorizer"
+  ]
+ },
+ "自転車": {
+  "en": "Bicycle",
+  "alt": [
+   "bike",
+   "cycle"
+  ]
+ },
+ "自転車のタイヤ・チューブ": {
+  "en": "Bicycle tire & tube",
+  "alt": [
+   "bike tyre",
+   "inner tube"
+  ]
+ },
+ "自転車の輪（リム）・チェーン": {
+  "en": "Bicycle rim & chain",
+  "alt": [
+   "bike chain",
+   "wheel rim"
+  ]
+ },
+ "臼（うす）": {
+  "en": "Mortar (mochi pounding)",
+  "alt": [
+   "usu",
+   "mochi mortar"
+  ]
+ },
+ "芝刈り機": {
+  "en": "Lawn mower",
+  "alt": [
+   "lawnmower"
+  ]
+ },
+ "花": {
+  "en": "Flowers",
+  "alt": [
+   "flower"
+  ]
+ },
+ "花びん（陶器製・ガラス・金属製）": {
+  "en": "Vase (ceramic, glass, metal)",
+  "alt": [
+   "flower vase"
+  ]
+ },
+ "花火": {
+  "en": "Fireworks",
+  "alt": [
+   "sparklers"
+  ]
+ },
+ "芳香剤（ほうこうざい）の容器": {
+  "en": "Air freshener container",
+  "alt": [
+   "air freshener"
+  ]
+ },
+ "茶碗（陶器製）": {
+  "en": "Rice bowl (ceramic)",
+  "alt": [
+   "bowl",
+   "chawan"
+  ]
+ },
+ "茶箱": {
+  "en": "Tea chest",
+  "alt": [
+   "wooden chest"
+  ]
+ },
+ "草": {
+  "en": "Grass / weeds",
+  "alt": [
+   "weeds",
+   "grass clippings"
+  ]
+ },
+ "草刈り機": {
+  "en": "Brush cutter",
+  "alt": [
+   "grass trimmer",
+   "strimmer"
+  ]
+ },
+ "草履（ぞうり）": {
+  "en": "Zori (sandals)",
+  "alt": [
+   "zori",
+   "flip-flops",
+   "sandals"
+  ]
+ },
+ "落ち葉": {
+  "en": "Fallen leaves",
+  "alt": [
+   "leaves"
+  ]
+ },
+ "葉（落ち葉・枝のついてない葉）": {
+  "en": "Leaves (without branches)",
+  "alt": [
+   "fallen leaves"
+  ]
+ },
+ "薬のびん（飲み薬）": {
+  "en": "Medicine bottle",
+  "alt": [
+   "syrup bottle"
+  ]
+ },
+ "薬の容器（プラスチック製）": {
+  "en": "Medicine container (plastic)",
+  "alt": [
+   "pill bottle"
+  ]
+ },
+ "薬品のびん・缶": {
+  "en": "Chemical bottle / can",
+  "alt": [
+   "chemical container"
+  ]
+ },
+ "薬（錠剤・顆粒・湿布剤）": {
+  "en": "Medicine (tablets, powder, patches)",
+  "alt": [
+   "pills",
+   "tablets",
+   "medication"
+  ]
+ },
+ "虫あみ・かご": {
+  "en": "Bug net & cage",
+  "alt": [
+   "insect net",
+   "butterfly net"
+  ]
+ },
+ "虫眼鏡（むしめがね）": {
+  "en": "Magnifying glass",
+  "alt": [
+   "magnifier"
+  ]
+ },
+ "蚊帳（かや）": {
+  "en": "Mosquito net",
+  "alt": [
+   "kaya"
+  ]
+ },
+ "蛇口（じゃぐち）": {
+  "en": "Faucet",
+  "alt": [
+   "tap"
+  ]
+ },
+ "蛍光ペン": {
+  "en": "Highlighter",
+  "alt": [
+   "highlighter pen"
+  ]
+ },
+ "蛍光管": {
+  "en": "Fluorescent tube",
+  "alt": [
+   "fluorescent lamp",
+   "tube light"
+  ]
+ },
+ "融雪剤（ゆうせつざい）": {
+  "en": "Snow-melting agent",
+  "alt": [
+   "road salt",
+   "de-icer",
+   "calcium chloride"
+  ]
+ },
+ "血圧計（デジタル式）": {
+  "en": "Blood pressure monitor (digital)",
+  "alt": [
+   "bp monitor"
+  ]
+ },
+ "行李（こうり）（つづら・衣装ケースなど）": {
+  "en": "Wicker storage chest",
+  "alt": [
+   "trunk",
+   "clothes chest",
+   "kori"
+  ]
+ },
+ "衣桁（いこう）・えもんかけ": {
+  "en": "Kimono rack / clothes hanger",
+  "alt": [
+   "kimono stand",
+   "hanger"
+  ]
+ },
+ "衣装ケース（プラスチック製）": {
+  "en": "Clothes storage box (plastic)",
+  "alt": [
+   "storage bin",
+   "storage case"
+  ]
+ },
+ "衣類乾燥機（いるいかんそうき）": {
+  "en": "Clothes dryer",
+  "alt": [
+   "tumble dryer",
+   "dryer"
+  ]
+ },
+ "衣類（いるい）": {
+  "en": "Clothing",
+  "alt": [
+   "clothes",
+   "garments"
+  ]
+ },
+ "袋（紙袋）": {
+  "en": "Bag (paper bag)",
+  "alt": [
+   "paper bag"
+  ]
+ },
+ "袖机（そでつくえ）": {
+  "en": "Side desk (drawer unit)",
+  "alt": [
+   "pedestal",
+   "drawer unit"
+  ]
+ },
+ "製図台": {
+  "en": "Drafting table",
+  "alt": [
+   "drawing table"
+  ]
+ },
+ "襖（ふすま）": {
+  "en": "Fusuma (sliding door)",
+  "alt": [
+   "fusuma",
+   "sliding door"
+  ]
+ },
+ "角材": {
+  "en": "Square lumber",
+  "alt": [
+   "timber",
+   "wood beam"
+  ]
+ },
+ "詰め替えパック・ボトル（プラスチック製）": {
+  "en": "Refill pack / bottle (plastic)",
+  "alt": [
+   "refill pouch",
+   "refill bag"
+  ]
+ },
+ "調味料のびん": {
+  "en": "Seasoning bottle",
+  "alt": [
+   "condiment jar",
+   "spice jar"
+  ]
+ },
+ "調味料の缶": {
+  "en": "Seasoning can",
+  "alt": [
+   "spice tin"
+  ]
+ },
+ "調理台": {
+  "en": "Kitchen counter",
+  "alt": [
+   "worktop",
+   "countertop"
+  ]
+ },
+ "豆腐の容器（プラスチック製）": {
+  "en": "Tofu container (plastic)",
+  "alt": [
+   "tofu tray"
+  ]
+ },
+ "貝殻（かいがら）": {
+  "en": "Seashells",
+  "alt": [
+   "shell",
+   "shells"
+  ]
+ },
+ "財布（さいふ）": {
+  "en": "Wallet",
+  "alt": [
+   "purse"
+  ]
+ },
+ "買い物かご": {
+  "en": "Shopping basket",
+  "alt": [
+   "basket"
+  ]
+ },
+ "車いす": {
+  "en": "Wheelchair",
+  "alt": [
+   "wheel chair"
+  ]
+ },
+ "車のタイヤ": {
+  "en": "Car tire",
+  "alt": [
+   "tyre",
+   "tire"
+  ]
+ },
+ "車のバンパー": {
+  "en": "Car bumper",
+  "alt": [
+   "bumper"
+  ]
+ },
+ "軍手": {
+  "en": "Work gloves",
+  "alt": [
+   "cotton gloves",
+   "gunte"
+  ]
+ },
+ "輪ゴム": {
+  "en": "Rubber band",
+  "alt": [
+   "elastic band"
+  ]
+ },
+ "農機具": {
+  "en": "Farm equipment",
+  "alt": [
+   "farm machinery",
+   "tractor"
+  ]
+ },
+ "農薬（劇薬・毒物）": {
+  "en": "Pesticides (hazardous chemicals)",
+  "alt": [
+   "pesticide",
+   "herbicide",
+   "poison"
+  ]
+ },
+ "農薬（劇薬・毒物）のからびん": {
+  "en": "Empty pesticide bottle",
+  "alt": [
+   "pesticide bottle"
+  ]
+ },
+ "造花": {
+  "en": "Artificial flowers",
+  "alt": [
+   "fake flowers",
+   "silk flowers"
+  ]
+ },
+ "週刊誌（しゅうかんし）": {
+  "en": "Weekly magazine",
+  "alt": [
+   "magazine"
+  ]
+ },
+ "遊具（子ども用ブランコ・すべり台など）": {
+  "en": "Play equipment (swings, slides)",
+  "alt": [
+   "swing set",
+   "slide",
+   "playground"
+  ]
+ },
+ "酒の缶（アルミ缶）": {
+  "en": "Alcohol can (aluminum)",
+  "alt": [
+   "beer can",
+   "aluminium can"
+  ]
+ },
+ "酒カップのふた（金属製）": {
+  "en": "Sake cup lid (metal)",
+  "alt": [
+   "one cup sake lid"
+  ]
+ },
+ "酒カップ（ガラス製）": {
+  "en": "Sake cup (glass)",
+  "alt": [
+   "one cup sake",
+   "glass cup"
+  ]
+ },
+ "醤油さし（プラスチック製）": {
+  "en": "Soy sauce dispenser (plastic)",
+  "alt": [
+   "soy sauce bottle"
+  ]
+ },
+ "醤油の入っていたペットボトル": {
+  "en": "Soy sauce PET bottle",
+  "alt": [
+   "soy sauce bottle",
+   "plastic bottle"
+  ]
+ },
+ "醤油びん（一升瓶）": {
+  "en": "Soy sauce bottle (1.8L)",
+  "alt": [
+   "isshobin",
+   "glass bottle"
+  ]
+ },
+ "野菜の入っているプラスチック製の袋": {
+  "en": "Vegetable bag (plastic)",
+  "alt": [
+   "produce bag"
+  ]
+ },
+ "野菜・くず・結束用テープ": {
+  "en": "Vegetable tie tape",
+  "alt": [
+   "twist tie",
+   "produce tape"
+  ]
+ },
+ "金・銀などが箔押しされた紙": {
+  "en": "Gold / silver foil-stamped paper",
+  "alt": [
+   "foil paper"
+  ]
+ },
+ "金具（かなぐ）": {
+  "en": "Metal fittings",
+  "alt": [
+   "hardware",
+   "bracket"
+  ]
+ },
+ "金属くず": {
+  "en": "Scrap metal",
+  "alt": [
+   "metal scraps"
+  ]
+ },
+ "金属バット": {
+  "en": "Metal bat",
+  "alt": [
+   "baseball bat",
+   "aluminum bat"
+  ]
+ },
+ "金庫（耐火）": {
+  "en": "Safe (fireproof)",
+  "alt": [
+   "fireproof safe"
+  ]
+ },
+ "金網（かなあみ）": {
+  "en": "Wire mesh",
+  "alt": [
+   "wire net",
+   "grill net"
+  ]
+ },
+ "釘（くぎ）": {
+  "en": "Nails",
+  "alt": [
+   "nail"
+  ]
+ },
+ "針金（番線）・ハンガー": {
+  "en": "Wire / wire hangers",
+  "alt": [
+   "wire",
+   "hanger"
+  ]
+ },
+ "針（和・洋裁用）": {
+  "en": "Sewing needles",
+  "alt": [
+   "needle",
+   "pins"
+  ]
+ },
+ "釣り竿（木製・カーボン製）": {
+  "en": "Fishing rod (wood, carbon)",
+  "alt": [
+   "fishing pole"
+  ]
+ },
+ "釣り糸": {
+  "en": "Fishing line",
+  "alt": [
+   "line"
+  ]
+ },
+ "釣針": {
+  "en": "Fishing hook",
+  "alt": [
+   "hook"
+  ]
+ },
+ "鉄パイプ": {
+  "en": "Steel pipe",
+  "alt": [
+   "iron pipe",
+   "metal pipe"
+  ]
+ },
+ "鉄板": {
+  "en": "Iron plate",
+  "alt": [
+   "griddle",
+   "steel plate"
+  ]
+ },
+ "鉛筆削り器（電動）": {
+  "en": "Pencil sharpener (electric)",
+  "alt": [
+   "sharpener"
+  ]
+ },
+ "鉛筆（えんぴつ）": {
+  "en": "Pencil",
+  "alt": [
+   "pencils"
+  ]
+ },
+ "銀紙": {
+  "en": "Foil paper",
+  "alt": [
+   "silver paper",
+   "tin foil"
+  ]
+ },
+ "鍋（なべ）": {
+  "en": "Pot",
+  "alt": [
+   "pan",
+   "saucepan",
+   "nabe"
+  ]
+ },
+ "鍵盤ハーモニカ": {
+  "en": "Keyboard harmonica (melodica)",
+  "alt": [
+   "melodica",
+   "pianica"
+  ]
+ },
+ "鏡": {
+  "en": "Mirror",
+  "alt": []
+ },
+ "鏡台": {
+  "en": "Dressing table",
+  "alt": [
+   "vanity",
+   "makeup table"
+  ]
+ },
+ "長靴（ながくつ）": {
+  "en": "Rubber boots",
+  "alt": [
+   "rain boots",
+   "wellies",
+   "wellington boots"
+  ]
+ },
+ "防腐剤（ぼうふざい）": {
+  "en": "Preservative",
+  "alt": [
+   "wood preservative"
+  ]
+ },
+ "防虫剤（ぼうちゅうざい）": {
+  "en": "Insect repellent (mothballs)",
+  "alt": [
+   "mothballs",
+   "moth repellent"
+  ]
+ },
+ "除湿剤（じょしつざい）（ゼリー状）": {
+  "en": "Dehumidifier pack (gel)",
+  "alt": [
+   "moisture absorber",
+   "damp trap"
+  ]
+ },
+ "除湿器（じょしつき）": {
+  "en": "Dehumidifier",
+  "alt": []
+ },
+ "除雪機械": {
+  "en": "Snowblower",
+  "alt": [
+   "snow blower",
+   "snow thrower"
+  ]
+ },
+ "陶磁器類（とうじきるい）": {
+  "en": "Ceramics",
+  "alt": [
+   "pottery",
+   "porcelain",
+   "china"
+  ]
+ },
+ "障子戸（しょうじど）": {
+  "en": "Shoji door",
+  "alt": [
+   "shoji",
+   "paper sliding door"
+  ]
+ },
+ "障子紙（しょうじかみ）": {
+  "en": "Shoji paper",
+  "alt": []
+ },
+ "雑がみ": {
+  "en": "Mixed paper",
+  "alt": [
+   "misc paper",
+   "scrap paper"
+  ]
+ },
+ "雑巾（ぞうきん）": {
+  "en": "Cleaning rag",
+  "alt": [
+   "rag",
+   "cloth",
+   "zokin"
+  ]
+ },
+ "雑誌（月刊誌・週刊誌・まんが本など）": {
+  "en": "Magazines (monthly, weekly, manga)",
+  "alt": [
+   "magazine",
+   "manga",
+   "comics"
+  ]
+ },
+ "雨とい（プラスチック製）": {
+  "en": "Rain gutter (plastic)",
+  "alt": [
+   "gutter",
+   "downpipe"
+  ]
+ },
+ "雨具": {
+  "en": "Rain gear",
+  "alt": [
+   "raincoat",
+   "umbrella"
+  ]
+ },
+ "電動アシスト自転車": {
+  "en": "Electric-assist bicycle",
+  "alt": [
+   "e-bike",
+   "electric bike"
+  ]
+ },
+ "電動ベッド": {
+  "en": "Electric bed",
+  "alt": [
+   "adjustable bed",
+   "hospital bed"
+  ]
+ },
+ "電動工具": {
+  "en": "Power tools",
+  "alt": [
+   "drill",
+   "electric tool"
+  ]
+ },
+ "電動歯ブラシ": {
+  "en": "Electric toothbrush",
+  "alt": [
+   "sonic toothbrush"
+  ]
+ },
+ "電動車いす": {
+  "en": "Electric wheelchair",
+  "alt": [
+   "power wheelchair"
+  ]
+ },
+ "電卓": {
+  "en": "Calculator",
+  "alt": []
+ },
+ "電子たばこ（本体）": {
+  "en": "E-cigarette",
+  "alt": [
+   "vape",
+   "electronic cigarette"
+  ]
+ },
+ "電子ピアノ・オルガン": {
+  "en": "Digital piano / organ",
+  "alt": [
+   "electric piano",
+   "keyboard"
+  ]
+ },
+ "電子レンジ（オーブン含む）": {
+  "en": "Microwave (incl. oven)",
+  "alt": [
+   "microwave oven"
+  ]
+ },
+ "電子手帳・辞書": {
+  "en": "Electronic organizer / dictionary",
+  "alt": [
+   "e-dictionary",
+   "pda"
+  ]
+ },
+ "電気カーペット": {
+  "en": "Electric carpet",
+  "alt": [
+   "heated carpet",
+   "heated rug"
+  ]
+ },
+ "電気コード": {
+  "en": "Electric cord",
+  "alt": [
+   "power cord",
+   "cable"
+  ]
+ },
+ "電気シェーバー": {
+  "en": "Electric shaver",
+  "alt": [
+   "electric razor"
+  ]
+ },
+ "電気スタンド": {
+  "en": "Desk lamp",
+  "alt": [
+   "table lamp",
+   "floor lamp"
+  ]
+ },
+ "電気ポット": {
+  "en": "Electric kettle pot",
+  "alt": [
+   "hot water dispenser",
+   "kettle"
+  ]
+ },
+ "電気毛布": {
+  "en": "Electric blanket",
+  "alt": [
+   "heated blanket"
+  ]
+ },
+ "電気（動）モーター": {
+  "en": "Electric motor",
+  "alt": [
+   "motor"
+  ]
+ },
+ "電池": {
+  "en": "Batteries",
+  "alt": [
+   "battery"
+  ]
+ },
+ "電球（白熱球・LED）": {
+  "en": "Light bulb (incandescent, LED)",
+  "alt": [
+   "bulb",
+   "lightbulb"
+  ]
+ },
+ "電話台": {
+  "en": "Telephone stand",
+  "alt": [
+   "phone table"
+  ]
+ },
+ "電話帳": {
+  "en": "Phone book",
+  "alt": [
+   "telephone directory"
+  ]
+ },
+ "電話機": {
+  "en": "Telephone",
+  "alt": [
+   "phone",
+   "landline"
+  ]
+ },
+ "電飾（でんしょく）": {
+  "en": "Decorative lights",
+  "alt": [
+   "string lights",
+   "christmas lights",
+   "fairy lights"
+  ]
+ },
+ "霧吹き（プラスチック製）": {
+  "en": "Spray bottle (plastic)",
+  "alt": [
+   "mister",
+   "water spray"
+  ]
+ },
+ "革ベルト": {
+  "en": "Leather belt",
+  "alt": [
+   "belt"
+  ]
+ },
+ "額縁（がくぶち）": {
+  "en": "Picture frame",
+  "alt": [
+   "frame"
+  ]
+ },
+ "顕微鏡（けんびきょう）": {
+  "en": "Microscope",
+  "alt": []
+ },
+ "風呂のふた・いす": {
+  "en": "Bath lid / bath stool",
+  "alt": [
+   "bath cover",
+   "bath chair"
+  ]
+ },
+ "風呂用マット": {
+  "en": "Bath mat",
+  "alt": [
+   "bathroom mat"
+  ]
+ },
+ "食器乾燥機": {
+  "en": "Dish dryer",
+  "alt": [
+   "dish drying machine"
+  ]
+ },
+ "食器棚": {
+  "en": "Cupboard (dish cabinet)",
+  "alt": [
+   "kitchen cabinet",
+   "china cabinet"
+  ]
+ },
+ "食器洗い機（乾燥機能付き含む）": {
+  "en": "Dishwasher (incl. with dryer)",
+  "alt": [
+   "dish washer"
+  ]
+ },
+ "食器（陶器・金属製）": {
+  "en": "Dishes (ceramic, metal)",
+  "alt": [
+   "tableware",
+   "plates",
+   "cutlery"
+  ]
+ },
+ "食用油": {
+  "en": "Cooking oil",
+  "alt": [
+   "vegetable oil",
+   "frying oil"
+  ]
+ },
+ "食用油のびん": {
+  "en": "Cooking oil bottle (glass)",
+  "alt": [
+   "oil bottle"
+  ]
+ },
+ "食用油の容器（プラスチック製）": {
+  "en": "Cooking oil bottle (plastic)",
+  "alt": [
+   "oil bottle"
+  ]
+ },
+ "食用油の缶": {
+  "en": "Cooking oil can",
+  "alt": [
+   "oil tin"
+  ]
+ },
+ "飲料用紙パック": {
+  "en": "Drink carton",
+  "alt": [
+   "juice carton",
+   "milk carton"
+  ]
+ },
+ "餅つき機": {
+  "en": "Mochi maker",
+  "alt": [
+   "rice cake machine"
+  ]
+ },
+ "首輪": {
+  "en": "Pet collar",
+  "alt": [
+   "dog collar",
+   "collar"
+  ]
+ },
+ "香りのついた紙": {
+  "en": "Scented paper",
+  "alt": [
+   "perfumed paper"
+  ]
+ },
+ "香水の空きびん": {
+  "en": "Empty perfume bottle",
+  "alt": [
+   "perfume bottle"
+  ]
+ },
+ "高枝せん定ばさみ": {
+  "en": "Pole pruner",
+  "alt": [
+   "tree pruner",
+   "long-reach loppers"
+  ]
+ },
+ "髪の毛（人毛・人工毛）": {
+  "en": "Hair (human, synthetic)",
+  "alt": [
+   "hair"
+  ]
+ },
+ "魔法びん": {
+  "en": "Thermos flask",
+  "alt": [
+   "vacuum flask",
+   "thermos"
+  ]
+ },
+ "魚焼き器": {
+  "en": "Fish grill",
+  "alt": [
+   "grill"
+  ]
+ },
+ "黒板（こくばん）": {
+  "en": "Blackboard",
+  "alt": [
+   "chalkboard"
+  ]
+ }
+}
