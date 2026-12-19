@@ -328,7 +328,7 @@ en:{
  evE:"Events",evH:"Upcoming Events in Japan",evP:"Nepali festivals, community events and Japanese public holidays – with reminders.",evNext:"Next Nepali festival",evIn:n=>n===0?"Today":n===1?"Tomorrow":`in ${n} days`,evDays:"days",evExp:"Expected date – awaiting official check",evAll:"See all events",evErr:"Events could not be loaded right now.",evNone:"No upcoming events yet.",evCat:{festival:"Nepali festival",community:"Community",holiday:"Japanese holiday"},
  svcE:"Services",svcH:"Everything for daily life in one place",svcP:"Pick a topic. Each one gives you simple steps and the official page to check.",
  open:"Open",
- garbage:{t:"Garbage collection calendar",ne:"फोहोर संकलन क्यालेन्डर",d:"Your area's days, how to sort, and a phone reminder the evening before.",chips:["All of Niigata City","Shinjuku","Reminders"]},
+ garbage:{t:"Garbage collection calendar",ne:"फोहोर संकलन क्यालेन्डर",d:"Your area's days, how to sort, and a phone reminder the evening before.",chips:["All of Niigata City","Fukuoka City","Shinjuku","Reminders"]},
  gE:"Garbage reminder",gH:"Never miss garbage day again",gP:"Choose your town once. JapanMates shows what to put out – with the Japanese names on the bags – and reminds you on your phone.",
  gTicks:["Real schedule from the city's official calendar","Reminder at 7:00 PM the evening before (you can change it)","Add all dates to your phone's calendar"],
  gOpen:"Open my garbage calendar",gChoose:"Choose my area",gHow:"How it works",
@@ -359,7 +359,7 @@ ne:{
  evE:"कार्यक्रम",evH:"जापानमा आउँदा कार्यक्रमहरू",evP:"नेपाली चाडपर्व, सामुदायिक कार्यक्रम र जापानी सार्वजनिक बिदा – रिमाइन्डरसहित।",evNext:"अर्को नेपाली चाड",evIn:n=>n===0?"आज":n===1?"भोलि":`${n} दिनमा`,evDays:"दिन",evExp:"अपेक्षित मिति – आधिकारिक जाँच बाँकी",evAll:"सबै कार्यक्रम हेर्नुहोस्",evErr:"कार्यक्रम अहिले लोड हुन सकेन।",evNone:"अहिले कुनै आउँदा कार्यक्रम छैन।",evCat:{festival:"नेपाली चाड",community:"सामुदायिक",holiday:"जापानी बिदा"},
  svcE:"सेवाहरू",svcH:"दैनिक जीवनका लागि सबै कुरा एकै ठाउँमा",svcP:"विषय छान्नुहोस्। हरेकमा सजिला चरण र जाँच्नुपर्ने आधिकारिक पेज छ।",
  open:"खोल्नुहोस्",
- garbage:{t:"फोहोर संकलन क्यालेन्डर",ne:"Garbage collection calendar",d:"तपाईंको क्षेत्रको दिन, छुट्याउने तरिका, र अघिल्लो बेलुका फोनमा रिमाइन्डर।",chips:["सम्पूर्ण निगाता सिटी","सिन्जुकु","रिमाइन्डर"]},
+ garbage:{t:"फोहोर संकलन क्यालेन्डर",ne:"Garbage collection calendar",d:"तपाईंको क्षेत्रको दिन, छुट्याउने तरिका, र अघिल्लो बेलुका फोनमा रिमाइन्डर।",chips:["सम्पूर्ण निगाता सिटी","फुकुओका सिटी","सिन्जुकु","रिमाइन्डर"]},
  gE:"फोहोर रिमाइन्डर",gH:"फोहोर फाल्ने दिन अब नबिर्सनुहोस्",gP:"एकपटक आफ्नो टाउन छान्नुहोस्। साथीले के फाल्ने देखाउँछ – झोलामा लेखिने जापानी नामसहित – र फोनमा सम्झाउँछ।",
  gTicks:["सिटीको आधिकारिक क्यालेन्डरबाट वास्तविक तालिका","अघिल्लो बेलुका ७:०० बजे रिमाइन्डर (समय बदल्न सकिन्छ)","सबै मिति फोनको क्यालेन्डरमा थप्नुहोस्"],
  gOpen:"मेरो फोहोर क्यालेन्डर खोल्नुहोस्",gChoose:"मेरो क्षेत्र छान्नुहोस्",gHow:"कसरी काम गर्छ",
@@ -433,6 +433,7 @@ function ids(c,tw,k){
     let sh=false; if(cal.jan&&m===1) for(let x=1;x<=3;x++){const w=new Date(Date.UTC(dt.getUTCFullYear(),0,x)).getUTCDay();if(SHIFT.some(id=>cal.r[id]&&hit(cal.r[id],w,x)))sh=true}
     return c.categories.filter(cg=>{const r=cal.r[cg.id];if(!r||(r.off&&r.off.includes(m)))return false;let dd=d;if(sh&&SHIFT.includes(cg.id)){dd=d-7;if(dd<1)return false}return hit(r,wd,dd)}).map(cg=>cg.id)}
   if(c.noCollection&&c.noCollection.includes(k.slice(5))) return [];
+  if(c.type==="wk"){const p=c.patterns[tw.p];return c.categories.filter(cg=>(!cg.from||k>=cg.from)&&p[cg.id]&&hit(p[cg.id],wd,d)).map(cg=>cg.id)}
   const o=[]; if(tw.res.includes(wd))o.push("res"); if(tw.burn.includes(wd))o.push("burn");
   if(tw.metal.wd===wd&&tw.metal.nth.includes(Math.ceil(d/7)))o.push("metal"); return o;
 }
