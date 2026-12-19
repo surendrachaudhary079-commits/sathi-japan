@@ -7,6 +7,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { JSDOM, ResourceLoader, VirtualConsole } from "jsdom";
+import { loadAreas, wardPages, wardHtml, hubHtml } from "./wards.mjs";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const OUT = path.join(ROOT, "dist");
@@ -47,8 +48,7 @@ function stubs(w, lang) {
   w.scrollTo = () => {};
   w.HTMLCanvasElement.prototype.getContext = () => null;
 }
-async function render(page, lang) {
-  const src = fs.readFileSync(path.join(ROOT, page), "utf8");
+async function render(page, lang, src = fs.readFileSync(path.join(ROOT, page), "utf8")) {
   const vc = new VirtualConsole();          // page errors (no canvas, no network) are expected here
   const dom = new JSDOM(src, {
     url: SITE + "/" + (lang === "ne" ? neName(page) : page), runScripts: "dangerously", resources: new Local(),
@@ -84,17 +84,28 @@ async function render(page, lang) {
   return html;
 }
 const words = (h) => h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<svg[\s\S]*?<\/svg>/g, " ").replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
+// One garbage page per ward, made from areas.js (see build/wards.mjs).
+const AREAS = loadAreas(ROOT);
+const WARDS = wardPages(AREAS);
 for (const page of PAGES) {
   for (const lang of ["en", "ne"]) {
-    const html = await render(page, lang);
+    let html = await render(page, lang);
+    if (page === "garbage.html") html = html.replace(/<\/main>/, hubHtml(AREAS, WARDS, lang) + "</main>");
     fs.writeFileSync(path.join(OUT, lang === "ne" ? neName(page) : page), html);
     console.log(`${lang} ${page}: ${words(html)} words`);
+  }
+}
+for (const w of WARDS) {
+  for (const lang of ["en", "ne"]) {
+    const html = await render(w.file, lang, wardHtml(AREAS, w, lang, WARDS));
+    fs.writeFileSync(path.join(OUT, lang === "ne" ? neName(w.file) : w.file), html);
+    console.log(`${lang} ${w.file}: ${words(html)} words`);
   }
 }
 
 // 3. Sitemap with both languages.
 const today = new Date().toISOString().slice(0, 10);
 const alt = (p) => `<xhtml:link rel="alternate" hreflang="en" href="${urlOf(p)}"/><xhtml:link rel="alternate" hreflang="ne" href="${urlOf(neName(p))}"/>`;
-const sm = PAGES.flatMap((p) => [urlOf(p), urlOf(neName(p))].map((u) => `  <url><loc>${u}</loc><lastmod>${today}</lastmod>${alt(p)}</url>`));
+const sm = [...PAGES, ...WARDS.map((w) => w.file)].flatMap((p) => [urlOf(p), urlOf(neName(p))].map((u) => `  <url><loc>${u}</loc><lastmod>${today}</lastmod>${alt(p)}</url>`));
 fs.writeFileSync(path.join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${sm.join("\n")}\n</urlset>\n`);
 console.log("done");
