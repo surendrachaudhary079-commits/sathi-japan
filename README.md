@@ -28,6 +28,7 @@ Server code is small Vercel functions in `api/`.
 | `areas.js` | **All garbage data** (Niigata City: 91 official calendars, 1,272 towns; all of Shinjuku; all 7 wards of Fukuoka City). Built from `data-src/`, then `build/fukuoka.mjs` adds Fukuoka |
 | `deadlines.html`, `visa.html`, `spouse.html`, `checklists.html` (+ `checklists-data.js`), `letter.html`, `rate.html` | Other tools |
 | `share.js` | Share button (Viber, WhatsApp, Facebook, LINE, copy link) |
+| `sort-search.js` + `sorting-data.js` | **"Which bag?" item search** on the garbage page (Niigata City 972 items, Shinjuku 458). `sorting-data.js` is built by `build/sorting.mjs` – see section 3a |
 | `sw.js` | Service worker – shows push notifications. Does not cache anything |
 | `manifest.json`, icons, `og.png` | App name/icon for "Add to Home Screen" and link previews |
 | `privacy.html` | What we save. **Add your contact email.** |
@@ -95,6 +96,21 @@ iPhone: works only after "Add to Home Screen" (iOS 16.4+). The page explains thi
 If notifications are blocked, the page shows how to allow them. "Add to calendar" works without any server.
 
 ---
+
+## 3a. Item search ("Which bag?")
+
+Type an item in English, Nepali or Japanese and see which bag it goes in, for
+Niigata City or Shinjuku (each city's own rules). The item names, categories and notes are copied word for word from:
+- Niigata City 分別早見表（50音順）: https://www.city.niigata.lg.jp/kurashi/gomi/gomishigen/gomidasi/niigata/chart/index.html (most pages updated 1 Nov 2024)
+- Shinjuku 資源・ごみ分別辞典: https://www.city.shinjuku.lg.jp/seikatsu/seiso01_001025.html (updated 3 Dec 2026)
+
+Both were copied on 19 Dec 2026. The English item names, the English/Nepali notes and the Nepali names of ~110 common
+items are our translation (files in `build/sorting/`) and should be checked by a Nepali speaker. The page always
+shows the Japanese original next to them. If the saved area is in the same city, each result also shows that
+area's day and next date. `sorting-data.js` loads only when someone uses the search.
+To update: replace `build/sorting/niigata.tsv` or `shinjuku.tsv`, add any new notes to `notes-tr.json` and new
+items to `niigata-en.json` / `shinjuku-en.json` (the script stops and names anything missing), then run
+`node build/sorting.mjs` and upload `sorting-data.js`. Check both lists every April.
 
 ## 4. Setup (first time)
 
