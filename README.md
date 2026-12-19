@@ -38,6 +38,7 @@ Server code is small Vercel functions in `api/`.
 | `api/deadlines.js`, `api/fx.js`, `api/explain.js` | My deadlines, rate watch, letter explainer |
 | `supabase-*.sql` | Database setup (run once in Supabase → SQL Editor) |
 | `build/prerender.mjs`, `package.json` | Build step Vercel runs at each deploy: puts each page's text into its HTML and makes the Nepali pages and sitemap (see section 5) |
+| `build/wards.mjs` | Makes one garbage page per ward from `areas.js` (`garbage-niigata-kita.html`, `garbage-shinjuku.html`, `garbage-fukuoka-hakata.html`, … and Nepali copies) |
 | `data-src/` | Sources and scripts that build `areas.js` and `garbage.html` (do not upload) |
 | `.env.example` | List of the secret settings (example values only) |
 
@@ -135,7 +136,7 @@ If notifications are blocked, the page shows how to allow them. "Add to calendar
    New api file: **Add file → Create new file**, name it `api/name.js`.
 4. Vercel deploys by itself in about 1–2 minutes.
 
-**What Vercel does at each deploy (automatic):** it runs `build/prerender.mjs`, which opens every page once in a simulated browser and saves the finished text into the HTML, in English and in Nepali (`ne.html`, `ne-garbage.html`, …). Search engines and AI tools can then read the pages without running JavaScript. You keep editing the normal files exactly as before; never upload `dist/` or `node_modules/`. If a deploy ever fails at the build step, the live site stays on the last good version – open the deploy log in Vercel to see why.
+**What Vercel does at each deploy (automatic):** it runs `build/prerender.mjs`, which opens every page once in a simulated browser and saves the finished text into the HTML, in English and in Nepali (`ne.html`, `ne-garbage.html`, …). Search engines and AI tools can then read the pages without running JavaScript. It also makes one garbage page per ward (Niigata City, Shinjuku, Fukuoka City) from `areas.js`, listing every town's days as text with the city's official link, and adds a "Garbage days by ward" list to the bottom of the garbage page. A new city or ward in `areas.js` gets its pages automatically. You keep editing the normal files exactly as before; never upload `dist/` or `node_modules/`. If a deploy ever fails at the build step, the live site stays on the last good version – open the deploy log in Vercel to see why.
 
 ## 6. Run on your computer / rebuild data
 
