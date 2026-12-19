@@ -43,10 +43,10 @@ module.exports = async function handler(req, res) {
   }
 
   if (test) {
-    const hh = `${Number(hour)}:00`, morning = Number(hour) < 12;
+    const hh = `${Number(hour)}:00`, morning = Number(hour) < 12, night = !!place.city.night, name = place.town.ro || place.town.ja;
     const m = lang === "ne"
-      ? { title: "रिमाइन्डर सक्रिय भयो ✅", body: `${morning ? "फोहोर फाल्ने दिन बिहान" : "फोहोर फाल्ने दिनको अघिल्लो बेलुका"} ${hh} मा सम्झाउँछौं – ${place.town.ro}` }
-      : { title: "Reminders are on ✅", body: `We'll remind you at ${hh} ${morning ? "on the morning of" : "the evening before"} each collection day – ${place.town.ro}` };
+      ? { title: "रिमाइन्डर सक्रिय भयो ✅", body: `${night ? "फोहोर फाल्ने दिन" : morning ? "फोहोर फाल्ने दिन बिहान" : "फोहोर फाल्ने दिनको अघिल्लो बेलुका"} ${hh} मा सम्झाउँछौं – ${name}` }
+      : { title: "Reminders are on ✅", body: `We'll remind you at ${hh} ${night ? "on" : morning ? "on the morning of" : "the evening before"} each collection day – ${name}` };
     try { await sendPush(row, { ...m, url: "/" }); } catch (e) { console.error("test push", e); }
   }
   return res.status(200).json({ ok: true });

@@ -2,6 +2,7 @@
 // Sends to the phones whose chosen time is this hour (Japan time).
 //   06:00 / 07:00  → today's garbage ("Garbage day today")
 //   18:00 – 22:00  → tomorrow's garbage ("Garbage day tomorrow")
+//   Cities with night collection (Fukuoka) → always tonight's garbage, the same day
 const { fxAlerts } = require("./fx");
 
 // Event reminders. The event date is read fresh from the "events" table every time,
@@ -77,7 +78,8 @@ module.exports = async function handler(req, res) {
       await Promise.all(rows.slice(i, i + 25).map(async row => {
         if (row.last_sent === today) { already++; return; }   // never twice in one day
         const place = findTown(row.city, row.town);
-        const ids = place ? idsFor(place.city, place.town, target) : [];
+        // Night collection (Fukuoka): every reminder is for tonight, the same day
+        const ids = place ? idsFor(place.city, place.town, place.city.night ? today : target) : [];
         if (!ids.length) { skipped++; return; }
         try {
           const status = await sendPush(row, { ...message(place.city, ids, row.lang, morning, place.town), url: "/" });

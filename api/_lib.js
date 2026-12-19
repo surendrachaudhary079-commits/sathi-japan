@@ -40,6 +40,11 @@ function idsFor(city, town, iso) {
   if (city.type === "cal") return calIds(city.calendars[town.cal], iso, city.categories);
   const d = new Date(iso + "T00:00:00Z"), wd = d.getUTCDay();
   if (city.noCollection.includes(iso.slice(5))) return [];
+  // Fukuoka City: day pattern per town; a category with "from" (plastic) starts on that date
+  if (city.type === "wk") {
+    const p = city.patterns[town.p];
+    return city.categories.filter(cg => (!cg.from || iso >= cg.from) && p[cg.id] && hit(p[cg.id], wd, d.getUTCDate())).map(cg => cg.id);
+  }
   const out = [];
   if (town.res.includes(wd)) out.push("res");
   if (town.burn.includes(wd)) out.push("burn");
@@ -77,6 +82,12 @@ const HOURS = [6, 7, 18, 19, 20, 21, 22];
 const TIMES = { "08:00": ["8:00 AM", "बिहान ८:००"], "08:30": ["8:30 AM", "बिहान ८:३०"], "12:00": ["noon", "दिउँसो १२:००"] };
 function message(city, ids, lang, morning = false, town = null) {
   const cat = id => city.categories.find(c => c.id === id);
+  if (city.night) {   // Fukuoka: put out after dark until midnight on the collection day itself
+    const list = ids.map(i => `${cat(i).icon} ${cat(i)[lang === "ne" ? "ne" : "en"]}`).join(" + ");
+    return lang === "ne"
+      ? { title: "आज राति फोहोर फाल्ने दिन", body: `${list} – अँध्यारो भएपछि, रातको १२ बजेभित्र राख्नुहोस्।` }
+      : { title: "Garbage night tonight", body: `${list} – put it out after dark, by midnight.` };
+  }
   const put = city.type === "cal" && town ? city.calendars[town.cal].put : "08:00";
   const tm = TIMES[put] || TIMES["08:00"];
   if (lang === "ne") {
