@@ -25,7 +25,7 @@ Server code is small Vercel functions in `api/`.
 | `theme.css` | Shared colours (green/teal + blue, yellow, pastels), header and footer styles |
 | `robots.txt`, `sitemap.xml` | Help Google find the pages |
 | `garbage.html` | **Garbage calendar** – area, next collection, reminder, 2–6 week schedule, sorting guide, calendar file |
-| `areas.js` | **All garbage data** (Niigata City: 91 official calendars, 1,272 towns; all of Shinjuku). Built from `data-src/` |
+| `areas.js` | **All garbage data** (Niigata City: 91 official calendars, 1,272 towns; all of Shinjuku; all 7 wards of Fukuoka City). Built from `data-src/`, then `build/fukuoka.mjs` adds Fukuoka |
 | `deadlines.html`, `visa.html`, `spouse.html`, `checklists.html` (+ `checklists-data.js`), `letter.html`, `rate.html` | Other tools |
 | `share.js` | Share button (Viber, WhatsApp, Facebook, LINE, copy link) |
 | `sort-search.js` + `sorting-data.js` | **"Which bag?" item search** on the garbage page (Niigata City 972 items, Shinjuku 458). `sorting-data.js` is built by `build/sorting.mjs` – see section 3a |
@@ -68,6 +68,15 @@ had a different one. The address bar always shows the current area, so it can be
 
 **Yearly update (every April, and check before New Year):** update the calendar rules in `data-src/`,
 run the build (section 6), upload `areas.js`.
+
+**Fukuoka City** (`type: "wk"`). Each town points to a day pattern (`patterns[...]`, same rule format as Niigata).
+- Tables in `build/fukuoka/` (copied from the city's 7 ward pages and the plastic day search – see the README
+  there). `node build/fukuoka.mjs` rebuilds the Fukuoka part of `areas.js` and leaves the other cities alone.
+- Garbage goes out **at night**: after dark until midnight on the collection day (`night: true`). So the page says
+  "Tonight", and every reminder (morning or evening) is about the same day.
+- 31 Dec – 3 Jan: no collection (`noCollection`). The city's rulebook gives no other days off.
+- Plastic gets its own weekly day from 1 February 2027 (`from` on the category); before that it is not shown.
+- `validUntil` is 31 March 2027: the ward pages give no end date, so check them again before April.
 
 ---
 
@@ -154,6 +163,7 @@ Reminders need the Vercel functions, so test them on the live site (or `npx verc
 Rebuild garbage data after editing `data-src/`:
 ```
 cd data-src && python3 build_niigata.py && python3 build_areas.py     # writes ../areas.js
+node build/fukuoka.mjs                                                 # adds Fukuoka City back into areas.js
 cp data-src/garbage.tpl.html garbage.html                              # page source = template
 ```
 

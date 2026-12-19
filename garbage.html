@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Garbage Calendar – JapanMates</title>
-<meta name="description" content="Garbage days for your area in Nepali and English, with a phone reminder the evening before. All of Niigata City and Shinjuku. Free.">
+<meta name="description" content="Garbage days for your area in Nepali and English, with a phone reminder. All of Niigata City, Fukuoka City and Shinjuku. Free.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="JapanMates">
 <meta property="og:title" content="Garbage days for your area – JapanMates">
@@ -74,6 +74,7 @@ button,select,input{font:inherit;color:inherit}
 .hero .txt{padding:22px 20px 0;position:relative;z-index:1}
 .hero h1{margin:0;font-size:clamp(26px,6.4vw,42px);line-height:1.1;font-weight:800;color:var(--green-d);letter-spacing:-.02em;text-wrap:balance}
 .hero p{margin:8px 0 0;color:var(--muted);font-size:16px;max-width:42ch}
+.hero p.cover{margin-top:4px;font-size:14px}
 .hero .art{width:100%;height:110px;display:block;margin-top:4px}
 @media (max-width:519px){.hero p{font-size:15px}}
 @media (min-width:860px){.hero{grid-template-columns:1.05fr 1fr;min-height:230px}.hero .txt{padding:36px 32px}.hero .art{margin:0;align-self:end;height:auto}}
@@ -319,6 +320,7 @@ ol.steps li{margin:0 0 10px}
     <div class="txt">
       <h1 id="heroH" data-t="heroH"></h1>
       <p data-t="heroP"></p>
+      <p class="cover" data-t="heroCover"></p>
     </div>
     <svg class="art" viewBox="0 0 520 190" preserveAspectRatio="xMidYMax slice" role="img" aria-label="" id="heroArt">
       <circle cx="440" cy="44" r="22" fill="#FFD95A"/>
@@ -474,19 +476,20 @@ ol.steps li{margin:0 0 10px}
 const T={
 en:{
  tagline:"Together for a Better Tomorrow",menu:"Menu",home:"Home",aboutL:"About",contactL:"Contact",helpL:"Help",
- heroH:"A Cleaner City Starts With You!",heroP:"Your area's garbage days in English and Nepali, with the Japanese names – and a reminder on your phone the evening before.",
+ heroH:"A Cleaner City Starts With You!",heroP:"Your area's garbage days in English and Nepali, with the Japanese names – and a reminder on your phone the evening before.",heroCover:"Covers all of Niigata City, all 7 wards of Fukuoka City (福岡市) and Shinjuku, Tokyo.",
  areaH:"Your area",change:"Change area",choose:"Choose my area",
  near:"Near me",nearFind:"Find my area (near me)",myWard:"My ward",allAreas:"All areas",
  locFinding:"Finding your area…",locSet:a=>`Set from your location: ${a}.`,locWrong:"Not right? Choose it yourself",
  locMany:"We found more than one match near you. Which one is yours? (Check the number on your paper calendar.)",
  locNone:a=>`We found ${a}, but couldn't match it to the town list. Please choose your town below.`,
- locNotCovered:"Your location is outside the areas we cover (all of Niigata City and Shinjuku). Here are official pages for other cities.",
+ locNotCovered:"Your location is outside the areas we cover (all of Niigata City, Fukuoka City and Shinjuku). Here are official pages for other cities.",
  locDenied:"Location is blocked or unavailable. Please allow location for this site, or choose your area yourself.",
  locErr:"Couldn't find your area right now. Please choose it yourself.",locNoGeo:"This browser can't share location. Please choose your area yourself.",
  locPrivacy:"Your location is used once to find your town name (with Japan's mapping agency, GSI) and is not saved by JapanMates.",showAll:"Show all towns in this ward",
  nextH:"Next Garbage Collection",remH:"Get a reminder on your phone",todayH:"Today's Schedule",schH:"Collection Schedule",guideH:"How to sort and put out",
  guideP:"From the city's official sorting rules. Tap a type to see how to put it out.",
- today:"Today",tomorrow:"Tomorrow",thisMorning:"This morning",
+ today:"Today",tomorrow:"Tomorrow",thisMorning:"This morning",tonight:"Tonight",
+ nightToday:"Put it out <b>tonight after dark, by midnight</b>.",nightTmr:"Put it out <b>tomorrow after dark, by midnight</b>.",nightBy:"Put it out <b>after dark, by midnight</b> on the day.",
  putBy:tm=>`Put it out at your collection point by <b>${tm}</b> on the day.`,
  putToday:tm=>`Put it out at your collection point by <b>${tm}</b> this morning.`,
  putTonight:tm=>`Get it ready tonight – put it out by <b>${tm}</b> tomorrow morning.`,
@@ -494,7 +497,7 @@ en:{
  noNext:"No collection in the next 3 weeks.",beyond:d=>`The city has published dates up to ${d}. New dates are added when the next calendar comes out.`,
  welcomeH:"Which town do you live in?",welcomeP:"Choose your town once. We'll show your garbage days and remember it on this phone.",
  specialH:"Your area has its own collection days",specialP:(o,t)=>`Collection is different in this busy area. Ask the ${o}: ${t}.`,call:"Call",
- remP:h=>`We'll remind you the evening before at ${h}.`,remPm:h=>`We'll remind you on the morning of collection at ${h}.`,
+ remP:h=>`We'll remind you the evening before at ${h}.`,remNight:h=>`We'll remind you at ${h} on collection day, before you put it out at night.`,eveSame:"Evening of collection day",remPm:h=>`We'll remind you on the morning of collection at ${h}.`,
  remind:"Set reminder",remindOff:"Turn off reminder",remindAt:"Time",eve:"Evening before",morn:"Same morning",on:"On",off:"Off",
  pOn:"Reminders are on. A test notification is on its way.",pOff:"Reminders are off. Your reminder data was deleted.",pUpd:"Reminder updated.",pTime:h=>`Reminder time changed to ${h}.`,
  pBlocked:"Notifications are blocked for this site. See “How to allow notifications” below, then try again.",
@@ -509,6 +512,12 @@ en:{
  hol:"Collection also happens on public holidays. No collection 1–3 January; on 31 December only burnable garbage.",
  holJan:"In January, monthly items move one week later if their day falls on 1–3 January.",
  shinjukuHol:"No collection 31 Dec – 3 Jan.",
+ fukHol:"No collection 31 Dec – 3 Jan. Collection can stop when a typhoon comes or it snows.",
+ fukNight:"Fukuoka collects at night: put garbage out after dark (sunset) and before midnight on the collection day. Houses put it in front of the house; apartments use the building's collection point.",
+ fukPla:d=>`From ${d}, plastic has its own weekly day. Until then, plastic goes in the burnable bag.`,
+ fukNoPla:"The city's plastic list doesn't show your area yet. Check the city's plastic day search or ask your ward office.",
+ fukPlaSearch:"Plastic day search (Japanese)",fukAlley:"Some narrow-lane areas aren't listed by address. Ask your ward office (区役所 生活環境課).",
+ srcPla:"Plastic days:",fromD:d=>`from ${d}`,searchFuk:"Type your town in Japanese (as on your residence card), e.g. 天神 or 姪の浜",
  shareMsg:(a,c,n)=>`🗑 Garbage days for ${a} (${c}) – in Nepali and English.${n?` Next: ${n}.`:""} Get a reminder on your phone the evening before:`,
  changed:(a,b)=>`Showing ${a} from the link you opened.${b?` Your area before was ${b}.`:""}`,undo:"Undo",
  every:"Every",and:" & ",nth:["","1st","2nd","3rd","4th","5th"],ofMonth:"of the month",offJF:"not Jan–Feb",
@@ -525,25 +534,26 @@ en:{
  errData:"Couldn't load the garbage data. Check your internet connection and reload the page.",reload:"Reload",
  f1:"Phone reminder",f1s:"The evening before your collection day.",f2:"Area-wise schedule",f2s:"From your city's official calendar.",f3:"English & नेपाली",f3s:"With the Japanese names on the bags.",f4:"Cleaner community",f4s:"Small steps make a big difference!",
  foot1:"JapanMates is not an official city service. Always follow the notices at your collection point. Made in Niigata.",
- times:{"08:00":"8:00 AM","08:30":"8:30 AM","12:00":"noon"},
+ times:{"08:00":"8:00 AM","08:30":"8:30 AM","12:00":"noon","night":"after dark, by midnight"},
  days:["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],dshort:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],months:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],
  nav:[["./","🏠","Home"],["garbage.html","🗑️","Garbage days"],["deadlines.html","⏰","My deadlines"],["visa.html","🪪","Visa renewal"],["spouse.html","💍","Spouse visa"],["checklists.html","✅","Life checklists"],["letter.html","✉️","Letter explainer"],["rate.html","💱","Yen → Rupee rate"],["guides.html","📚","All guides"],["about.html","ℹ️","About & help"]]
 },
 ne:{
  tagline:"उज्यालो भोलिका लागि सँगै",menu:"मेनु",home:"गृहपृष्ठ",aboutL:"हाम्रोबारे",contactL:"सम्पर्क",helpL:"मद्दत",
- heroH:"स्वच्छ सहर तपाईंबाट सुरु हुन्छ!",heroP:"तपाईंको क्षेत्रको फोहोर फाल्ने दिन नेपाली र अंग्रेजीमा, जापानी नामसहित – र अघिल्लो बेलुका फोनमा रिमाइन्डर।",
+ heroH:"स्वच्छ सहर तपाईंबाट सुरु हुन्छ!",heroP:"तपाईंको क्षेत्रको फोहोर फाल्ने दिन नेपाली र अंग्रेजीमा, जापानी नामसहित – र अघिल्लो बेलुका फोनमा रिमाइन्डर।",heroCover:"सम्पूर्ण निगाता सिटी, फुकुओका सिटी (福岡市) का सबै ७ वार्ड र टोकियोको सिन्जुकु समेटिएको छ।",
  areaH:"तपाईंको क्षेत्र",change:"क्षेत्र बदल्नुहोस्",choose:"मेरो क्षेत्र छान्नुहोस्",
  near:"मेरो नजिक",nearFind:"मेरो क्षेत्र पत्ता लगाउनुहोस् (नजिक)",myWard:"मेरो वार्ड",allAreas:"सबै क्षेत्र",
  locFinding:"तपाईंको क्षेत्र खोज्दै…",locSet:a=>`तपाईंको लोकेसनबाट छानियो: ${a}।`,locWrong:"मिलेन? आफैं छान्नुहोस्",
  locMany:"तपाईंको नजिक एकभन्दा बढी मिल्ने क्षेत्र भेटियो। तपाईंको कुन हो? (कागजी क्यालेन्डरको नम्बर हेर्नुहोस्।)",
  locNone:a=>`${a} भेटियो, तर टाउन सूचीसँग मिलाउन सकिएन। तल आफ्नो टाउन छान्नुहोस्।`,
- locNotCovered:"तपाईंको लोकेसन हामीले समेटेका क्षेत्र (सम्पूर्ण निगाता सिटी र सिन्जुकु) बाहिर छ। अन्य सिटीका आधिकारिक पेज यहाँ छन्।",
+ locNotCovered:"तपाईंको लोकेसन हामीले समेटेका क्षेत्र (सम्पूर्ण निगाता सिटी, फुकुओका सिटी र सिन्जुकु) बाहिर छ। अन्य सिटीका आधिकारिक पेज यहाँ छन्।",
  locDenied:"लोकेसन ब्लक छ वा उपलब्ध छैन। यो साइटलाई लोकेसन अनुमति दिनुहोस्, वा आफैं क्षेत्र छान्नुहोस्।",
  locErr:"अहिले क्षेत्र भेटिएन। आफैं छान्नुहोस्।",locNoGeo:"यो ब्राउजरले लोकेसन दिन सक्दैन। आफैं क्षेत्र छान्नुहोस्।",
  locPrivacy:"तपाईंको लोकेसन एकपटक टाउनको नाम पत्ता लगाउन (जापानको नक्सा निकाय GSI मार्फत) प्रयोग हुन्छ, JapanMates ले सेभ गर्दैन।",showAll:"यो वार्डका सबै टाउन देखाउनुहोस्",
  nextH:"अर्को फोहोर संकलन",remH:"फोनमा रिमाइन्डर पाउनुहोस्",todayH:"आजको तालिका",schH:"संकलन तालिका",guideH:"कसरी छुट्याउने र फाल्ने",
  guideP:"सिटीको आधिकारिक नियमबाट। कसरी फाल्ने हेर्न प्रकारमा थिच्नुहोस्।",
- today:"आज",tomorrow:"भोलि",thisMorning:"आज बिहान",
+ today:"आज",tomorrow:"भोलि",thisMorning:"आज बिहान",tonight:"आज राति",
+ nightToday:"<b>आज राति अँध्यारो भएपछि, रातको १२ बजेभित्र</b> राख्नुहोस्।",nightTmr:"<b>भोलि राति अँध्यारो भएपछि, रातको १२ बजेभित्र</b> राख्नुहोस्।",nightBy:"त्यो दिन <b>अँध्यारो भएपछि, रातको १२ बजेभित्र</b> राख्नुहोस्।",
  putBy:tm=>`त्यो दिन <b>${tm}</b> भित्र संकलन स्थलमा राख्नुहोस्।`,
  putToday:tm=>`आज बिहान <b>${tm}</b> भित्र संकलन स्थलमा राख्नुहोस्।`,
  putTonight:tm=>`आज राति तयार गर्नुहोस् – भोलि बिहान <b>${tm}</b> भित्र राख्नुहोस्।`,
@@ -551,7 +561,7 @@ ne:{
  noNext:"आउँदो ३ हप्तामा संकलन छैन।",beyond:d=>`सिटीले ${d} सम्मका मिति प्रकाशित गरेको छ। नयाँ क्यालेन्डर आएपछि मिति थपिन्छ।`,
  welcomeH:"तपाईं कुन टाउनमा बस्नुहुन्छ?",welcomeP:"एकपटक आफ्नो टाउन छान्नुहोस्। हामी फोहोर फाल्ने दिन देखाउँछौं र यो फोनमा सम्झिन्छौं।",
  specialH:"तपाईंको क्षेत्रको संकलन दिन फरक छ",specialP:(o,t)=>`यो व्यस्त क्षेत्रमा संकलन फरक हुन्छ। ${o} लाई सोध्नुहोस्: ${t}।`,call:"फोन गर्नुहोस्",
- remP:h=>`संकलनको अघिल्लो दिन ${h} मा सम्झाउँछौं।`,remPm:h=>`संकलनकै दिन ${h} मा सम्झाउँछौं।`,
+ remP:h=>`संकलनको अघिल्लो दिन ${h} मा सम्झाउँछौं।`,remNight:h=>`संकलनकै दिन ${h} मा सम्झाउँछौं, राति फोहोर राख्नुअघि।`,eveSame:"संकलनकै दिन बेलुका",remPm:h=>`संकलनकै दिन ${h} मा सम्झाउँछौं।`,
  remind:"रिमाइन्डर राख्नुहोस्",remindOff:"रिमाइन्डर बन्द गर्नुहोस्",remindAt:"समय",eve:"अघिल्लो बेलुका",morn:"त्यही दिन बिहान",on:"सक्रिय",off:"बन्द",
  pOn:"रिमाइन्डर सक्रिय भयो। परीक्षण सूचना आउँदैछ।",pOff:"रिमाइन्डर बन्द भयो। तपाईंको रिमाइन्डर डाटा मेटाइयो।",pUpd:"रिमाइन्डर अपडेट भयो।",pTime:h=>`रिमाइन्डर समय ${h} मा बदलियो।`,
  pBlocked:"यो साइटको सूचना (notification) रोकिएको छ। तल “सूचना कसरी खोल्ने” हेरेर फेरि प्रयास गर्नुहोस्।",
@@ -566,6 +576,12 @@ ne:{
  hol:"सार्वजनिक बिदामा पनि संकलन हुन्छ। जनवरी १–३ संकलन हुँदैन; डिसेम्बर ३१ मा जल्ने फोहोर मात्र।",
  holJan:"जनवरीमा, महिनामा एक-दुई पटक उठ्ने फोहोरको दिन जनवरी १–३ मा पर्यो भने एक हप्ता पछि सर्छ।",
  shinjukuHol:"डिसेम्बर ३१ – जनवरी ३ संकलन हुँदैन।",
+ fukHol:"डिसेम्बर ३१ – जनवरी ३ संकलन हुँदैन। टाइफुन आउँदा वा हिउँ पर्दा संकलन रोकिन सक्छ।",
+ fukNight:"फुकुओकामा राति फोहोर उठाइन्छ: संकलनकै दिन अँध्यारो भएपछि (घाम अस्ताएपछि) र रातको १२ बजेभन्दा अघि राख्नुहोस्। घर भएकाले घरअगाडि राख्ने; अपार्टमेन्टमा भवनको संकलन स्थल प्रयोग गर्ने।",
+ fukPla:d=>`${d} देखि प्लास्टिकको छुट्टै साप्ताहिक दिन हुन्छ। त्यसअघि प्लास्टिक जल्ने फोहोरको झोलामै जान्छ।`,
+ fukNoPla:"सिटीको प्लास्टिक सूचीमा तपाईंको क्षेत्र अझै देखिँदैन। सिटीको प्लास्टिक दिन खोज हेर्नुहोस् वा वार्ड कार्यालयमा सोध्नुहोस्।",
+ fukPlaSearch:"प्लास्टिक दिन खोज (जापानी)",fukAlley:"साँघुरा गल्लीका केही क्षेत्र ठेगाना अनुसार सूचीमा छैनन्। वार्ड कार्यालय (区役所 生活環境課) मा सोध्नुहोस्।",
+ srcPla:"प्लास्टिक दिन:",fromD:d=>`${d} देखि`,searchFuk:"टाउनको नाम जापानीमा लेख्नुहोस् (रेसिडेन्स कार्डमा जस्तै), जस्तै 天神 वा 姪の浜",
  shareMsg:(a,c,n)=>`🗑 ${a} (${c}) को फोहोर फाल्ने दिन – नेपाली र अंग्रेजीमा।${n?` अर्को: ${n}।`:""} अघिल्लो बेलुका फोनमा रिमाइन्डर पाउनुहोस्:`,
  changed:(a,b)=>`तपाईंले खोलेको लिंकबाट ${a} देखाइएको छ।${b?` पहिलेको क्षेत्र: ${b}।`:""}`,undo:"पहिलेकै राख्नुहोस्",
  every:"हरेक",and:" र ",nth:["","पहिलो","दोस्रो","तेस्रो","चौथो","पाँचौं"],ofMonth:"(महिनाको)",offJF:"जनवरी–फेब्रुअरी बाहेक",
@@ -582,7 +598,7 @@ ne:{
  errData:"फोहोर डाटा लोड हुन सकेन। इन्टरनेट जाँचेर पेज रिलोड गर्नुहोस्।",reload:"रिलोड",
  f1:"फोन रिमाइन्डर",f1s:"संकलनको अघिल्लो बेलुका।",f2:"क्षेत्र अनुसार तालिका",f2s:"तपाईंको सिटीको आधिकारिक क्यालेन्डरबाट।",f3:"नेपाली र English",f3s:"झोलामा लेखिने जापानी नामसहित।",f4:"सफा समुदाय",f4s:"सानो कदम, ठूलो फरक!",
  foot1:"JapanMates सिटीको आधिकारिक सेवा होइन। सधैं आफ्नो संकलन स्थलको सूचना पालना गर्नुहोस्। निगातामा बनाइएको।",
- times:{"08:00":"बिहान ८:००","08:30":"बिहान ८:३०","12:00":"दिउँसो १२:००"},
+ times:{"08:00":"बिहान ८:००","08:30":"बिहान ८:३०","12:00":"दिउँसो १२:००","night":"अँध्यारो भएपछि, रातको १२ बजेभित्र"},
  days:["आइतबार","सोमबार","मंगलबार","बुधबार","बिहीबार","शुक्रबार","शनिबार"],dshort:["आइत","सोम","मंगल","बुध","बिही","शुक्र","शनि"],months:["जनवरी","फेब्रुअरी","मार्च","अप्रिल","मे","जुन","जुलाई","अगस्ट","सेप्टेम्बर","अक्टोबर","नोभेम्बर","डिसेम्बर"],
  nav:[["./","🏠","गृहपृष्ठ"],["garbage.html","🗑️","फोहोर फाल्ने दिन"],["deadlines.html","⏰","मेरा अन्तिम मिति"],["visa.html","🪪","भिसा नवीकरण"],["spouse.html","💍","श्रीमान/श्रीमती भिसा"],["checklists.html","✅","जीवन चेकलिस्ट"],["letter.html","✉️","चिठी बुझाउने"],["rate.html","💱","येन → रुपैयाँ दर"],["guides.html","📚","सबै गाइड"],["about.html","ℹ️","हाम्रोबारे र मद्दत"]]
 }};
@@ -612,7 +628,7 @@ const GUIDE={
  bulky:{en:["Furniture, bicycles, heaters, microwaves and other large items.","Book first, buy a 粗大ごみ処理券 sticker, then put it out on the given day.","Take out batteries; if you can't, say so when you book."],
         ne:["फर्निचर, साइकल, हिटर, माइक्रोवेभ र अन्य ठूला सामान।","पहिले बुकिङ गर्नुहोस्, 粗大ごみ処理券 स्टिकर किन्नुहोस्, अनि दिइएको दिनमा राख्नुहोस्।","ब्याट्री निकाल्नुहोस्; नसक्ने भए बुकिङ गर्दा भन्नुहोस्।"]}
 };
-const ICON={burnable:"flame",burn:"flame",nonburnable:"cup",metal:"cup",plastic:"tub",pet:"bottle",paper:"paper",glass:"glass",cans:"can",special5:"battery",branches:"leaf",res:"recycle",bulky:"sofa"};
+const ICON={burnable:"flame",burn:"flame",nonburnable:"cup",nonburn:"cup",metal:"cup",bottle:"bottle",plastic:"tub",pet:"bottle",paper:"paper",glass:"glass",cans:"can",special5:"battery",branches:"leaf",res:"recycle",bulky:"sofa"};
 // Romaji only where checked by hand (Niigata's town list is Japanese only)
 const RO={"minami|大通西":"Ōdōri Nishi","minami|大通1丁目～2丁目":"Ōdōri 1–2","minami|大通黄金1丁目～7丁目":"Ōdōri Kogane 1–7","minami|大通南1丁目～6丁目":"Ōdōri Minami 1–6"};
 
@@ -654,6 +670,7 @@ function idsFor(k,s){
   if(c.validUntil&&k>c.validUntil) return null;
   if(c.type==="dated") return c.schedule[k]||[];
   if(c.type==="cal") return calIds(c.calendars[t.cal],k,c.categories);
+  if(c.type==="wk") return wkIds(c,t,k);
   const d=new Date(k+"T00:00:00Z"),wd=d.getUTCDay(),md=k.slice(5);
   if(c.noCollection&&c.noCollection.includes(md)) return [];
   const out=[];
@@ -661,6 +678,13 @@ function idsFor(k,s){
   if(t.burn.includes(wd)) out.push("burn");
   if(t.metal.wd===wd&&t.metal.nth.includes(Math.ceil(d.getUTCDate()/7))) out.push("metal");
   return out;
+}
+// Fukuoka City ("wk"): each town points to a day pattern (every weekday / nth weekday of the month).
+// Nothing on the noCollection days (31 Dec – 3 Jan); a category with "from" starts on that date (plastic: 1 Feb 2027).
+function wkIds(c,t,k){
+  if(c.noCollection&&c.noCollection.includes(k.slice(5))) return [];
+  const d=new Date(k+"T00:00:00Z"),wd=d.getUTCDay(),dd=d.getUTCDate(),p=c.patterns[t.p];
+  return c.categories.filter(cg=>(!cg.from||k>=cg.from)&&p[cg.id]&&hit(p[cg.id],wd,dd)).map(cg=>cg.id);
 }
 // Niigata City: 1–3 Jan no collection; 31 Dec burnable only; in January the six monthly items move
 // one week later when one of them falls on 1–3 Jan (only calendars whose page says so).
@@ -678,7 +702,7 @@ function calIds(cal,k,cats){
     if(hit(r,wd,dd))out.push(cg.id)}
   return out;
 }
-function putTime(){const c=city(),tw=town();return c&&c.type==="cal"&&tw?c.calendars[tw.cal].put:"08:00"}
+function putTime(){const c=city(),tw=town();return c&&c.night?"night":c&&c.type==="cal"&&tw?c.calendars[tw.cal].put:"08:00"}
 function nextFrom(k0){for(let k=k0;k<=k0+24;k++){const x=idsFor(iso(k));if(x===null)return {k,ids:null};if(x.length)return {k,ids:x}}return null}
 
 // ---------- Display helpers ----------
@@ -686,13 +710,16 @@ const other=()=>lang==="ne"?"en":"ne";
 function gi(id,c,small){const cg=id==="bulky"?{color:"#8A5A3C"}:catOf(c,id)||{};return `<span class="gi${small?" sm":""}" style="background:${cg.color||"#187A4F"}" aria-hidden="true"><svg><use href="#g-${ICON[id]||"recycle"}"/></svg></span>`}
 function catHtml(id,c,small){const cg=catOf(c,id);return `<div class="${small?"row":"cat"}">${gi(id,c,small)}<div class="t"><b>${esc(cg[lang])}</b><small>${esc(cg[other()])} · <span lang="ja">${esc(cg.ja)}</span></small></div></div>`}
 function placeName(c,tw){const ro=RO[`${tw.w}|${tw.ja}`]||tw.ro;const ja=tw.ja.replace(/（.*$/,"");return {ja,ro:ro&&ro!==ja?ro:"",full:tw.ja}}
+function dayFmt(k){const t=T[lang],m=t.months[+k.slice(5,7)-1],d=+k.slice(8);return lang==="ne"?`${m} ${d}, ${k.slice(0,4)}`:`${d} ${m} ${k.slice(0,4)}`}
 function areaLabel(c,tw){const p=placeName(c,tw);return p.ro?`${p.ja} (${p.ro})`:p.ja}
-function cityLine(c,tw){if(c.type==="cal"){const w=c.wards.find(x=>x.id===tw.w);return `${c.name.en.replace(/,.*$/,"")}${w?` ${lang==="ne"?w.ne:w.en}`:""} (${c.name.ja}${w?w.ja:""})`}return `${c.name[lang]} (${c.name.ja})`}
+function cityLine(c,tw){if(c.wards){const w=c.wards.find(x=>x.id===tw.w);return `${c.name.en.replace(/,.*$/,"")}${w?` ${lang==="ne"?w.ne:w.en}`:""} (${c.name.ja}${w?w.ja:""})`}return `${c.name[lang]} (${c.name.ja})`}
 function ruleText(c,tw,cg){
   const t=T[lang];
   if(c.type==="dated") return cg.rule_text?cg.rule_text[lang]:"";
+  const rt=r=>r.c.map(cl=>cl.n?`${cl.n.map(n=>t.nth[n]).join(t.and)} ${t.dshort[cl.d[0]]} ${t.ofMonth}`:`${t.every} ${cl.d.map(w=>t.dshort[w]).join(t.and)}`).join(" / ");
   if(c.type==="cal"){const r=c.calendars[tw.cal].r[cg.id];
-    return r.c.map(cl=>cl.n?`${cl.n.map(n=>t.nth[n]).join(t.and)} ${t.dshort[cl.d[0]]} ${t.ofMonth}`:`${t.every} ${cl.d.map(w=>t.dshort[w]).join(t.and)}`).join(" / ")+(r.off?` (${t.offJF})`:"");}
+    return rt(r)+(r.off?` (${t.offJF})`:"");}
+  if(c.type==="wk"){const r=c.patterns[tw.p][cg.id];return r?rt(r)+(cg.from?` (${t.fromD(dayFmt(cg.from))})`:""):"";}
   if(cg.id==="metal") return `${tw.metal.nth.map(n=>t.nth[n]).join(t.and)} ${t.dshort[tw.metal.wd]} ${t.ofMonth}`;
   return `${t.every} ${(cg.id==="res"?tw.res:tw.burn).map(w=>t.dshort[w]).join(t.and)}`;
 }
@@ -733,11 +760,12 @@ function render(){
     const o=c.offices[tw.office];
     $("nextBody").innerHTML=`<p class="lead"><b>${esc(t.specialH)}</b><br>${esc(t.specialP(lang==="ne"?o.ja:o.en,o.tel))}</p><div class="acts"><a class="btn pri" href="tel:${o.tel.replace(/-/g,"")}">📞 ${esc(t.call)} ${esc(o.tel)}</a></div>`;
   }else{
-    const pt=putTime(),tm=t.times[pt]||pt,now=jpNow(),mins=now.getUTCHours()*60+now.getUTCMinutes(),cut=+pt.slice(0,2)*60+ +pt.slice(3);
+    // Night collection (Fukuoka): today's garbage goes out after dark, so "today" lasts until midnight
+    const night=!!c.night,pt=putTime(),tm=t.times[pt]||pt,now=jpNow(),mins=now.getUTCHours()*60+now.getUTCMinutes(),cut=night?24*60:+pt.slice(0,2)*60+ +pt.slice(3);
     const today=idsFor(iso(0));
     let nx,label,lead;
-    if(today&&today.length&&mins<cut){nx={k:0,ids:today};label=t.thisMorning;lead=t.putToday(tm)}
-    else{nx=nextFrom(1);if(nx&&nx.ids){label=nx.k===1?t.tomorrow:t.days[new Date(iso(nx.k)+"T00:00:00Z").getUTCDay()];lead=nx.k===1?t.putTonight(tm):t.putBy(tm)}}
+    if(today&&today.length&&mins<cut){nx={k:0,ids:today};label=night?t.tonight:t.thisMorning;lead=night?t.nightToday:t.putToday(tm)}
+    else{nx=nextFrom(1);if(nx&&nx.ids){label=nx.k===1?t.tomorrow:t.days[new Date(iso(nx.k)+"T00:00:00Z").getUTCDay()];lead=night?(nx.k===1?t.nightTmr:t.nightBy):nx.k===1?t.putTonight(tm):t.putBy(tm)}}
     if(nx&&nx.ids){
       const k=iso(nx.k);
       const dShow=nx.k<=1?ymdFmt(k,true):(lang==="ne"?`${T.ne.months[+k.slice(5,7)-1]} ${+k.slice(8)}, ${k.slice(0,4)}`:`${+k.slice(8)} ${T.en.months[+k.slice(5,7)-1]} ${k.slice(0,4)}`);
@@ -753,8 +781,9 @@ function render(){
   }
   if(ok){renderReminder();renderSchedule(c,tw);renderGuide(c,tw)}
   // Source line
-  if(ok){const srcUrl=c.type==="cal"?c.calendars[tw.cal].url:c.source,srcName=c.type==="cal"?`${c.name[lang]} – ${t.calNo} ${c.calendars[tw.cal].name}`:c.name[lang];
-    $("srcLine").innerHTML=`${esc(t.src)} <a href="${srcUrl}" target="_blank" rel="noopener">${esc(srcName)} – ${esc(t.official)}</a> (${esc(t.checked)} ${esc(c.lastChecked)}).${c.type==="cal"?` ${esc(t.srcRules)} <a href="${NIIGATA_RULES}" target="_blank" rel="noopener">新潟市 ごみ・資源の分け方・出し方</a>.`:""} ${lang==="ne"?"“मेरो नजिक” स्थान खोज":"“Near me” town lookup"}: <a href="https://www.gsi.go.jp/" target="_blank" rel="noopener">出典：国土地理院</a>.`;
+  if(ok){const wk=c.type==="wk"&&c.wards.find(x=>x.id===tw.w);
+    const srcUrl=c.type==="cal"?c.calendars[tw.cal].url:wk?wk.url:c.source,srcName=c.type==="cal"?`${c.name[lang]} – ${t.calNo} ${c.calendars[tw.cal].name}`:wk?`${c.name[lang]} – ${lang==="ne"?wk.ne:wk.en} (${c.name.ja}${wk.ja})`:c.name[lang];
+    $("srcLine").innerHTML=`${esc(t.src)} <a href="${srcUrl}" target="_blank" rel="noopener">${esc(srcName)} – ${esc(t.official)}</a> (${esc(t.checked)} ${esc(c.lastChecked)}).${c.type==="cal"?` ${esc(t.srcRules)} <a href="${NIIGATA_RULES}" target="_blank" rel="noopener">新潟市 ごみ・資源の分け方・出し方</a>.`:""}${c.plasticSearch?` ${esc(t.srcPla)} <a href="${c.plasticSearch}" target="_blank" rel="noopener">福岡市 プラスチック持ち出し日検索</a>.`:""} ${lang==="ne"?"“मेरो नजिक” स्थान खोज":"“Near me” town lookup"}: <a href="https://www.gsi.go.jp/" target="_blank" rel="noopener">出典：国土地理院</a>.`;
   }else $("srcLine").innerHTML="";
   if(!$("sheet").hidden) renderPicker();
 }
@@ -768,7 +797,7 @@ function renderSchedule(c,tw){
   if(last)h+=`<li><div class="d"></div><div class="c none">${esc(t.beyond(c.validUntil))}</div></li>`;
   $("days").innerHTML=h;
   $("moreBtn").textContent=span>14?t.less:t.more;
-  $("holNote").textContent=c.type==="cal"?t.hol+(c.calendars[tw.cal].jan?" "+t.holJan:""):(c.noCollection?t.shinjukuHol:"");
+  $("holNote").textContent=c.type==="cal"?t.hol+(c.calendars[tw.cal].jan?" "+t.holJan:""):c.type==="wk"?t.fukHol:(c.noCollection?t.shinjukuHol:"");
 }
 
 function renderGuide(c,tw){
@@ -787,7 +816,12 @@ function renderGuide(c,tw){
   if(c.type==="cal"){const w=c.wards.find(x=>x.id===tw.w);
     if(tw.multi)n+=`<p><b>⚠️ ${esc(t.multi)}</b> <a href="${c.emap}" target="_blank" rel="noopener">${esc(t.emap)} ↗</a>${w&&w.tel?` · 📞 ${esc(w.tel)}`:""}</p>`;
     if(tw.chk)n+=`<p>${esc(t.chk)}</p>`;}
-  if(c.guideNe)n+=`<p><a href="${c.guideNe}" target="_blank" rel="noopener">${esc(t.guideNe)} ↗</a> · <a href="${c.guideEn}" target="_blank" rel="noopener">${esc(t.guideEn)} ↗</a></p>`;
+  if(c.type==="wk"){const pl=catOf(c,"plastic");
+    n+=`<p><b>🌙 ${esc(t.fukNight)}</b></p>`;
+    if(tw.nopl)n+=`<p>⚠️ ${esc(t.fukNoPla)} <a href="${c.plasticSearch}" target="_blank" rel="noopener">${esc(t.fukPlaSearch)} ↗</a></p>`;
+    else if(pl&&pl.from&&iso(0)<pl.from)n+=`<p>♻️ ${esc(t.fukPla(dayFmt(pl.from)))}</p>`;
+    n+=`<p>${esc(t.fukAlley)}</p>`;}
+  if(c.guideNe||c.guideEn)n+=`<p>${[c.guideNe&&`<a href="${c.guideNe}" target="_blank" rel="noopener">${esc(t.guideNe)} ↗</a>`,c.guideEn&&`<a href="${c.guideEn}" target="_blank" rel="noopener">${esc(t.guideEn)} ↗</a>`].filter(Boolean).join(" · ")}</p>`;
   $("notes").innerHTML=n;$("notes").hidden=!n;
 }
 
@@ -820,14 +854,14 @@ function renderPicker(){
     body=`<p class="hint">${esc(t.otherP)}</p><ul class="links">${A.links.map(l=>`<li><a href="${l.url}" target="_blank" rel="noopener">${esc(l[lang])} ↗</a></li>`).join("")}</ul>`;
   }else if(pickCity){
     const c=A.cities.find(x=>x.id===pickCity),q=norm(query);
-    if(c.type==="cal"){
-      const W=Object.fromEntries(c.wards.map(w=>[w.id,w]));
-      const list=c.towns.map((tw,i)=>({tw,i})).filter(({tw})=>(!pickWard||tw.w===pickWard)&&(!q||norm(tw.ja).includes(q)||norm(c.calendars[tw.cal].name)===q||norm(tw.area||"").includes(q)||norm(RO[`${tw.w}|${tw.ja}`]||"").includes(q)));
+    if(c.wards){
+      const W=Object.fromEntries(c.wards.map(w=>[w.id,w])),isCal=c.type==="cal",ph=isCal?t.searchNig:t.searchFuk;
+      const list=c.towns.map((tw,i)=>({tw,i})).filter(({tw})=>(!pickWard||tw.w===pickWard)&&(!q||norm(tw.ja).includes(q)||(isCal&&norm(c.calendars[tw.cal].name)===q)||norm(tw.area||"").includes(q)||norm(RO[`${tw.w}|${tw.ja}`]||"").includes(q)));
       const shown=list.slice(0,150);
       body=`<div class="wards" id="wards"><button data-w="" aria-pressed="${!pickWard}">${esc(t.wardAll)}</button>${c.wards.map(w=>`<button data-w="${w.id}" aria-pressed="${pickWard===w.id}">${esc(lang==="ne"?w.ne:w.en)} <span lang="ja">${w.ja}</span></button>`).join("")}</div>
-      <input class="search" id="q" type="search" placeholder="${esc(t.searchNig)}" aria-label="${esc(t.searchNig)}" value="${esc(query)}" autocomplete="off" lang="ja">
-      <ul class="towns">${shown.length?shown.map(({tw,i})=>{const cl=c.calendars[tw.cal],w=W[tw.w],ro=RO[`${tw.w}|${tw.ja}`];
-        return `<li><button data-i="${i}"><b lang="ja">${esc(tw.ja)}</b>${ro?` (${esc(ro)})`:""}<small>${esc(lang==="ne"?w.ne:w.en)}${tw.area?" · "+esc(tw.area):""} · ${esc(t.calNo)} ${esc(cl.name)} · ${esc(t.times[cl.put]||cl.put)}${tw.multi?` · ⚠️ ${esc(t.several)}`:""}${tw.note?`<br>${esc(tw.note)}`:""}</small></button></li>`}).join(""):`<li class="emp">${esc(t.noMatch)}</li>`}</ul>
+      <input class="search" id="q" type="search" placeholder="${esc(ph)}" aria-label="${esc(ph)}" value="${esc(query)}" autocomplete="off" lang="ja">
+      <ul class="towns">${shown.length?shown.map(({tw,i})=>{const cl=isCal&&c.calendars[tw.cal],w=W[tw.w],ro=RO[`${tw.w}|${tw.ja}`];
+        return `<li><button data-i="${i}"><b lang="ja">${esc(tw.ja)}</b>${ro?` (${esc(ro)})`:""}<small>${esc(lang==="ne"?w.ne:w.en)}${tw.area?" · "+esc(tw.area):""}${cl?` · ${esc(t.calNo)} ${esc(cl.name)} · ${esc(t.times[cl.put]||cl.put)}`:""}${tw.multi?` · ⚠️ ${esc(t.several)}`:""}${tw.note?`<br><span lang="ja">${esc(tw.note)}</span>`:""}</small></button></li>`}).join(""):`<li class="emp">${esc(t.noMatch)}</li>`}</ul>
       ${list.length>shown.length?`<p class="hint">${esc(t.more2(list.length-shown.length))}</p>`:""}
       ${c.gap&&(!pickWard||pickWard===c.gap.w)?`<p class="hint">⚠️ ${esc(c.gap[lang])} <a href="${W[c.gap.w].url}" target="_blank" rel="noopener">${W[c.gap.w].ja} ↗</a></p>`:""}
       <p class="hint">${esc(t.notCovered)} ${c.wards.filter(w=>!pickWard||w.id===pickWard).map(w=>`<a href="${w.url}" target="_blank" rel="noopener">${w.ja} ↗</a>`).join(" · ")}</p>`;
@@ -851,7 +885,8 @@ function renderPicker(){
 
 // ---------- Near me: phone location → town (GSI reverse geocoder) → our town list ----------
 // GSI = 国土地理院 (Geospatial Information Authority of Japan). Returns the municipality code and the town (町丁目) name.
-const MUNI={"15101":["niigata","kita"],"15102":["niigata","higashi"],"15103":["niigata","chuo"],"15104":["niigata","konan"],"15105":["niigata","akiha"],"15106":["niigata","minami"],"15107":["niigata","nishi"],"15108":["niigata","nishikan"],"13104":["shinjuku",null]};
+const MUNI={"15101":["niigata","kita"],"15102":["niigata","higashi"],"15103":["niigata","chuo"],"15104":["niigata","konan"],"15105":["niigata","akiha"],"15106":["niigata","minami"],"15107":["niigata","nishi"],"15108":["niigata","nishikan"],"13104":["shinjuku",null],
+  "40131":["fukuoka","higashi"],"40132":["fukuoka","hakata"],"40133":["fukuoka","chuo"],"40134":["fukuoka","minami"],"40135":["fukuoka","nishi"],"40136":["fukuoka","jonan"],"40137":["fukuoka","sawara"]};
 function kanjiNum(s){const D={"〇":0,"一":1,"二":2,"三":3,"四":4,"五":5,"六":6,"七":7,"八":8,"九":9};
   return s.replace(/[一二三四五六七八九十〇]+/g,m=>{if(!/十/.test(m))return m.split("").map(c=>D[c]).join("");const [a,b]=m.split("十");return String((a?D[a]:1)*10+(b?D[b]:0))})}
 const nz=s=>kanjiNum(String(s).normalize("NFKC").replace(/（.*$|\(.*$/,"").replace(/\s/g,""));
@@ -898,16 +933,16 @@ function fold(line){const enc=new TextEncoder();let out=[],cur="";for(const ch o
 function downloadIcs(){
   const c=city(),tw=town();if(!c||!tw)return;
   const stamp=new Date().toISOString().replace(/[-:]/g,"").slice(0,15)+"Z",e2=s=>String(s).replace(/\\/g,"\\\\").replace(/;/g,"\\;").replace(/,/g,"\\,").replace(/\n/g,"\\n");
-  const area=`${areaLabel(c,tw)}, ${c.name.en} (${c.name.ja})`,src=c.type==="cal"?c.calendars[tw.cal].url:c.source,pt=putTime(),h=remindHour();
+  const area=`${areaLabel(c,tw)}, ${c.name.en} (${c.name.ja})`,src=c.type==="cal"?c.calendars[tw.cal].url:c.type==="wk"?c.wards.find(x=>x.id===tw.w).url:c.source,pt=putTime(),h=remindHour();
   // Alarm at the chosen reminder time: evening → the day before; morning → the same day
-  const trig=h>=12?`-PT${24-h}H`:`PT${h}H`;
+  const trig=h>=12&&!c.night?`-PT${24-h}H`:`PT${h}H`;   // night collection (Fukuoka): the alarm is on the day itself
   const L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//JapanMates//Garbage//EN","CALSCALE:GREGORIAN","METHOD:PUBLISH",`X-WR-CALNAME:${e2("JapanMates – Garbage "+areaLabel(c,tw))}`,"X-WR-TIMEZONE:Asia/Tokyo"];
   let n=0;
   for(let i=0;i<220;i++){
     const k=iso(i),x=idsFor(k);if(x===null)break;if(!x.length)continue;n++;
     const ymd=k.replace(/-/g,""),nd=new Date(k+"T00:00:00Z");nd.setUTCDate(nd.getUTCDate()+1);
     const sum="🗑 "+x.map(id=>catOf(c,id).en).join(" + ");
-    const desc=x.map(id=>{const cg=catOf(c,id);return `${cg.en} / ${cg.ne} / ${cg.ja}`}).join("\n")+`\n\nPut out by ${T.en.times[pt]||pt} / ${T.ne.times[pt]||pt} भित्र.\nArea: ${area}\nOfficial calendar: ${src}\nFrom JapanMates – always follow your collection point's notices.`;
+    const desc=x.map(id=>{const cg=catOf(c,id);return `${cg.en} / ${cg.ne} / ${cg.ja}`}).join("\n")+`\n\n${pt==="night"?`Put out ${T.en.times.night} / ${T.ne.times.night} राख्नुहोस्।`:`Put out by ${T.en.times[pt]||pt} / ${T.ne.times[pt]||pt} भित्र.`}\nArea: ${area}\nOfficial calendar: ${src}\nFrom JapanMates – always follow your collection point's notices.`;
     L.push("BEGIN:VEVENT",`UID:${c.id}-${sel.t}-${ymd}@sathijapan.com`,`DTSTAMP:${stamp}`,`DTSTART;VALUE=DATE:${ymd}`,`DTEND;VALUE=DATE:${nd.toISOString().slice(0,10).replace(/-/g,"")}`,
       `SUMMARY:${e2(sum)}`,`DESCRIPTION:${e2(desc)}`,`LOCATION:${e2(area)}`,"TRANSP:TRANSPARENT",
       "BEGIN:VALARM","ACTION:DISPLAY",`TRIGGER:${trig}`,`DESCRIPTION:${e2(sum)}`,"END:VALARM","END:VEVENT");
@@ -931,12 +966,13 @@ const hh=h=>lang==="ne"?(h<12?`बिहान ${h}:00`:`बेलुका ${h-
 function pstatus(k,err,extra){const p=$("pushStatus");p.textContent=k?(typeof T[lang][k]==="function"?T[lang][k](extra):T[lang][k]):"";p.className="pstatus"+(err?" err":"");if(err&&k==="pBlocked")$("helpBox").open=true}
 function renderReminder(){
   const t=T[lang],h=remindHour(),on=remindOn();
-  $("remP").textContent=h<12?t.remPm(hh(h)):t.remP(hh(h));
+  const night=city()&&city().night;
+  $("remP").textContent=h<12?t.remPm(hh(h)):night?t.remNight(hh(h)):t.remP(hh(h));
   $("remind").innerHTML=`<svg aria-hidden="true"><use href="#i-bell"/></svg>${esc(on?t.remindOff:t.remind)}`;
   $("remind").className=on?"btn out":"btn pri";
   $("remState").textContent=on?`● ${t.on}`:t.off;$("remState").className="state"+(on?" on":"");
   const opt=x=>`<option value="${x}"${x===h?" selected":""}>${hh(x)}</option>`;
-  $("hour").innerHTML=`<optgroup label="${esc(t.eve)}">${[18,19,20,21,22].map(opt).join("")}</optgroup><optgroup label="${esc(t.morn)}">${[6,7].map(opt).join("")}</optgroup>`;
+  $("hour").innerHTML=`<optgroup label="${esc(night?t.eveSame:t.eve)}">${[18,19,20,21,22].map(opt).join("")}</optgroup><optgroup label="${esc(t.morn)}">${[6,7].map(opt).join("")}</optgroup>`;
 }
 if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(()=>{});
 function keyBytes(b){const p="=".repeat((4-b.length%4)%4),s=atob((b+p).replace(/-/g,"+").replace(/_/g,"/"));return Uint8Array.from(s,c=>c.charCodeAt(0))}
