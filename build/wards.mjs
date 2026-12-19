@@ -44,6 +44,10 @@ const L = {
     nopl: "The city's plastic list doesn't show these areas yet. Check the plastic day search or ask your ward office.",
     plaSearch: "Plastic day search (Japanese)",
     bulkyH: "Large items", bulkyLink: "Book online",
+    notOfficial: "Not official information. Rules can change, so check with your city office.",
+    hubIntro: (c, n) => `${c} has ${n} wards. Pick yours to see the collection days for every town.`,
+    wardsH: "Wards", townsN: (n) => `${n} towns`, cityTitle: (c) => `${c} garbage days by ward and town`, cityH1: (c) => `Garbage days in ${c}`,
+    cityDesc: (c, n, w) => `${c}: garbage collection days for all ${n} towns in ${w} wards, in English and Nepali, from the city's official calendars. Valid until 31 March 2027.`,
     otherH: "Other areas", from: "from",
     calendarLink: "garbage.html", desc: (w, c, n) => `${w}, ${c}: collection days for burnable, recyclable and other garbage in all ${n} towns, in English and Nepali. Valid until 31 March 2027.`,
   },
@@ -75,6 +79,10 @@ const L = {
     nopl: "सिटीको प्लास्टिक सूचीमा यी क्षेत्र अझै देखिँदैनन्। प्लास्टिक दिन खोज हेर्नुहोस् वा वार्ड कार्यालयमा सोध्नुहोस्।",
     plaSearch: "प्लास्टिक दिन खोज (जापानी)",
     bulkyH: "ठूला सामान", bulkyLink: "अनलाइन बुकिङ",
+    notOfficial: "यो आधिकारिक जानकारी होइन। नियम बदलिन सक्छन्, त्यसैले आफ्नो सिटी कार्यालयमा जाँच्नुहोस्।",
+    hubIntro: (c, n) => `${c} मा ${n} वटा वार्ड छन्। हरेक टाउनको फोहोर उठाउने दिन हेर्न आफ्नो वार्ड छान्नुहोस्।`,
+    wardsH: "वार्डहरू", townsN: (n) => `${n} टाउन`, cityTitle: (c) => `${c} – वार्ड र टाउन अनुसार फोहोर फाल्ने दिन`, cityH1: (c) => `${c} – फोहोर फाल्ने दिन`,
+    cityDesc: (c, n, w) => `${c}: ${w} वटा वार्डका सबै ${n} टाउनको फोहोर उठाउने दिन, नेपाली र अंग्रेजीमा, सिटीको आधिकारिक क्यालेन्डरबाट। २०२७ मार्च ३१ सम्म मान्य।`,
     otherH: "अरू क्षेत्र", from: "देखि",
     calendarLink: "ne-garbage.html", desc: (w, c, n) => `${c} ${w}: सबै ${n} टाउनको जल्ने, पुन: प्रयोग हुने र अरू फोहोर उठाउने दिन, नेपाली र अंग्रेजीमा। २०२७ मार्च ३१ सम्म मान्य।`,
   },
@@ -104,13 +112,14 @@ export function wardPages(A) {
       const towns = c.towns.map((t, i) => [t, i]).filter(([t]) => t.w === w.id);
       if (towns.length) pages.push({ file: `garbage-${c.id}-${w.id}.html`, city: c, ward: w, towns });
     }
+    if (c.wards && c.wards.length) pages.push({ file: `garbage-${c.id}.html`, city: c, ward: null, hub: true, towns: c.towns.map((t, i) => [t, i]) });
   }
   return pages;
 }
 
 function cityLabel(c, lang) { return c.id === "shinjuku" ? (lang === "ne" ? "टोकियो" : "Tokyo") : c.name[lang]; }
-function wardLabel(pg, lang) { return pg.ward ? pg.ward[lang] : (lang === "ne" ? "सिन्जुकु" : "Shinjuku"); }
-function jaLabel(pg) { return pg.ward ? pg.city.name.ja + pg.ward.ja : pg.city.name.ja; }
+function wardLabel(pg, lang) { return pg.hub ? (lang === "ne" ? "सबै वार्ड" : "All wards") : pg.ward ? pg.ward[lang] : (lang === "ne" ? "सिन्जुकु" : "Shinjuku"); }
+function jaLabel(pg) { return pg.ward && !pg.hub ? pg.city.name.ja + pg.ward.ja : pg.city.name.ja; }
 
 export function wardHtml(A, pg, lang, all) {
   const t = L[lang], c = pg.city, M = t.months, SITE = "https://www.japanmates.com";
@@ -121,7 +130,11 @@ export function wardHtml(A, pg, lang, all) {
   const tl = (town) => `<span lang="ja">${esc(town.ja)}</span>${town.ro ? ` (${esc(town.ro)})` : ""}`;
   let put, sched = "", notes = [];
 
-  if (c.type === "cal") {
+  if (pg.hub) {
+    const ws = all.filter((p) => p.city === c && !p.hub);
+    put = t.hubIntro(c.name[lang], ws.length);
+    sched = `<ul class="wl">${ws.map((p) => `<li><a href="${lang === "ne" ? neName(p.file) : p.file}"><b>${esc(p.ward[lang])}</b> <span lang="ja">(${esc(p.ward.ja)})</span></a> · ${esc(t.townsN(new Set(p.towns.map(([x]) => x.ja)).size))}${p.ward.url ? ` · <a href="${esc(p.ward.url)}" target="_blank" rel="noopener">${esc(t.source)} ↗</a>` : ""}</li>`).join("")}</ul>`;
+  } else if (c.type === "cal") {
     const ids = [...new Set(pg.towns.map(([tw]) => tw.cal))].sort((a, b) => c.calendars[a].name.localeCompare(c.calendars[b].name, "ja", { numeric: true }));
     const times = [...new Set(ids.map((id) => c.calendars[id].put))].sort();
     put = (times.length > 1 ? t.putMany : t.put)(times.map((x) => t.times[x] || x).join(lang === "ne" ? " वा " : " or "));
@@ -160,10 +173,16 @@ export function wardHtml(A, pg, lang, all) {
   const how = c.categories.filter((cg) => cg.how).map((cg) => `<li><b>${esc(catName(cg, lang))}</b> <span lang="ja">(${esc(cg.ja)})</span>: ${esc(cg.how[lang])}</li>`).join("");
   const bulky = c.bulky ? `<section><h2>${esc(t.bulkyH)}</h2><p>${esc(c.bulky[lang])}${c.bulky.url ? ` <a href="${esc(c.bulky.url)}" target="_blank" rel="noopener">${esc(t.bulkyLink)} ↗</a>` : ""}</p></section>` : "";
   const others = A.cities.map((cc) => {
-    const ps = all.filter((p) => p.city === cc);
+    const ps = all.filter((p) => p.city === cc).sort((a, b) => (b.hub ? 1 : 0) - (a.hub ? 1 : 0));
     return `<p><b>${esc(cc.name[lang])}:</b> ${ps.map((p) => p === pg ? `<b>${esc(wardLabel(p, lang))}</b>` : `<a href="${lang === "ne" ? neName(p.file) : p.file}">${esc(wardLabel(p, lang))}</a>`).join(" · ")}</p>`;
   }).join("");
-  const desc = t.desc(W, C, pg.towns.length);
+  const desc = pg.hub ? t.cityDesc(c.name[lang], new Set(pg.towns.map(([x]) => x.ja)).size, all.filter((p) => p.city === c && !p.hub).length) : t.desc(W, C, new Set(pg.towns.map(([x]) => x.ja)).size);
+  const TITLE = pg.hub ? t.cityTitle(c.name[lang]) : t.title(W, C), H1 = pg.hub ? t.cityH1(c.name[lang]) : t.h1(W, C);
+  const INTRO = pg.hub ? put : t.intro(W, put);
+  const SCHED_H = pg.hub ? t.wardsH : t.schedH;
+  const ld = { "@context": "https://schema.org", "@type": "WebPage", name: H1, inLanguage: lang, url: `${SITE}/${self}`, dateModified: c.lastChecked,
+    isBasedOn: off, publisher: { "@type": "Organization", name: "JapanMates", url: SITE + "/" },
+    about: { "@type": "Place", name: jaLabel(pg), address: { "@type": "PostalAddress", addressCountry: "JP", addressLocality: jaLabel(pg) } } };
   const other = lang === "ne" ? pg.file : neName(pg.file);
 
   return `<!doctype html>
@@ -171,11 +190,12 @@ export function wardHtml(A, pg, lang, all) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>${esc(t.title(W, C))} (${esc(jaLabel(pg))}) | JapanMates${lang === "ne" ? " जापानमेट्स" : ""}</title>
+<title>${esc(TITLE)} (${esc(jaLabel(pg))}) | JapanMates${lang === "ne" ? " जापानमेट्स" : ""}</title>
 <meta name="description" content="${esc(desc)}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="JapanMates">
-<meta property="og:title" content="${esc(t.h1(W, C))}">
+<meta property="og:title" content="${esc(H1)}">
+<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${SITE}/${self}">
 <meta property="og:image" content="${SITE}/og.png">
@@ -212,6 +232,8 @@ li{margin:0 0 4px}
 .cal:first-of-type{border-top:0;padding-top:0}
 .tw{font-size:15px;margin:6px 0 0}
 .tw a{text-decoration:none}
+.wl{list-style:none;padding:0}
+.wl li{padding:8px 0;border-bottom:1px solid var(--sx-line)}
 .tbl{overflow-x:auto;margin:0 -6px}
 table{border-collapse:collapse;font-size:14px;min-width:640px;width:100%}
 th,td{border-bottom:1px solid var(--sx-line);padding:7px 6px;text-align:left;vertical-align:top}
@@ -223,14 +245,15 @@ tbody th a{text-decoration:none}
 <body>
 <header id="sxHead"></header>
 <main class="wrap" id="main">
-  <h1>${esc(t.h1(W, C))} <small lang="ja" class="muted" style="font-size:.5em;font-weight:600">${esc(jaLabel(pg))}</small></h1>
-  <p class="lead">${esc(t.intro(W, put))}</p>
+  <h1>${esc(H1)} <small lang="ja" class="muted" style="font-size:.5em;font-weight:600">${esc(jaLabel(pg))}</small></h1>
+  <p class="lead">${esc(INTRO)}</p>
   <p class="muted meta">${esc(t.updated)}: ${esc(t.date(c.lastChecked, M))} · ${esc(t.valid(t.date(c.validUntil, M)))} · <a href="${esc(off)}" target="_blank" rel="noopener">${esc(t.source)} ↗</a>${pg.ward && c.source !== off ? ` · <a href="${esc(c.source)}" target="_blank" rel="noopener">${esc(t.sourceCity)} ↗</a>` : ""}</p>
+  <p class="note">⚠️ ${esc(t.notOfficial)}</p>
   <p><a class="btn" href="${t.calendarLink}">🔔 ${esc(t.remind)}</a></p>
   <p class="muted">${esc(t.remindP)}</p>
 
   <section aria-labelledby="sH">
-    <h2 id="sH">${esc(t.schedH)}</h2>
+    <h2 id="sH">${esc(SCHED_H)}</h2>
     ${notes.map((n) => `<p class="note">${n}</p>`).join("")}
     ${sched}
   </section>
@@ -265,10 +288,10 @@ tbody th a{text-decoration:none}
 export function hubHtml(A, all, lang) {
   const t = L[lang];
   const rows = A.cities.map((cc) => {
-    const ps = all.filter((p) => p.city === cc);
-    return `<p><b>${esc(cc.name[lang])}:</b> ${ps.map((p) => `<a href="${lang === "ne" ? neName(p.file) : p.file}">${esc(wardLabel(p, lang))}</a>`).join(" · ")}</p>`;
+    const ps = all.filter((p) => p.city === cc).sort((a, b) => (b.hub ? 1 : 0) - (a.hub ? 1 : 0));
+    return `<p><b>${esc(cc.name[lang])}</b> <small>(${esc(t.updated)}: ${esc(t.date(cc.lastChecked, t.months))} · <a href="${esc(cc.source)}" target="_blank" rel="noopener">${esc(t.source)} ↗</a>)</small>: ${ps.map((p) => `<a href="${lang === "ne" ? neName(p.file) : p.file}">${esc(wardLabel(p, lang))}</a>`).join(" · ")}</p>`;
   }).join("");
   const h = lang === "ne" ? "वार्ड अनुसार फोहोर फाल्ने दिन" : "Garbage days by ward";
   const p = lang === "ne" ? "हरेक टाउनको दिन एकै पेजमा, सिटीको आधिकारिक पेजको लिंकसहित।" : "Every town's days on one page, with a link to the city's own page.";
-  return `<section class="card" style="margin-top:16px" id="byWard" aria-labelledby="byWardH"><div class="hd"><h2 id="byWardH">${h}</h2></div><p style="margin:-4px 0 12px;color:var(--muted);font-size:15.5px">${p}</p>${rows}</section>`;
+  return `<section class="card" style="margin-top:16px" id="byWard" aria-labelledby="byWardH"><div class="hd"><h2 id="byWardH">${h}</h2></div><p style="margin:-4px 0 12px;color:var(--muted);font-size:15.5px">${p}</p>${rows}<p style="margin:10px 0 0;color:var(--muted);font-size:15px">⚠️ ${esc(t.notOfficial)}</p></section>`;
 }
