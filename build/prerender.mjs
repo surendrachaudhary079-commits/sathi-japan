@@ -8,18 +8,13 @@ import fs from "node:fs";
 import path from "node:path";
 import { JSDOM, ResourceLoader, VirtualConsole } from "jsdom";
 import { loadAreas, wardPages, wardHtml, hubHtml } from "./wards.mjs";
+import { SITE, PAGES, neName, urlOf, finishHead, sitemapXml } from "./seo.mjs";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const OUT = path.join(ROOT, "dist");
-const SITE = "https://www.japanmates.com";
-const PAGES = ["index.html", "garbage.html", "guides.html", "visa.html", "spouse.html", "checklists.html",
-  "driving.html", "deadlines.html", "letter.html", "rate.html", "events.html", "translate.html",
-  "card.html", "about.html", "privacy.html"];
 const COPY = /\.(html|js|css|png|jpg|jpeg|webp|svg|ico|json|ics|txt|xml)$/i;
 const SKIP = new Set(["package.json", "package-lock.json", "vercel.json"]);
 
-const neName = (p) => (p === "index.html" ? "ne.html" : "ne-" + p);
-const urlOf = (file) => SITE + "/" + (file === "index.html" ? "" : file);
 
 // 1. Copy the site's own files (not README, SQL, build scripts or node_modules).
 fs.rmSync(OUT, { recursive: true, force: true });
@@ -58,13 +53,7 @@ async function render(page, lang, src = fs.readFileSync(path.join(ROOT, page), "
   await new Promise((r) => setTimeout(r, 800));
   const d = dom.window.document;
   d.documentElement.lang = lang;
-  const head = d.head;
-  head.querySelectorAll('link[rel="canonical"], link[rel="alternate"][hreflang]').forEach((e) => e.remove());
-  const add = (attrs) => { const l = d.createElement("link"); for (const k in attrs) l.setAttribute(k, attrs[k]); head.appendChild(l); };
-  add({ rel: "canonical", href: urlOf(lang === "ne" ? neName(page) : page) });
-  add({ rel: "alternate", hreflang: "en", href: urlOf(page) });
-  add({ rel: "alternate", hreflang: "ne", href: urlOf(neName(page)) });
-  add({ rel: "alternate", hreflang: "x-default", href: urlOf(page) });
+  const head = d.head;   // canonical, language links and share link are added at the end (build/seo.mjs)
   if (lang === "ne") {   // Nepali title and description from the page's own Nepali heading and first paragraph
     const h1 = d.querySelector("main h1, h1"), p = [...d.querySelectorAll("main p, p")].find((x) => x.textContent.trim().length > 40);
     const clean = (t) => t.replace(/\s+/g, " ").trim();
@@ -81,7 +70,7 @@ async function render(page, lang, src = fs.readFileSync(path.join(ROOT, page), "
   }
   const html = "<!DOCTYPE html>\n" + d.documentElement.outerHTML;
   dom.window.close();
-  return html;
+  return finishHead(html, { lang, en: urlOf(page), ne: urlOf(neName(page)) });
 }
 const words = (h) => h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<svg[\s\S]*?<\/svg>/g, " ").replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
 // One garbage page per ward, made from areas.js (see build/wards.mjs).
@@ -103,9 +92,7 @@ for (const w of WARDS) {
   }
 }
 
-// 3. Sitemap with both languages.
+// 3. Sitemap with both languages (build/seo.mjs).
 const today = new Date().toISOString().slice(0, 10);
-const alt = (p) => `<xhtml:link rel="alternate" hreflang="en" href="${urlOf(p)}"/><xhtml:link rel="alternate" hreflang="ne" href="${urlOf(neName(p))}"/>`;
-const sm = [...PAGES, ...WARDS.map((w) => w.file)].flatMap((p) => [urlOf(p), urlOf(neName(p))].map((u) => `  <url><loc>${u}</loc><lastmod>${today}</lastmod>${alt(p)}</url>`));
-fs.writeFileSync(path.join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${sm.join("\n")}\n</urlset>\n`);
+fs.writeFileSync(path.join(OUT, "sitemap.xml"), sitemapXml([...PAGES, ...WARDS.map((w) => w.file)], { urlOf, neName, today }));
 console.log("done");

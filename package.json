@@ -1,6 +1,6 @@
 {
   "name": "japanmates",
   "private": true,
-  "scripts": { "build": "node build/prerender.mjs" },
+  "scripts": { "build": "node build/prerender.mjs", "check-seo": "node build/check-seo.mjs" },
   "devDependencies": { "jsdom": "24.1.3" }
 }
